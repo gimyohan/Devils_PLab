@@ -78,6 +78,35 @@ sup { font-weight: bold; }
 .alliance-token, .prize-token { object-fit: contain; vertical-align: middle; }
 .alliance-token { margin-inline-start: 4px; }
 .bullet-state { object-fit: contain; vertical-align: middle; }
+.wall-board { display: block; width: min(100%, 26rem); margin: 0 auto; background: var(--side); }
+.wall-coordinates { font-size: .27px; text-anchor: middle; fill: var(--muted); }
+.wall-grid { fill: none; stroke: var(--muted); stroke-width: .018; }
+.wall-replay { display: grid; grid-template-columns: minmax(8rem, 3fr) minmax(max-content, 2fr); gap: 8px; align-items: start; }
+.wall-history { display: grid; grid-template-rows: auto minmax(0, 1fr); height: 0; min-height: 100%; gap: 4px; }
+.wall-scroll { overflow: auto; }
+.wall-piece-icon { object-fit: contain; vertical-align: middle; }
+.wall-history table { width: 100%; font-size: 12px; }
+.wall-history thead { position: sticky; top: 0; background: var(--pane); }
+.wall-history :is(th, td) { padding: 2px; white-space: nowrap; }
+.wall-history button { background: var(--side); color: var(--text); border: 0; border-radius: 2px; padding: 4px; font-size: 12px; }
+.wall-history td button { width: 100%; }
+.wall-history button[aria-pressed="true"] { background: var(--accent); color: white; }
+.wall-trail, .wall-origin, .wall-moved { stroke: var(--text); }
+.wall-trail { fill: none; stroke-width: .09; stroke-dasharray: .14 .08; }
+.wall-origin { fill: var(--side); stroke-width: .075; }
+.wall-moved { stroke-width: .065; }
+.wall-new { stroke: white; stroke-width: .2; stroke-linecap: round; }
+.guest-portrait { display: grid; place-items: center; width: 48px; height: 48px; border: 2px solid var(--muted); border-radius: 50%; color: var(--muted); }
+.bingo-board { display: inline-grid; grid-template-columns: repeat(3, 1.55em); gap: 2px; vertical-align: middle; }
+.bingo-board > span { display: grid; place-items: center; aspect-ratio: 1; background: var(--side); }
+.bingo-board .filled { color: var(--link); }
+.bingo-board .empty { color: var(--muted); }
+.auction-divider { margin: 16px 0 10px; border: 0; border-top: 1px solid var(--line); }
+.auction-divider + h3 { margin: 0 0 6px; font-size: 14px; }
+.gem-icon { object-fit: contain; vertical-align: middle; }
+.gem-card { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.gem-exchange { display: inline-grid; grid-template-columns: 1fr auto 1fr; align-items: center; column-gap: 4px; width: max-content; vertical-align: middle; }
+.gem-exchange > .gem-card { min-width: calc(36px + 2ch); padding-inline: 4px; font-variant-numeric: tabular-nums; }
 .code-deck { display: grid; grid-template-columns: repeat(auto-fit, minmax(3.4rem, 1fr)); gap: 5px; list-style: none; padding: 0; }
 .code-card { background: var(--card-color); color: var(--canvas); display: grid; grid-template-columns: 1fr auto; padding: 4px 7px; border-radius: 4px; }
 .code-card span { grid-row: span 2; align-self: center; font-size: 20px; }

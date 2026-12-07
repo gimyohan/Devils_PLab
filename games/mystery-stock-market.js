@@ -1,9 +1,8 @@
 import { stockCharts } from './stock-charts.js';
-import { escapeHtml, outcomePanels, rulesPanels, recordPanels, table } from '../ui/html.js';
+import { escapeHtml, mainMatchOutcomePanels, rulesPanels, recordPanels, table } from '../ui/html.js';
 
 const number = new Intl.NumberFormat('ko-KR');
 const amount = value => Number.isFinite(value) ? number.format(value) : '미확인';
-const area = { living: '생활동', prison: '감옥', exiled: '유배지', eliminated: '탈락' };
 const visible = (value, visibility) => visibility === 'secret' ? '비공개' : amount(value);
 
 function rules(data) {
@@ -68,16 +67,10 @@ function roundRecord(data, round) {
 }
 
 function finalResults(data) {
-  const {standings, tokens} = data.results;
+  const {standings} = data.results;
   const rows = standings.map(s => [amount(s.rank),escapeHtml(s.player),amount(s.assetValue),amount(s.piecesAwarded)]);
-  const recipients = new Set(tokens.filter(token => token.type === 'alliance').map(token => token.usedOn));
-  const entries = standings.map(s => ({
-    name: s.player,
-    status: area[s.finalArea] ?? '미확인',
-    rescuedByAlliance: recipients.has(s.player) && s.assignedArea === 'prison' && s.finalArea === 'living',
-  }));
   const main = table(['순위','참가자','최종 자산(원)','보상 피스'],rows);
-  return outcomePanels(main, entries, data.pieces);
+  return mainMatchOutcomePanels(main, data.results, data.pieces);
 }
 
 export function stockMarketView(data, round, tab) {

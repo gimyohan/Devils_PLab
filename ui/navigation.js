@@ -15,7 +15,8 @@ export function initDays() {
     }).join('');
     const pending = names.filter(name => !byName.has(name));
     const list = pending.map(name => `<li>${name}</li>`).join('');
-    return `<details class="day" ${available ? 'open' : ''}><summary><b>${pad(i+1)}</b>${i+1}일차${i===6?'<small>결승전</small>':''}</summary>${available}<details class="pending"><summary>미구현 · ${pending.length}</summary><ul>${list}</ul></details></details>`;
+    const remaining = pending.length ? `<details class="pending"><summary>미구현 · ${pending.length}</summary><ul>${list}</ul></details>` : '';
+    return `<details class="day" ${available ? 'open' : ''}><summary><b>${pad(i+1)}</b>${i+1}일차${i===6?'<small>결승전</small>':''}</summary>${available}${remaining}</details>`;
   }).join('');
 }
 

@@ -12,10 +12,11 @@ export function table(headers, rows) {
 }
 
 export function playerList(names, label = '참가자') {
-  return portraitList(names.map(name => ({ name })), label);
+  return portraitList(names.map(person => typeof person === 'string' ? { name: person } : person), label);
 }
 
-function participantName({ name, rescuedByAlliance }) {
+function participantName({ name, rescuedByAlliance, rescuedBySalvation }) {
+  if (rescuedBySalvation) return escapeHtml(name) + '<img class="alliance-token" src="/assets/tokens/salvation-token.png" width="18" height="18" alt="구원의 징표로 생활동 배정" title="구원의 징표로 생활동 배정">';
   const icon = rescuedByAlliance ? '<img class="alliance-token" src="/assets/tokens/alliance-token.png" width="18" height="18" alt="연맹의 징표로 생활동 배정" title="연맹의 징표로 생활동 배정">' : '';
   return escapeHtml(name) + icon;
 }
@@ -24,7 +25,8 @@ function portraitList(entries, label) {
   const portraits = entries.map(entry => {
     const { name } = entry;
     const url = '/assets/season-3-players/' + encodeURIComponent(name) + '.webp';
-    return `<li><img src="${url}" alt="" width="48" height="48"><span>${participantName(entry)}</span></li>`;
+    const image = entry.status === '게스트' ? '<span class="guest-portrait">게스트</span>' : `<img src="${url}" alt="" width="48" height="48">`;
+    return `<li>${image}<span>${participantName(entry)}</span></li>`;
   }).join('');
   return `<ul class="player-portraits" aria-label="${escapeHtml(label)}">${portraits}</ul>`;
 }
@@ -38,6 +40,7 @@ function outcomeLabel(status, text = status) {
 }
 
 function highlightOutcome(text) {
+  if (typeof text === 'object') return text.icon + ' ' + highlightOutcome(text.label);
   return escapeHtml(text)
     .replace(/생활동|생존|감옥동?|유배지|탈락/g, word => outcomeLabel(word === '감옥동' ? '감옥' : word, word))
     .replaceAll('상금의 징표', '<img class="prize-token" src="/assets/tokens/prize-token.png" width="18" height="18" alt="상금의 징표" title="상금의 징표">');
@@ -55,6 +58,19 @@ export function rulesPanels(players, sections, outcomes) {
 }
 
 // Both final-result panels follow the same order, including ties within a verdict.
+export function mainMatchOutcomePanels(main, { standings, tokens }, pieces) {
+  const areas = { living: '생활동', prison: '감옥', exiled: '유배지', eliminated: '탈락', guest: '게스트' };
+  const recipients = new Set(tokens.filter(token => token.type === 'alliance' && !token.nullifiedBy).map(token => token.usedOn));
+  const salvation = new Set(tokens.filter(token => token.type === 'salvation' && !token.nullifiedBy).map(token => token.usedOn));
+  const entries = standings.map(s => ({
+    name: s.player,
+    status: areas[s.finalArea] ?? '미확인',
+    rescuedByAlliance: recipients.has(s.player) && s.assignedArea === 'prison' && s.finalArea === 'living',
+    rescuedBySalvation: salvation.has(s.player) && s.finalArea === 'living',
+  }));
+  return outcomePanels(main, entries, pieces);
+}
+
 export function outcomePanels(main, entries, piecesByPlayer) {
   const groups = Map.groupBy(entries, entry => entry.status);
   const orderedStatuses = new Set(['생활동', '생존', '감옥', '유배지', '탈락', ...groups.keys()]);

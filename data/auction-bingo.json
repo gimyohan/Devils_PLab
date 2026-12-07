@@ -1,0 +1,1365 @@
+{
+  "players": [
+    "궤도",
+    "김동재",
+    "서출구",
+    "유리사",
+    "장동민",
+    "정원영",
+    "존박",
+    "현경렬"
+  ],
+  "setup": {
+    "guestPlayer": "궤도",
+    "boardTemplate": [
+      [
+        "triangle",
+        "circle",
+        "triangle"
+      ],
+      [
+        "circle",
+        "star",
+        "circle"
+      ],
+      [
+        "star",
+        "circle",
+        "triangle"
+      ]
+    ],
+    "startingCoins": {
+      "1": 3,
+      "2": 3,
+      "3": 2,
+      "5": 1,
+      "10": 1
+    },
+    "startingPieces": {
+      "궤도": 1,
+      "김동재": 3,
+      "서출구": 2,
+      "유리사": 2,
+      "장동민": 5,
+      "정원영": 3,
+      "존박": 2,
+      "현경렬": 3
+    }
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "entries": [
+        {
+          "player": "궤도",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "김동재",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "서출구",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 3,
+            "coins": [
+              3
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "유리사",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 2
+          }
+        },
+        {
+          "player": "장동민",
+          "shape": "star",
+          "bid": {
+            "amountWon": 6,
+            "coins": [
+              5,
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "정원영",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "존박",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 3,
+            "coins": [
+              3
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "현경렬",
+          "shape": "star",
+          "bid": {
+            "amountWon": 3,
+            "coins": [
+              3
+            ],
+            "piecesExchanged": 0
+          }
+        }
+      ],
+      "auctions": [
+        {
+          "shape": "triangle",
+          "bidderCount": 4,
+          "winningBidWon": 3,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "서출구",
+              "quantity": 2
+            },
+            {
+              "player": "존박",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "bidderCount": 2,
+          "winningBidWon": 1,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "김동재",
+              "quantity": 1
+            },
+            {
+              "player": "정원영",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "shape": "star",
+          "bidderCount": 2,
+          "winningBidWon": 6,
+          "priceVisibility": "secret",
+          "awards": [
+            {
+              "player": "장동민",
+              "quantity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "entries": [
+        {
+          "player": "궤도",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "김동재",
+          "shape": "star",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "서출구",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "유리사",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "장동민",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "정원영",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 14,
+            "coins": [
+              10,
+              3,
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "존박",
+          "shape": "star",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "현경렬",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 3,
+            "coins": [
+              3
+            ],
+            "piecesExchanged": 0
+          }
+        }
+      ],
+      "auctions": [
+        {
+          "shape": "triangle",
+          "bidderCount": 3,
+          "winningBidWon": 14,
+          "priceVisibility": "secret",
+          "awards": [
+            {
+              "player": "정원영",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "bidderCount": 3,
+          "winningBidWon": 3,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "현경렬",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "shape": "star",
+          "bidderCount": 2,
+          "winningBidWon": 1,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "김동재",
+              "quantity": 1
+            },
+            {
+              "player": "존박",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "entries": [
+        {
+          "player": "궤도",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "김동재",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 7,
+            "coins": [
+              5,
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "서출구",
+          "shape": "star",
+          "bid": {
+            "amountWon": 16,
+            "coins": [
+              10,
+              5,
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "유리사",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 19,
+            "coins": [
+              10,
+              5,
+              2,
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "장동민",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "정원영",
+          "shape": "star",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "존박",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 19,
+            "coins": [
+              10,
+              5,
+              2,
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "현경렬",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        }
+      ],
+      "auctions": [
+        {
+          "shape": "triangle",
+          "bidderCount": 2,
+          "winningBidWon": 7,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "김동재",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "bidderCount": 4,
+          "winningBidWon": 19,
+          "priceVisibility": "secret",
+          "awards": [
+            {
+              "player": "유리사",
+              "quantity": 2
+            },
+            {
+              "player": "존박",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "shape": "star",
+          "bidderCount": 2,
+          "winningBidWon": 16,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "서출구",
+              "quantity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 4,
+      "entries": [
+        {
+          "player": "궤도",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "김동재",
+          "shape": "star",
+          "bid": {
+            "amountWon": 3,
+            "coins": [
+              3
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "서출구",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 4,
+            "coins": [
+              2,
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "유리사",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "장동민",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "정원영",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "존박",
+          "shape": "star",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "현경렬",
+          "shape": "star",
+          "bid": {
+            "amountWon": 12,
+            "coins": [
+              10,
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        }
+      ],
+      "auctions": [
+        {
+          "shape": "triangle",
+          "bidderCount": 3,
+          "winningBidWon": 2,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "장동민",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "bidderCount": 2,
+          "winningBidWon": 4,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "서출구",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "shape": "star",
+          "bidderCount": 3,
+          "winningBidWon": 12,
+          "priceVisibility": "secret",
+          "awards": [
+            {
+              "player": "현경렬",
+              "quantity": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 5,
+      "entries": [
+        {
+          "player": "궤도",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "김동재",
+          "shape": "star",
+          "bid": {
+            "amountWon": 3,
+            "coins": [
+              3
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "서출구",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "유리사",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "장동민",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "정원영",
+          "shape": "star",
+          "bid": {
+            "amountWon": 6,
+            "coins": [
+              5,
+              1
+            ],
+            "piecesExchanged": 2
+          }
+        },
+        {
+          "player": "존박",
+          "shape": "star",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "현경렬",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 1
+          }
+        }
+      ],
+      "auctions": [
+        {
+          "shape": "triangle",
+          "bidderCount": 4,
+          "winningBidWon": 2,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "궤도",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "bidderCount": 1,
+          "winningBidWon": 1,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "장동민",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "shape": "star",
+          "bidderCount": 3,
+          "winningBidWon": 6,
+          "priceVisibility": "secret",
+          "awards": [
+            {
+              "player": "정원영",
+              "quantity": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 6,
+      "entries": [
+        {
+          "player": "궤도",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 23,
+            "coins": [
+              10,
+              5,
+              3,
+              3,
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "김동재",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 16,
+            "coins": [
+              10,
+              2,
+              2,
+              1,
+              1
+            ],
+            "piecesExchanged": 1
+          }
+        },
+        {
+          "player": "서출구",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 6,
+            "coins": [
+              3,
+              2,
+              1
+            ],
+            "piecesExchanged": 2
+          }
+        },
+        {
+          "player": "유리사",
+          "shape": "star",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "장동민",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 1
+          }
+        },
+        {
+          "player": "정원영",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 7,
+            "coins": [
+              3,
+              2,
+              1,
+              1
+            ],
+            "piecesExchanged": 1
+          }
+        },
+        {
+          "player": "존박",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 2,
+            "coins": [
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "현경렬",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 11,
+            "coins": [
+              5,
+              2,
+              2,
+              1,
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        }
+      ],
+      "auctions": [
+        {
+          "shape": "triangle",
+          "bidderCount": 3,
+          "winningBidWon": 11,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "현경렬",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "bidderCount": 4,
+          "winningBidWon": 23,
+          "priceVisibility": "secret",
+          "awards": [
+            {
+              "player": "궤도",
+              "quantity": 4
+            }
+          ]
+        },
+        {
+          "shape": "star",
+          "bidderCount": 1,
+          "winningBidWon": 1,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "유리사",
+              "quantity": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 7,
+      "entries": [
+        {
+          "player": "궤도",
+          "shape": "star",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 1
+          }
+        },
+        {
+          "player": "김동재",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 1
+          }
+        },
+        {
+          "player": "서출구",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "유리사",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 7,
+            "coins": [
+              3,
+              3,
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "장동민",
+          "shape": "circle",
+          "bid": {
+            "amountWon": 18,
+            "coins": [
+              10,
+              3,
+              3,
+              2
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "정원영",
+          "shape": "star",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "존박",
+          "shape": "star",
+          "bid": {
+            "amountWon": 3,
+            "coins": [
+              3
+            ],
+            "piecesExchanged": 0
+          }
+        },
+        {
+          "player": "현경렬",
+          "shape": "triangle",
+          "bid": {
+            "amountWon": 1,
+            "coins": [
+              1
+            ],
+            "piecesExchanged": 1
+          }
+        }
+      ],
+      "auctions": [
+        {
+          "shape": "triangle",
+          "bidderCount": 2,
+          "winningBidWon": 7,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "유리사",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "shape": "circle",
+          "bidderCount": 3,
+          "winningBidWon": 18,
+          "priceVisibility": "secret",
+          "awards": [
+            {
+              "player": "장동민",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "shape": "star",
+          "bidderCount": 3,
+          "winningBidWon": 3,
+          "priceVisibility": "public",
+          "awards": [
+            {
+              "player": "존박",
+              "quantity": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pieces": {
+    "궤도": {
+      "before": 1,
+      "after": 0
+    },
+    "김동재": {
+      "before": 3,
+      "after": 0
+    },
+    "서출구": {
+      "before": 2,
+      "after": 0
+    },
+    "유리사": {
+      "before": 2,
+      "after": 0
+    },
+    "장동민": {
+      "before": 5,
+      "after": 8
+    },
+    "정원영": {
+      "before": 3,
+      "after": 0
+    },
+    "존박": {
+      "before": 2,
+      "after": 2
+    },
+    "현경렬": {
+      "before": 3,
+      "after": 1
+    }
+  },
+  "results": {
+    "standings": [
+      {
+        "overallRank": 1,
+        "mainRank": 1,
+        "player": "장동민",
+        "wonShapes": {
+          "triangle": 3,
+          "circle": 4,
+          "star": 2
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "bingoLines": 8,
+        "filledCells": 9,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 4,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "overallRank": 2,
+        "mainRank": 2,
+        "player": "현경렬",
+        "wonShapes": {
+          "triangle": 3,
+          "circle": 3,
+          "star": 3
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "bingoLines": 6,
+        "filledCells": 8,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 0,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "overallRank": 3,
+        "mainRank": 3,
+        "player": "서출구",
+        "wonShapes": {
+          "triangle": 2,
+          "circle": 2,
+          "star": 2
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "bingoLines": 3,
+        "filledCells": 6,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "overallRank": 3,
+        "mainRank": 3,
+        "player": "정원영",
+        "wonShapes": {
+          "triangle": 3,
+          "circle": 1,
+          "star": 3
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "bingoLines": 3,
+        "filledCells": 6,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "living"
+      },
+      {
+        "overallRank": 3,
+        "mainRank": 3,
+        "player": "존박",
+        "wonShapes": {
+          "triangle": 2,
+          "circle": 2,
+          "star": 4
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "bingoLines": 3,
+        "filledCells": 6,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "overallRank": 6,
+        "mainRank": null,
+        "player": "궤도",
+        "wonShapes": {
+          "triangle": 4,
+          "circle": 4,
+          "star": 0
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ]
+        ],
+        "bingoLines": 2,
+        "filledCells": 7,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 0,
+        "assignedArea": "guest",
+        "finalArea": "guest"
+      },
+      {
+        "overallRank": 7,
+        "mainRank": 6,
+        "player": "유리사",
+        "wonShapes": {
+          "triangle": 2,
+          "circle": 2,
+          "star": 1
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "bingoLines": 2,
+        "filledCells": 5,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "overallRank": 8,
+        "mainRank": 7,
+        "player": "김동재",
+        "wonShapes": {
+          "triangle": 2,
+          "circle": 1,
+          "star": 1
+        },
+        "filledBoard": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        "bingoLines": 1,
+        "filledCells": 4,
+        "remainingCoinsWon": 0,
+        "piecesAwarded": 0,
+        "assignedArea": "exiled",
+        "finalArea": "exiled"
+      }
+    ],
+    "guestMission": {
+      "player": "궤도",
+      "finishedFirst": false,
+      "completedBoard": false,
+      "prizeWon": 0
+    },
+    "tokens": [
+      {
+        "type": "alliance",
+        "awardedTo": "장동민",
+        "usedOn": "서출구",
+        "nullifiedBy": "salvation"
+      },
+      {
+        "type": "salvation",
+        "usedBy": "정원영",
+        "usedOn": "정원영",
+        "nullifiedToken": "alliance"
+      }
+    ],
+    "roomsAfter": {
+      "living": [
+        "장동민",
+        "현경렬",
+        "정원영"
+      ],
+      "prison": [
+        "서출구",
+        "존박",
+        "유리사"
+      ],
+      "exiled": [
+        "김동재"
+      ]
+    }
+  }
+}

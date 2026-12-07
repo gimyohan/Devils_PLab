@@ -2,10 +2,16 @@ import { rouletteView } from './roulette.js';
 import { loopFenceView } from './loop-fence.js';
 import { piggyBankView } from './piggy-bank.js';
 import { secretCodeView } from './secret-code.js';
+import { gemMarketView } from './gem-black-market.js';
+import { auctionBingoView } from './auction-bingo.js';
+import { bindWallGo, wallGoView } from './wall-go-ii.js';
 import { differenceView, bindDifference } from './difference.js';
 import { bindStockMarket, stockMarketView } from './mystery-stock-market.js';
 
 export const games = new Map([
+  ['wall-go-ii', {name: '벽바둑Ⅱ', type: '감옥 매치', view: wallGoView, bind: bindWallGo}],
+  ['auction-bingo', {name: '경매 빙고', type: '메인 매치', view: auctionBingoView}],
+  ['gem-black-market', {name: '보석 암시장', type: '메인 매치', view: gemMarketView}],
   ['secret-code', {name: '비밀 코드', type: '유배지 매치', view: secretCodeView}],
   ['piggy-bank', {name: '돼지 저금통', type: '감옥 매치', view: piggyBankView}],
   ['loop-fence', {name: '울타리 치기', type: '유배지 매치', view: loopFenceView}],

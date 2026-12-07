@@ -7,8 +7,8 @@ const publicFiles = new Set([
   'index.html', 'styles.css', 'app.js', 'ui/html.js', 'ui/navigation.js',
   'games/catalog.js', 'games/roulette.js', 'games/difference.js', 'games/difference.css',
   'games/mystery-stock-market.js', 'games/loop-fence.js', 'games/piggy-bank.js', 'games/secret-code.js',
-  'games/stock-charts.js', 'games/stock-charts.css',
-  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'research/roulette.pdf',
+  'games/stock-charts.js', 'games/stock-charts.css', 'games/gem-black-market.js', 'games/auction-bingo.js', 'games/wall-go-ii.js',
+  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'data/auction-bingo.json', 'data/wall-go-ii.json', 'assets/piece.png', 'research/roulette.pdf',
 ]);
 for (let round = 1; round <= 4; round++) {
   for (const version of ['original', 'changed']) {
@@ -30,6 +30,9 @@ for (const entry of await readdir(new URL(tokenDir, root), { withFileTypes: true
 }
 for (const state of ['present', 'empty', 'unknown']) {
   publicFiles.add(`assets/russian-roulette/bullet-${state}.png`);
+}
+for (const card of ['diamond', 'gold', 'silver', 'copper', 'bomb']) {
+  publicFiles.add(`assets/gem-black-market/${card}.png`);
 }
 const server = createServer(async (request, response) => {
   const pathname = request.url.split('?')[0];
