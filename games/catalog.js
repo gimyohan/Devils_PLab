@@ -5,10 +5,12 @@ import { secretCodeView } from './secret-code.js';
 import { gemMarketView } from './gem-black-market.js';
 import { auctionBingoView } from './auction-bingo.js';
 import { bindWallGo, wallGoView } from './wall-go-ii.js';
+import { bindSymmetry, symmetryView } from './symmetrical-puzzle.js';
 import { differenceView, bindDifference } from './difference.js';
 import { bindStockMarket, stockMarketView } from './mystery-stock-market.js';
 
 export const games = new Map([
+  ['symmetrical-puzzle', {name: '대칭 퍼즐', type: '유배지 매치', view: symmetryView, bind: bindSymmetry}],
   ['wall-go-ii', {name: '벽바둑Ⅱ', type: '감옥 매치', view: wallGoView, bind: bindWallGo}],
   ['auction-bingo', {name: '경매 빙고', type: '메인 매치', view: auctionBingoView}],
   ['gem-black-market', {name: '보석 암시장', type: '메인 매치', view: gemMarketView}],

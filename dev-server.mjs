@@ -7,8 +7,8 @@ const publicFiles = new Set([
   'index.html', 'styles.css', 'app.js', 'ui/html.js', 'ui/navigation.js',
   'games/catalog.js', 'games/roulette.js', 'games/difference.js', 'games/difference.css',
   'games/mystery-stock-market.js', 'games/loop-fence.js', 'games/piggy-bank.js', 'games/secret-code.js',
-  'games/stock-charts.js', 'games/stock-charts.css', 'games/gem-black-market.js', 'games/auction-bingo.js', 'games/wall-go-ii.js',
-  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'data/auction-bingo.json', 'data/wall-go-ii.json', 'assets/piece.png', 'research/roulette.pdf',
+  'games/stock-charts.js', 'games/stock-charts.css', 'games/gem-black-market.js', 'games/auction-bingo.js', 'games/wall-go-ii.js', 'games/symmetrical-puzzle.js',
+  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'data/auction-bingo.json', 'data/wall-go-ii.json', 'data/symmetrical-puzzle.json', 'assets/piece.png', 'assets/shapes.svg', 'research/roulette.pdf',
 ]);
 for (let round = 1; round <= 4; round++) {
   for (const version of ['original', 'changed']) {
@@ -18,7 +18,7 @@ for (let round = 1; round <= 4; round++) {
 const types = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8',
-  '.png': 'image/png', '.webp': 'image/webp', '.pdf': 'application/pdf',
+  '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.pdf': 'application/pdf',
 };
 const portraitDir = 'assets/season-3-players/';
 for (const entry of await readdir(new URL(portraitDir, root), { withFileTypes: true })) {

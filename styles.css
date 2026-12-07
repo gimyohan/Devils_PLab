@@ -81,6 +81,12 @@ sup { font-weight: bold; }
 .wall-board { display: block; width: min(100%, 26rem); margin: 0 auto; background: var(--side); }
 .wall-coordinates { font-size: .27px; text-anchor: middle; fill: var(--muted); }
 .wall-grid { fill: none; stroke: var(--muted); stroke-width: .018; }
+.sym-board { display: block; width: 100%; max-height: 52vh; margin: 8px 0; background: var(--side); touch-action: none; }
+.sym-board [data-piece] { cursor: grab; }
+.sym-board [data-piece][aria-pressed="true"] { stroke: var(--text); stroke-width: 2.5px; }
+.sym-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.sym-controls input { vertical-align: middle; accent-color: var(--accent); }
+.sym-controls output { min-width: 4ch; }
 .wall-replay { display: grid; grid-template-columns: minmax(8rem, 3fr) minmax(max-content, 2fr); gap: 8px; align-items: start; }
 .wall-history { display: grid; grid-template-rows: auto minmax(0, 1fr); height: 0; min-height: 100%; gap: 4px; }
 .wall-scroll { overflow: auto; }

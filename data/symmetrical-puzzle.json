@@ -1,0 +1,73 @@
+{
+  "players": [
+    "김동재",
+    "재재",
+    "오현민"
+  ],
+  "pieceAsset": "/assets/shapes.svg",
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "puzzles": [
+        {
+          "id": "blue",
+          "color": "blue",
+          "pieceCount": 2,
+          "style": {
+            "fill": "#0051db",
+            "stroke": "#003ca8",
+            "strokeWidth": 1.2,
+            "strokeLinejoin": "round"
+          },
+          "pieces": [
+            { "id": "blue-1", "bounds": [761, 70, 177, 213] },
+            { "id": "blue-2", "bounds": [900, 44, 136, 228] }
+          ]
+        },
+        {
+          "id": "red",
+          "color": "red",
+          "pieceCount": 3,
+          "style": {
+            "fill": "#e92536",
+            "stroke": "#b91f30",
+            "strokeWidth": 1.2,
+            "strokeLinejoin": "round"
+          },
+          "pieces": [
+            { "id": "red-1", "bounds": [374, 102, 140, 191] },
+            { "id": "red-2", "bounds": [374, 92, 201, 192] },
+            { "id": "red-3", "bounds": [565, 89, 82, 113] }
+          ]
+        },
+        {
+          "id": "green",
+          "color": "green",
+          "pieceCount": 3,
+          "style": {
+            "fill": "#00c968",
+            "stroke": "#009e53",
+            "strokeWidth": 1.2,
+            "strokeLinejoin": "round"
+          },
+          "pieces": [
+            { "id": "green-1", "bounds": [7, 29, 147, 157] },
+            { "id": "green-2", "bounds": [153, 29, 149, 202] },
+            { "id": "green-3", "bounds": [33, 130, 180, 167] }
+          ]
+        }
+      ]
+    }
+  ],
+  "pieces": {
+    "김동재": { "before": 0, "after": 0 },
+    "재재": { "before": 0, "after": 0 },
+    "오현민": { "before": 0, "after": 0 }
+  },
+  "results": {
+    "김동재": 1,
+    "재재": 1,
+    "오현민": 0
+  }
+}
