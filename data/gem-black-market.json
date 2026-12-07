@@ -1,0 +1,1175 @@
+{
+  "players": [
+    "장동민",
+    "존박",
+    "현경렬",
+    "정원영",
+    "오현민",
+    "정현규",
+    "유리사",
+    "서출구",
+    "김동재"
+  ],
+  "setup": {
+    "baseOrder": [
+      "장동민",
+      "존박",
+      "현경렬",
+      "정원영",
+      "오현민",
+      "정현규",
+      "유리사",
+      "서출구",
+      "김동재"
+    ],
+    "startingPieces": {
+      "장동민": 3,
+      "존박": 1,
+      "현경렬": 3,
+      "정원영": 1,
+      "오현민": 3,
+      "정현규": 3,
+      "유리사": 0,
+      "서출구": 3,
+      "김동재": 2
+    },
+    "deck": {
+      "diamond:5": 1,
+      "diamond:6": 1,
+      "gold:4": 1,
+      "gold:5": 1,
+      "silver:2": 1,
+      "silver:3": 2,
+      "copper:1": 2,
+      "copper:2": 2,
+      "bomb:-4": 1,
+      "bomb:-6": 1
+    },
+    "firstPlayerAuction": {
+      "winner": "서출구",
+      "piecesPaid": 3,
+      "attempts": null
+    },
+    "manittoByPlayer": {
+      "장동민": "유리사",
+      "존박": "정현규",
+      "현경렬": "서출구",
+      "정원영": "오현민",
+      "오현민": "존박",
+      "정현규": "현경렬",
+      "유리사": "김동재",
+      "서출구": "장동민",
+      "김동재": "정원영"
+    }
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "firstPlayer": "서출구",
+      "startState": {
+        "cardsBySlot": {
+          "player:장동민": "bomb:-4",
+          "player:존박": "silver:3",
+          "player:현경렬": "copper:1",
+          "player:정원영": "diamond:6",
+          "player:오현민": "copper:1",
+          "player:정현규": "bomb:-6",
+          "player:유리사": "gold:4",
+          "player:서출구": "silver:3",
+          "player:김동재": "copper:2",
+          "buyer:1": "diamond:5",
+          "buyer:2": "copper:2",
+          "buyer:3": "gold:5",
+          "trash": "silver:2"
+        },
+        "scores": {
+          "장동민": 0,
+          "존박": 0,
+          "현경렬": 0,
+          "정원영": 0,
+          "오현민": 0,
+          "정현규": 0,
+          "유리사": 0,
+          "서출구": 0,
+          "김동재": 0
+        },
+        "pieces": {
+          "장동민": 3,
+          "존박": 1,
+          "현경렬": 3,
+          "정원영": 1,
+          "오현민": 3,
+          "정현규": 3,
+          "유리사": 0,
+          "서출구": 0,
+          "김동재": 2
+        }
+      },
+      "events": [
+        {
+          "type": "swap",
+          "number": 1,
+          "pass": 1,
+          "player": "서출구",
+          "targetSlot": "buyer:1",
+          "givenCard": "silver:3",
+          "receivedCard": "diamond:5",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 2,
+          "pass": 1,
+          "player": "김동재",
+          "targetSlot": "player:장동민",
+          "givenCard": "copper:2",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "장동민": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 3,
+          "pass": 1,
+          "player": "장동민",
+          "targetSlot": "player:김동재",
+          "givenCard": "copper:2",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "김동재": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 4,
+          "pass": 1,
+          "player": "존박",
+          "targetSlot": "buyer:2",
+          "givenCard": "silver:3",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 5,
+          "pass": 1,
+          "player": "현경렬",
+          "targetSlot": "player:장동민",
+          "givenCard": "copper:1",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "장동민": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 6,
+          "pass": 1,
+          "player": "정원영",
+          "targetSlot": "player:현경렬",
+          "givenCard": "diamond:6",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "현경렬": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 7,
+          "pass": 1,
+          "player": "오현민",
+          "targetSlot": "buyer:3",
+          "givenCard": "copper:1",
+          "receivedCard": "gold:5",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 8,
+          "pass": 1,
+          "player": "정현규",
+          "targetSlot": "player:현경렬",
+          "givenCard": "bomb:-6",
+          "receivedCard": "diamond:6",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 9,
+          "pass": 1,
+          "player": "유리사",
+          "targetSlot": "buyer:2",
+          "givenCard": "gold:4",
+          "receivedCard": "silver:3",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 10,
+          "pass": 2,
+          "player": "유리사",
+          "targetSlot": "player:오현민",
+          "givenCard": "silver:3",
+          "receivedCard": "gold:5",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 11,
+          "pass": 2,
+          "player": "정현규",
+          "targetSlot": "player:정원영",
+          "givenCard": "diamond:6",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "정원영": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 12,
+          "pass": 2,
+          "player": "오현민",
+          "targetSlot": "trash",
+          "givenCard": "silver:3",
+          "receivedCard": "silver:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 13,
+          "pass": 2,
+          "player": "정원영",
+          "targetSlot": "player:존박",
+          "givenCard": "diamond:6",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 14,
+          "pass": 2,
+          "player": "현경렬",
+          "targetSlot": "player:정원영",
+          "givenCard": "bomb:-6",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 15,
+          "pass": 2,
+          "player": "존박",
+          "targetSlot": "player:정원영",
+          "givenCard": "diamond:6",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "정원영": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 16,
+          "pass": 2,
+          "player": "장동민",
+          "targetSlot": "trash",
+          "givenCard": "copper:1",
+          "receivedCard": "silver:3",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 17,
+          "pass": 2,
+          "player": "김동재",
+          "targetSlot": "trash",
+          "givenCard": "copper:2",
+          "receivedCard": "copper:1",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 18,
+          "pass": 2,
+          "player": "서출구",
+          "targetSlot": "buyer:3",
+          "givenCard": "diamond:5",
+          "receivedCard": "copper:1",
+          "scoreDelta": {}
+        }
+      ],
+      "settlement": {
+        "cardsBySlot": {
+          "player:장동민": "silver:3",
+          "player:존박": "bomb:-6",
+          "player:현경렬": "copper:2",
+          "player:정원영": "diamond:6",
+          "player:오현민": "silver:2",
+          "player:정현규": "bomb:-4",
+          "player:유리사": "gold:5",
+          "player:서출구": "copper:1",
+          "player:김동재": "copper:1",
+          "buyer:1": "silver:3",
+          "buyer:2": "gold:4",
+          "buyer:3": "diamond:5",
+          "trash": "copper:2"
+        },
+        "roundPoints": {
+          "장동민": 3,
+          "존박": -6,
+          "현경렬": 0,
+          "정원영": 6,
+          "오현민": 2,
+          "정현규": -4,
+          "유리사": 5,
+          "서출구": 0,
+          "김동재": 0
+        },
+        "scoresAfter": {
+          "장동민": 9,
+          "존박": -6,
+          "현경렬": 3,
+          "정원영": 12,
+          "오현민": 2,
+          "정현규": -4,
+          "유리사": 5,
+          "서출구": 0,
+          "김동재": 3
+        },
+        "diamondPieces": {
+          "정원영": 1
+        },
+        "piecesAfter": {
+          "장동민": 3,
+          "존박": 1,
+          "현경렬": 3,
+          "정원영": 2,
+          "오현민": 3,
+          "정현규": 3,
+          "유리사": 0,
+          "서출구": 0,
+          "김동재": 2
+        }
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "firstPlayer": "존박",
+      "startState": {
+        "cardsBySlot": {
+          "player:장동민": "copper:1",
+          "player:존박": "copper:1",
+          "player:현경렬": "silver:2",
+          "player:정원영": "gold:5",
+          "player:오현민": "copper:2",
+          "player:정현규": "gold:4",
+          "player:유리사": "bomb:-6",
+          "player:서출구": "diamond:5",
+          "player:김동재": "bomb:-4",
+          "buyer:1": "copper:2",
+          "buyer:2": "diamond:6",
+          "buyer:3": "silver:3",
+          "trash": "silver:3"
+        },
+        "scores": {
+          "장동민": 9,
+          "존박": -6,
+          "현경렬": 3,
+          "정원영": 12,
+          "오현민": 2,
+          "정현규": -4,
+          "유리사": 5,
+          "서출구": 0,
+          "김동재": 3
+        },
+        "pieces": {
+          "장동민": 3,
+          "존박": 1,
+          "현경렬": 3,
+          "정원영": 2,
+          "오현민": 3,
+          "정현규": 3,
+          "유리사": 0,
+          "서출구": 0,
+          "김동재": 2
+        },
+        "inferredCards": {
+          "buyer:2": "deckRemainder"
+        }
+      },
+      "events": [
+        {
+          "type": "peek",
+          "afterExchange": 0,
+          "player": "정원영",
+          "targetSlot": "buyer:1",
+          "seenCard": "copper:2",
+          "piecesSpent": 1
+        },
+        {
+          "type": "peek",
+          "afterExchange": 0,
+          "player": "존박",
+          "targetSlot": "trash",
+          "seenCard": "silver:3",
+          "piecesSpent": 1
+        },
+        {
+          "type": "peek",
+          "afterExchange": 0,
+          "player": "현경렬",
+          "targetSlot": "buyer:2",
+          "seenCard": "diamond:6",
+          "piecesSpent": 1
+        },
+        {
+          "type": "swap",
+          "number": 1,
+          "pass": 1,
+          "player": "존박",
+          "targetSlot": "player:김동재",
+          "givenCard": "copper:1",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "김동재": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 2,
+          "pass": 1,
+          "player": "현경렬",
+          "targetSlot": "player:오현민",
+          "givenCard": "silver:2",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 3,
+          "pass": 1,
+          "player": "정원영",
+          "targetSlot": "player:서출구",
+          "givenCard": "gold:5",
+          "receivedCard": "diamond:5",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 4,
+          "pass": 1,
+          "player": "오현민",
+          "targetSlot": "trash",
+          "givenCard": "silver:2",
+          "receivedCard": "silver:3",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 5,
+          "pass": 1,
+          "player": "정현규",
+          "targetSlot": "player:장동민",
+          "givenCard": "gold:4",
+          "receivedCard": "copper:1",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 6,
+          "pass": 1,
+          "player": "유리사",
+          "targetSlot": "player:존박",
+          "givenCard": "bomb:-6",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "존박": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 7,
+          "pass": 1,
+          "player": "서출구",
+          "targetSlot": "player:유리사",
+          "givenCard": "gold:5",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "유리사": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 8,
+          "pass": 1,
+          "player": "김동재",
+          "targetSlot": "buyer:1",
+          "givenCard": "copper:1",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 9,
+          "pass": 1,
+          "player": "장동민",
+          "targetSlot": "player:서출구",
+          "givenCard": "gold:4",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "서출구": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 10,
+          "pass": 2,
+          "player": "장동민",
+          "targetSlot": "player:존박",
+          "givenCard": "bomb:-4",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "존박": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 11,
+          "pass": 2,
+          "player": "김동재",
+          "targetSlot": "player:장동민",
+          "givenCard": "copper:2",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "장동민": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 12,
+          "pass": 2,
+          "player": "서출구",
+          "targetSlot": "trash",
+          "givenCard": "gold:4",
+          "receivedCard": "silver:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 13,
+          "pass": 2,
+          "player": "유리사",
+          "targetSlot": "player:정원영",
+          "givenCard": "gold:5",
+          "receivedCard": "diamond:5",
+          "scoreDelta": {}
+        },
+        {
+          "type": "peek",
+          "afterExchange": 13,
+          "player": "정현규",
+          "targetSlot": "buyer:3",
+          "seenCard": "silver:3",
+          "piecesSpent": 1
+        },
+        {
+          "type": "swap",
+          "number": 14,
+          "pass": 2,
+          "player": "정현규",
+          "targetSlot": "player:김동재",
+          "givenCard": "copper:1",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "김동재": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 15,
+          "pass": 2,
+          "player": "오현민",
+          "targetSlot": "player:정현규",
+          "givenCard": "silver:3",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "정현규": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 16,
+          "pass": 2,
+          "player": "정원영",
+          "targetSlot": "player:오현민",
+          "givenCard": "gold:5",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "오현민": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 17,
+          "pass": 2,
+          "player": "현경렬",
+          "targetSlot": "buyer:3",
+          "givenCard": "copper:2",
+          "receivedCard": "silver:3",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 18,
+          "pass": 2,
+          "player": "존박",
+          "targetSlot": "player:정원영",
+          "givenCard": "bomb:-4",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "정원영": 3
+          }
+        }
+      ],
+      "settlement": {
+        "cardsBySlot": {
+          "player:장동민": "copper:2",
+          "player:존박": "bomb:-6",
+          "player:현경렬": "silver:3",
+          "player:정원영": "bomb:-4",
+          "player:오현민": "gold:5",
+          "player:정현규": "silver:3",
+          "player:유리사": "diamond:5",
+          "player:서출구": "silver:2",
+          "player:김동재": "copper:1",
+          "buyer:1": "copper:1",
+          "buyer:2": "diamond:6",
+          "buyer:3": "copper:2",
+          "trash": "gold:4"
+        },
+        "roundPoints": {
+          "장동민": 4,
+          "존박": -6,
+          "현경렬": 0,
+          "정원영": -4,
+          "오현민": 0,
+          "정현규": 0,
+          "유리사": 5,
+          "서출구": 0,
+          "김동재": 2
+        },
+        "scoresAfter": {
+          "장동민": 16,
+          "존박": -6,
+          "현경렬": 3,
+          "정원영": 11,
+          "오현민": 5,
+          "정현규": -1,
+          "유리사": 13,
+          "서출구": 3,
+          "김동재": 11
+        },
+        "diamondPieces": {
+          "유리사": 1
+        },
+        "piecesAfter": {
+          "장동민": 3,
+          "존박": 0,
+          "현경렬": 2,
+          "정원영": 1,
+          "오현민": 3,
+          "정현규": 2,
+          "유리사": 1,
+          "서출구": 0,
+          "김동재": 2
+        }
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "firstPlayer": "존박",
+      "startState": {
+        "cardsBySlot": {
+          "player:장동민": "bomb:-6",
+          "player:존박": "diamond:5",
+          "player:현경렬": "copper:2",
+          "player:정원영": "silver:3",
+          "player:오현민": "diamond:6",
+          "player:정현규": "copper:1",
+          "player:유리사": "copper:1",
+          "player:서출구": "copper:2",
+          "player:김동재": "silver:2",
+          "buyer:1": "silver:3",
+          "buyer:2": "bomb:-4",
+          "buyer:3": "gold:5",
+          "trash": "gold:4"
+        },
+        "scores": {
+          "장동민": 16,
+          "존박": -6,
+          "현경렬": 3,
+          "정원영": 11,
+          "오현민": 5,
+          "정현규": -1,
+          "유리사": 13,
+          "서출구": 3,
+          "김동재": 11
+        },
+        "pieces": {
+          "장동민": 3,
+          "존박": 0,
+          "현경렬": 2,
+          "정원영": 1,
+          "오현민": 3,
+          "정현규": 2,
+          "유리사": 1,
+          "서출구": 0,
+          "김동재": 2
+        },
+        "inferredCards": {
+          "trash": "deckRemainder"
+        }
+      },
+      "events": [
+        {
+          "type": "peek",
+          "afterExchange": 0,
+          "player": "김동재",
+          "targetSlot": "buyer:1",
+          "seenCard": "silver:3",
+          "piecesSpent": 1
+        },
+        {
+          "type": "peek",
+          "afterExchange": 0,
+          "player": "오현민",
+          "targetSlot": "buyer:2",
+          "seenCard": "bomb:-4",
+          "piecesSpent": 1
+        },
+        {
+          "type": "peek",
+          "afterExchange": 0,
+          "player": "유리사",
+          "targetSlot": "buyer:3",
+          "seenCard": "gold:5",
+          "piecesSpent": 1
+        },
+        {
+          "type": "swap",
+          "number": 1,
+          "pass": 1,
+          "player": "존박",
+          "targetSlot": "player:현경렬",
+          "givenCard": "diamond:5",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 2,
+          "pass": 1,
+          "player": "현경렬",
+          "targetSlot": "player:오현민",
+          "givenCard": "diamond:5",
+          "receivedCard": "diamond:6",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 3,
+          "pass": 1,
+          "player": "정원영",
+          "targetSlot": "player:유리사",
+          "givenCard": "silver:3",
+          "receivedCard": "copper:1",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 4,
+          "pass": 1,
+          "player": "오현민",
+          "targetSlot": "player:존박",
+          "givenCard": "diamond:5",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 5,
+          "pass": 1,
+          "player": "정현규",
+          "targetSlot": "player:서출구",
+          "givenCard": "copper:1",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 6,
+          "pass": 1,
+          "player": "유리사",
+          "targetSlot": "buyer:3",
+          "givenCard": "silver:3",
+          "receivedCard": "gold:5",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 7,
+          "pass": 1,
+          "player": "서출구",
+          "targetSlot": "buyer:2",
+          "givenCard": "copper:1",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 8,
+          "pass": 1,
+          "player": "김동재",
+          "targetSlot": "player:오현민",
+          "givenCard": "silver:2",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 9,
+          "pass": 1,
+          "player": "장동민",
+          "targetSlot": "player:정현규",
+          "givenCard": "bomb:-6",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 10,
+          "pass": 2,
+          "player": "장동민",
+          "targetSlot": "player:정현규",
+          "givenCard": "copper:2",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "정현규": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 11,
+          "pass": 2,
+          "player": "김동재",
+          "targetSlot": "player:장동민",
+          "givenCard": "copper:2",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "장동민": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 12,
+          "pass": 2,
+          "player": "서출구",
+          "targetSlot": "player:정현규",
+          "givenCard": "bomb:-4",
+          "receivedCard": "copper:2",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 13,
+          "pass": 2,
+          "player": "유리사",
+          "targetSlot": "player:정현규",
+          "givenCard": "gold:5",
+          "receivedCard": "bomb:-4",
+          "scoreDelta": {
+            "정현규": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 14,
+          "pass": 2,
+          "player": "정현규",
+          "targetSlot": "player:김동재",
+          "givenCard": "gold:5",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "김동재": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 15,
+          "pass": 2,
+          "player": "오현민",
+          "targetSlot": "player:정현규",
+          "givenCard": "silver:2",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "정현규": 3
+          }
+        },
+        {
+          "type": "swap",
+          "number": 16,
+          "pass": 2,
+          "player": "정원영",
+          "targetSlot": "player:김동재",
+          "givenCard": "copper:1",
+          "receivedCard": "gold:5",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 17,
+          "pass": 2,
+          "player": "현경렬",
+          "targetSlot": "buyer:3",
+          "givenCard": "diamond:6",
+          "receivedCard": "silver:3",
+          "scoreDelta": {}
+        },
+        {
+          "type": "swap",
+          "number": 18,
+          "pass": 2,
+          "player": "존박",
+          "targetSlot": "player:오현민",
+          "givenCard": "diamond:5",
+          "receivedCard": "bomb:-6",
+          "scoreDelta": {
+            "오현민": 3
+          }
+        }
+      ],
+      "settlement": {
+        "cardsBySlot": {
+          "player:장동민": "copper:2",
+          "player:존박": "bomb:-6",
+          "player:현경렬": "silver:3",
+          "player:정원영": "gold:5",
+          "player:오현민": "diamond:5",
+          "player:정현규": "silver:2",
+          "player:유리사": "bomb:-4",
+          "player:서출구": "copper:2",
+          "player:김동재": "copper:1",
+          "buyer:1": "silver:3",
+          "buyer:2": "copper:1",
+          "buyer:3": "diamond:6",
+          "trash": "gold:4"
+        },
+        "roundPoints": {
+          "장동민": 2,
+          "존박": -6,
+          "현경렬": 3,
+          "정원영": 0,
+          "오현민": 5,
+          "정현규": 2,
+          "유리사": -4,
+          "서출구": 2,
+          "김동재": 1
+        },
+        "scoresAfter": {
+          "장동민": 21,
+          "존박": -12,
+          "현경렬": 6,
+          "정원영": 11,
+          "오현민": 13,
+          "정현규": 10,
+          "유리사": 9,
+          "서출구": 5,
+          "김동재": 15
+        },
+        "diamondPieces": {
+          "오현민": 1
+        },
+        "piecesAfter": {
+          "장동민": 3,
+          "존박": 0,
+          "현경렬": 2,
+          "정원영": 1,
+          "오현민": 3,
+          "정현규": 2,
+          "유리사": 0,
+          "서출구": 0,
+          "김동재": 1
+        }
+      }
+    }
+  ],
+  "pieces": {
+    "장동민": {
+      "before": 3,
+      "after": 5
+    },
+    "존박": {
+      "before": 1,
+      "after": 0
+    },
+    "현경렬": {
+      "before": 3,
+      "after": 4
+    },
+    "정원영": {
+      "before": 1,
+      "after": 3
+    },
+    "오현민": {
+      "before": 3,
+      "after": 0
+    },
+    "정현규": {
+      "before": 3,
+      "after": 4
+    },
+    "유리사": {
+      "before": 0,
+      "after": 2
+    },
+    "서출구": {
+      "before": 3,
+      "after": 2
+    },
+    "김동재": {
+      "before": 2,
+      "after": 3
+    }
+  },
+  "results": {
+    "standings": [
+      {
+        "rank": 1,
+        "player": "장동민",
+        "personalScore": 21,
+        "manitto": "유리사",
+        "manittoScore": 9,
+        "finalScore": 189,
+        "rewardPieces": 2,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "rank": 2,
+        "player": "김동재",
+        "personalScore": 15,
+        "manitto": "정원영",
+        "manittoScore": 11,
+        "finalScore": 165,
+        "rewardPieces": 2,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "rank": 3,
+        "player": "정원영",
+        "personalScore": 11,
+        "manitto": "오현민",
+        "manittoScore": 13,
+        "finalScore": 143,
+        "rewardPieces": 2,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "rank": 4,
+        "player": "유리사",
+        "personalScore": 9,
+        "manitto": "김동재",
+        "manittoScore": 15,
+        "finalScore": 135,
+        "rewardPieces": 2,
+        "assignedArea": "prison",
+        "finalArea": "living"
+      },
+      {
+        "rank": 5,
+        "player": "서출구",
+        "personalScore": 5,
+        "manitto": "장동민",
+        "manittoScore": 21,
+        "finalScore": 105,
+        "rewardPieces": 2,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "rank": 6,
+        "player": "정현규",
+        "personalScore": 10,
+        "manitto": "현경렬",
+        "manittoScore": 6,
+        "finalScore": 60,
+        "rewardPieces": 2,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "rank": 7,
+        "player": "현경렬",
+        "personalScore": 6,
+        "manitto": "서출구",
+        "manittoScore": 5,
+        "finalScore": 30,
+        "rewardPieces": 2,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "rank": 8,
+        "player": "존박",
+        "personalScore": -12,
+        "manitto": "정현규",
+        "manittoScore": 10,
+        "finalScore": -120,
+        "rewardPieces": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "rank": 9,
+        "player": "오현민",
+        "personalScore": 13,
+        "manitto": "존박",
+        "manittoScore": -12,
+        "finalScore": -156,
+        "rewardPieces": 0,
+        "assignedArea": "exiled",
+        "finalArea": "exiled"
+      }
+    ],
+    "tokens": [
+      {
+        "type": "alliance",
+        "awardedTo": "장동민",
+        "usedOn": "유리사"
+      }
+    ],
+    "roomsAfter": {
+      "living": [
+        "장동민",
+        "김동재",
+        "정원영",
+        "유리사"
+      ],
+      "prison": [
+        "서출구",
+        "정현규",
+        "현경렬",
+        "존박"
+      ],
+      "exiled": [
+        "오현민"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2017 @@
+{
+  "players": [
+    "정현규",
+    "존박",
+    "하석진",
+    "정원영",
+    "현경렬",
+    "재재"
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "phase": "regular",
+      "turns": [
+        {
+          "number": 1,
+          "player": 1,
+          "announcement": "public",
+          "action": {
+            "label": "공개 조사",
+            "detail": "A · 유배지행 칸 / B · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              15
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 2,
+          "player": 2,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "E · 안전 칸 / F · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              14
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 3,
+          "player": 3,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "C · 안전 칸 / D · 유배지행 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              14
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 4,
+          "player": 4,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "B · 안전 칸 / C · 안전 칸",
+            "inferred": true
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              14
+            ],
+            "inferred": true
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 5,
+          "player": 5,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 2개 · 불발",
+              "조작 3개 · 불발"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              13,
+              14,
+              15
+            ],
+            "inferred": true
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 6,
+          "player": 6,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "D · 유배지행 칸",
+            "inferred": true
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              14
+            ],
+            "inferred": true
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          }
+        }
+      ],
+      "checkpoint": {
+        "seats": [
+          {
+            "slot": "A",
+            "player": 1,
+            "state": "marked",
+            "inferred": true
+          },
+          {
+            "slot": "B",
+            "player": 2,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "C",
+            "player": 3,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "D",
+            "player": 4,
+            "state": "marked",
+            "inferred": true
+          },
+          {
+            "slot": "E",
+            "player": 5,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "F",
+            "player": 6,
+            "state": "empty",
+            "inferred": true
+          }
+        ],
+        "candidates": [
+          "A·D"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "phase": "regular",
+      "turns": [
+        {
+          "number": 1,
+          "player": 2,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              11,
+              12,
+              13
+            ],
+            "inferred": true
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 2,
+          "player": 3,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 1개 · 교환",
+              "조작 2개 · 불발",
+              "조작 2개 · 교환"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              12,
+              13
+            ],
+            "inferred": true
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 3,
+          "player": 4,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 1개 · 교환",
+              "조작 2개 · 불발",
+              "조작 2개 · 교환",
+              "조작 3개 · 불발",
+              "조작 3개 · 교환"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              11,
+              12,
+              13
+            ],
+            "inferred": true
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 4,
+          "player": 5,
+          "announcement": "public",
+          "action": {
+            "label": "2칸 회전",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              4
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              9,
+              10,
+              11
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 5,
+          "player": 6,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "C · 안전 칸 / D · 유배지행 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              12
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 6,
+          "player": 1,
+          "announcement": "public",
+          "action": {
+            "label": "공개 조사",
+            "detail": "D · 유배지행 칸 / E · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              14
+            ],
+            "inferred": false
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        }
+      ],
+      "checkpoint": {
+        "seats": [
+          {
+            "slot": "A",
+            "player": 3,
+            "state": "unknown",
+            "inferred": false
+          },
+          {
+            "slot": "B",
+            "player": 4,
+            "state": "unknown",
+            "inferred": false
+          },
+          {
+            "slot": "C",
+            "player": 5,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "D",
+            "player": 6,
+            "state": "marked",
+            "inferred": false
+          },
+          {
+            "slot": "E",
+            "player": 1,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "F",
+            "player": 2,
+            "state": "unknown",
+            "inferred": false
+          }
+        ],
+        "candidates": [
+          "A·D",
+          "B·D",
+          "D·F"
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "phase": "regular",
+      "turns": [
+        {
+          "number": 1,
+          "player": 3,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              1,
+              2
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              11,
+              12
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 2,
+          "player": 4,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 1개 · 교환",
+              "조작 2개 · 불발",
+              "조작 2개 · 교환",
+              "조작 3개 · 불발",
+              "조작 3개 · 교환"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AC",
+            "AD",
+            "AE",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 3,
+          "player": 5,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 1개 · 교환",
+              "조작 2개 · 불발",
+              "조작 2개 · 교환",
+              "조작 3개 · 불발",
+              "조작 3개 · 교환"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AC",
+            "AD",
+            "AE",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 4,
+          "player": 6,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 여부 미확인",
+            "inferred": true,
+            "detailInferred": true
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              9
+            ],
+            "inferred": false
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 5,
+          "player": 1,
+          "announcement": "public",
+          "action": {
+            "label": "공개 조사",
+            "detail": "C · 안전 칸 / D · 유배지행 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              13
+            ],
+            "inferred": false
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 6,
+          "player": 2,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 1개 · 교환",
+              "조작 2개 · 불발",
+              "조작 2개 · 교환",
+              "조작 3개 · 불발",
+              "조작 3개 · 교환"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              10,
+              11,
+              12
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        }
+      ],
+      "checkpoint": {
+        "seats": [
+          {
+            "slot": "A",
+            "player": 3,
+            "state": "unknown",
+            "inferred": false
+          },
+          {
+            "slot": "B",
+            "player": 4,
+            "state": "unknown",
+            "inferred": false
+          },
+          {
+            "slot": "C",
+            "player": 5,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "D",
+            "player": 6,
+            "state": "marked",
+            "inferred": true
+          },
+          {
+            "slot": "E",
+            "player": 1,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "F",
+            "player": 2,
+            "state": "unknown",
+            "inferred": false
+          }
+        ],
+        "candidates": [
+          "A·D",
+          "B·D",
+          "D·F"
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "phase": "regular",
+      "turns": [
+        {
+          "number": 1,
+          "player": 4,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              7,
+              8,
+              9
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD",
+            "BD",
+            "DF"
+          ],
+          "pool": {
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 2,
+          "player": 5,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 1개 · 교환",
+              "조작 2개 · 불발",
+              "조작 2개 · 교환",
+              "조작 3개 · 불발"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              6,
+              7,
+              8
+            ],
+            "inferred": true
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 3,
+          "player": 6,
+          "announcement": "public",
+          "action": {
+            "label": "1칸 회전",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              6
+            ],
+            "inferred": false
+          },
+          "seatOrder": "456123",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 4,
+          "player": 1,
+          "announcement": "public",
+          "action": {
+            "label": "2칸 회전",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              4
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              9
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 5,
+          "player": 2,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              9
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 6,
+          "player": 3,
+          "announcement": "public",
+          "action": {
+            "label": "공개 조사",
+            "detail": "B · 안전 칸 / C · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              10,
+              11
+            ],
+            "inferred": true
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AD"
+          ],
+          "pool": {
+            "values": [
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        }
+      ],
+      "checkpoint": {
+        "seats": [
+          {
+            "slot": "A",
+            "player": 6,
+            "state": "marked",
+            "inferred": true
+          },
+          {
+            "slot": "B",
+            "player": 1,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "C",
+            "player": 2,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "D",
+            "player": 3,
+            "state": "marked",
+            "inferred": true
+          },
+          {
+            "slot": "E",
+            "player": 4,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "F",
+            "player": 5,
+            "state": "empty",
+            "inferred": true
+          }
+        ],
+        "candidates": [
+          "A·D"
+        ]
+      }
+    },
+    {
+      "number": 5,
+      "phase": "regular",
+      "turns": [
+        {
+          "number": 1,
+          "player": 5,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "C ↔ D 교환",
+            "inferred": true,
+            "detailInferred": true
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              5
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 2,
+          "player": 6,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "A · 유배지행 칸 / B · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              4
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 3,
+          "player": 1,
+          "announcement": "public",
+          "action": {
+            "label": "공개 조사",
+            "detail": "D · 안전 칸 / E · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              8
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 4,
+          "player": 2,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              6
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 5,
+          "player": 3,
+          "announcement": "hidden",
+          "action": {
+            "label": "복수 행동 가능",
+            "inferred": true,
+            "options": [
+              "비공개 조사",
+              "조작 1개 · 불발",
+              "조작 2개 · 불발"
+            ]
+          },
+          "spent": {
+            "values": [
+              1,
+              2
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              9
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              3,
+              4,
+              5
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 6,
+          "player": 4,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "D ↔ E / E ↔ F 교환",
+            "inferred": true,
+            "detailInferred": true
+          },
+          "spent": {
+            "values": [
+              1,
+              2,
+              3
+            ],
+            "inferred": true
+          },
+          "balance": {
+            "values": [
+              6
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": true
+          }
+        }
+      ],
+      "checkpoint": {
+        "seats": [
+          {
+            "slot": "A",
+            "player": 6,
+            "state": "marked",
+            "inferred": true
+          },
+          {
+            "slot": "B",
+            "player": 1,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "C",
+            "player": 2,
+            "state": "marked",
+            "inferred": true
+          },
+          {
+            "slot": "D",
+            "player": 3,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "E",
+            "player": 4,
+            "state": "empty",
+            "inferred": true
+          },
+          {
+            "slot": "F",
+            "player": 5,
+            "state": "empty",
+            "inferred": true
+          }
+        ],
+        "candidates": [
+          "A·C"
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "phase": "regular",
+      "turns": [
+        {
+          "number": 1,
+          "player": 6,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 2,
+          "player": 1,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "A · 유배지행 칸 / B · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              6
+            ],
+            "inferred": false
+          },
+          "seatOrder": "612345",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 3,
+          "player": 2,
+          "announcement": "public",
+          "action": {
+            "label": "1칸 회전",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 4,
+          "player": 3,
+          "announcement": "public",
+          "action": {
+            "label": "공개 조사",
+            "detail": "A · 유배지행 칸 / B · 안전 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              8
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 5,
+          "player": 4,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "B · 안전 칸 / C · 유배지행 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              4
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": true
+          }
+        },
+        {
+          "number": 6,
+          "player": 5,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              4
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "AC"
+          ],
+          "pool": {
+            "values": [
+              4
+            ],
+            "inferred": true
+          }
+        }
+      ],
+      "checkpoint": {
+        "seats": [
+          {
+            "slot": "A",
+            "player": 1,
+            "state": "marked",
+            "inferred": false
+          },
+          {
+            "slot": "B",
+            "player": 2,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "C",
+            "player": 3,
+            "state": "marked",
+            "inferred": false
+          },
+          {
+            "slot": "D",
+            "player": 4,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "E",
+            "player": 5,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "F",
+            "player": 6,
+            "state": "empty",
+            "inferred": false
+          }
+        ],
+        "candidates": [
+          "A·C"
+        ]
+      }
+    },
+    {
+      "number": 7,
+      "phase": "regular",
+      "turns": [
+        {
+          "number": 1,
+          "player": 1,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "A ↔ F 교환",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "CF"
+          ],
+          "pool": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 2,
+          "player": 2,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "CF"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 3,
+          "player": 3,
+          "announcement": "hidden",
+          "action": {
+            "label": "비공개 조사",
+            "detail": "B · 안전 칸 / C · 유배지행 칸",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              2
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              6
+            ],
+            "inferred": false
+          },
+          "seatOrder": "123456",
+          "bulletPairs": [
+            "CF"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 4,
+          "player": 4,
+          "announcement": "public",
+          "action": {
+            "label": "2칸 회전",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              4
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          },
+          "seatOrder": "345612",
+          "bulletPairs": [
+            "CF"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 5,
+          "player": 5,
+          "announcement": "public",
+          "action": {
+            "label": "1칸 회전",
+            "inferred": false
+          },
+          "spent": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "seatOrder": "456123",
+          "bulletPairs": [
+            "CF"
+          ],
+          "pool": {
+            "values": [
+              3
+            ],
+            "inferred": false
+          }
+        },
+        {
+          "number": 6,
+          "player": 6,
+          "announcement": "hidden",
+          "action": {
+            "label": "조작",
+            "detail": "교환 없음",
+            "inferred": false,
+            "detailInferred": false
+          },
+          "spent": {
+            "values": [
+              1
+            ],
+            "inferred": false
+          },
+          "balance": {
+            "values": [
+              0
+            ],
+            "inferred": false
+          },
+          "seatOrder": "456123",
+          "bulletPairs": [
+            "CF"
+          ],
+          "pool": {
+            "values": [
+              4
+            ],
+            "inferred": false
+          }
+        }
+      ],
+      "checkpoint": {
+        "seats": [
+          {
+            "slot": "A",
+            "player": 4,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "B",
+            "player": 5,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "C",
+            "player": 6,
+            "state": "marked",
+            "inferred": false
+          },
+          {
+            "slot": "D",
+            "player": 1,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "E",
+            "player": 2,
+            "state": "empty",
+            "inferred": false
+          },
+          {
+            "slot": "F",
+            "player": 3,
+            "state": "marked",
+            "inferred": false
+          }
+        ],
+        "candidates": [
+          "C·F"
+        ]
+      }
+    }
+  ],
+  "pieces": {
+    "정현규": {
+      "before": 2,
+      "after": 3
+    },
+    "존박": {
+      "before": 0,
+      "after": 1
+    },
+    "하석진": {
+      "before": 5,
+      "after": 0
+    },
+    "정원영": {
+      "before": 0,
+      "after": 1
+    },
+    "현경렬": {
+      "before": 2,
+      "after": 3
+    },
+    "재재": {
+      "before": 1,
+      "after": 0
+    }
+  },
+  "results": {
+    "endRound": 7,
+    "endTurn": 6,
+    "players": [
+      {
+        "player": 1,
+        "status": "safe",
+        "piecesAwarded": 1
+      },
+      {
+        "player": 2,
+        "status": "safe",
+        "piecesAwarded": 1
+      },
+      {
+        "player": 3,
+        "status": "exiled",
+        "piecesAwarded": 0
+      },
+      {
+        "player": 4,
+        "status": "safe",
+        "piecesAwarded": 1
+      },
+      {
+        "player": 5,
+        "status": "safe",
+        "piecesAwarded": 1
+      },
+      {
+        "player": 6,
+        "status": "exiled",
+        "piecesAwarded": 0
+      }
+    ],
+    "reveals": [
+      {
+        "player": 4,
+        "slot": "A",
+        "outcome": "safe"
+      },
+      {
+        "player": 5,
+        "slot": "B",
+        "outcome": "safe"
+      },
+      {
+        "player": 6,
+        "slot": "C",
+        "outcome": "exiled"
+      },
+      {
+        "player": 1,
+        "slot": "D",
+        "outcome": "safe"
+      },
+      {
+        "player": 2,
+        "slot": "E",
+        "outcome": "safe"
+      },
+      {
+        "player": 3,
+        "slot": "F",
+        "outcome": "exiled"
+      }
+    ],
+    "swaps": {
+      "min": 4,
+      "max": 6
+    },
+    "automaticPassOccurred": false
+  }
+}

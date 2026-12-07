@@ -1,0 +1,3499 @@
+{
+  "players": [
+    "김동재",
+    "서출구",
+    "신동",
+    "오현민",
+    "유리사",
+    "장동민",
+    "재재",
+    "정원영",
+    "정현규",
+    "존박",
+    "하석진",
+    "현경렬"
+  ],
+  "setup": {
+    "initialCash": 100000,
+    "initialPrice": 10000,
+    "minPrice": 100,
+    "roundDurationSec": 300,
+    "stocks": [
+      {
+        "id": "finance",
+        "name": "맛소금융"
+      },
+      {
+        "id": "construction",
+        "name": "무조건설"
+      },
+      {
+        "id": "steel",
+        "name": "방어제철"
+      },
+      {
+        "id": "entertainment",
+        "name": "알트엔터"
+      },
+      {
+        "id": "security",
+        "name": "열림보안"
+      },
+      {
+        "id": "tech",
+        "name": "코요테크"
+      },
+      {
+        "id": "electronics",
+        "name": "후자전자"
+      }
+    ],
+    "ruleReveals": [
+      {
+        "stock": "finance",
+        "text": "□□ □□□ □□□ □□□ □□ □□ □□□ □□□□, □□ □□□ □□□ □□□ □□ 다음 □□□ □□□□"
+      },
+      {
+        "stock": "construction",
+        "text": "□□□□□ 가격이 □□□□ □□□□, □□□ □□□ □□□□"
+      },
+      {
+        "stock": "steel",
+        "text": "□□□□□ □□ □□□ □□□ □□ □□□ -200원, □□□ □□ □□□ +200원"
+      },
+      {
+        "stock": "entertainment",
+        "text": "□□□□□ □□ □□ □□□□ □□□□ □□□ □□□ □□한다"
+      },
+      {
+        "stock": "security",
+        "text": "□□□□□ □□□□ □□ 있으면 □□□□, 그렇지 □□□ □□□□□□"
+      },
+      {
+        "stock": "tech",
+        "text": "□□□□□ □□□□ □□□□□ 매수량□□ 많을 경우 □□□□□□, □□□ □□□ □□□□□"
+      },
+      {
+        "stock": "electronics",
+        "text": "□□□□□ □□ □□□ □□□ □□ □□□ □□□□ +1500원, □□□ □□□ □□□□□□"
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "openingBoard": {
+        "volumeRound": null,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "김동재",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "서출구",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "신동",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "오현민",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "유리사",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "재재",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "정원영",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "정현규",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "존박",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "하석진",
+            "rank": 1,
+            "assetValue": 100000
+          },
+          {
+            "player": "현경렬",
+            "rank": 1,
+            "assetValue": 100000
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "observation",
+          "player": "신동",
+          "holdings": {
+            "entertainment": 0,
+            "electronics": 3,
+            "steel": 3
+          }
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "openingBoard": {
+        "volumeRound": 1,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 10000,
+            "bought": 7,
+            "sold": 0,
+            "held": 7,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 9000,
+            "bought": 2,
+            "sold": 0,
+            "held": 2,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 9000,
+            "bought": 5,
+            "sold": 0,
+            "held": 5,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 10000,
+            "bought": 5,
+            "sold": 5,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 9000,
+            "bought": 8,
+            "sold": 0,
+            "held": 8,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 11400,
+            "bought": 11,
+            "sold": 10,
+            "held": 1,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 9000,
+            "bought": 6,
+            "sold": 2,
+            "held": 4,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "하석진",
+            "rank": 1,
+            "assetValue": 100400
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": 100000
+          },
+          {
+            "player": "오현민",
+            "rank": 2,
+            "assetValue": 100000
+          },
+          {
+            "player": "유리사",
+            "rank": 2,
+            "assetValue": 100000
+          },
+          {
+            "player": "장동민",
+            "rank": 2,
+            "assetValue": 100000
+          },
+          {
+            "player": "재재",
+            "rank": 2,
+            "assetValue": 100000
+          },
+          {
+            "player": "정현규",
+            "rank": 2,
+            "assetValue": 100000
+          },
+          {
+            "player": "현경렬",
+            "rank": 2,
+            "assetValue": 100000
+          },
+          {
+            "player": "서출구",
+            "rank": 9,
+            "assetValue": 99000
+          },
+          {
+            "player": "정원영",
+            "rank": 10,
+            "assetValue": 95000
+          },
+          {
+            "player": "신동",
+            "rank": 11,
+            "assetValue": 94000
+          },
+          {
+            "player": "존박",
+            "rank": 11,
+            "assetValue": 94000
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "openingBoard": {
+        "volumeRound": 2,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 9000,
+            "bought": 4,
+            "sold": 0,
+            "held": 11,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 8100,
+            "bought": 0,
+            "sold": 0,
+            "held": 2,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 9000,
+            "bought": 1,
+            "sold": 1,
+            "held": 5,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 9900,
+            "bought": 1,
+            "sold": 0,
+            "held": 1,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 8000,
+            "bought": 0,
+            "sold": 5,
+            "held": 3,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12800,
+            "bought": 123,
+            "sold": 102,
+            "held": 22,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 8000,
+            "bought": 2,
+            "sold": 0,
+            "held": 6,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "오현민",
+            "rank": 1,
+            "assetValue": 111200
+          },
+          {
+            "player": "장동민",
+            "rank": 2,
+            "assetValue": 107000
+          },
+          {
+            "player": "김동재",
+            "rank": 3,
+            "assetValue": 105600
+          },
+          {
+            "player": "현경렬",
+            "rank": 4,
+            "assetValue": 101400
+          },
+          {
+            "player": "하석진",
+            "rank": 5,
+            "assetValue": 100700
+          },
+          {
+            "player": "유리사",
+            "rank": 6,
+            "assetValue": 100000
+          },
+          {
+            "player": "재재",
+            "rank": 6,
+            "assetValue": 100000
+          },
+          {
+            "player": "서출구",
+            "rank": 8,
+            "assetValue": 98000
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": 95000
+          },
+          {
+            "player": "정원영",
+            "rank": 10,
+            "assetValue": 94200
+          },
+          {
+            "player": "신동",
+            "rank": 11,
+            "assetValue": 90000
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": 88200
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 4,
+      "openingBoard": {
+        "volumeRound": 3,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 8100,
+            "bought": 0,
+            "sold": 8,
+            "held": 3,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 7290,
+            "bought": 0,
+            "sold": 2,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 8000,
+            "bought": 6,
+            "sold": 1,
+            "held": 10,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 9500,
+            "bought": 0,
+            "sold": 1,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 7000,
+            "bought": 0,
+            "sold": 2,
+            "held": 1,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12100,
+            "bought": 273,
+            "sold": 265,
+            "held": 30,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 9500,
+            "bought": 447,
+            "sold": 438,
+            "held": 15,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "김동재",
+            "rank": 1,
+            "assetValue": 105600
+          },
+          {
+            "player": "오현민",
+            "rank": 1,
+            "assetValue": 105600
+          },
+          {
+            "player": "정현규",
+            "rank": 3,
+            "assetValue": 104300
+          },
+          {
+            "player": "재재",
+            "rank": 4,
+            "assetValue": 103000
+          },
+          {
+            "player": "장동민",
+            "rank": 5,
+            "assetValue": 101400
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": 101400
+          },
+          {
+            "player": "유리사",
+            "rank": 7,
+            "assetValue": 100000
+          },
+          {
+            "player": "서출구",
+            "rank": 8,
+            "assetValue": 99500
+          },
+          {
+            "player": "하석진",
+            "rank": 9,
+            "assetValue": 96900
+          },
+          {
+            "player": "신동",
+            "rank": 10,
+            "assetValue": 90400
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": 88300
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": 82700
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "secret",
+          "player": "재재",
+          "stock": "electronics",
+          "effectiveFromRound": 5,
+          "effectiveThroughRound": 6
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 5,
+      "openingBoard": {
+        "volumeRound": 4,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 7290,
+            "bought": 8,
+            "sold": 8,
+            "held": 3,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 8019,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 10,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 8900,
+            "bought": 8,
+            "sold": 8,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 7910,
+            "bought": 8,
+            "sold": 8,
+            "held": 1,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 11400,
+            "bought": 4,
+            "sold": 26,
+            "held": 8,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "김동재",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "장동민",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [
+        {
+          "stock": "finance",
+          "text": "□□ □□□ 주식이 □□□ 경우 □□ □□□ □□□□, □□ □□□ 주식이 □□□ □□ 다음 □□□ □□□□"
+        },
+        {
+          "stock": "construction",
+          "text": "□□□□□ 가격이 □□□□ □□□□, 그렇지 않으면 □□□□"
+        },
+        {
+          "stock": "steel",
+          "text": "□□□□□ 보유 총량이 □□□ □□ □□□ -200원, □□□ □□ □□□ +200원"
+        },
+        {
+          "stock": "entertainment",
+          "text": "알트엔터의 □□ □□ □□□□ □□□□ □□□ □□□ □□한다"
+        },
+        {
+          "stock": "security",
+          "text": "□□□□□ □□□□ □□ 있으면 +13%, 그렇지 않으면 □□□□□□"
+        },
+        {
+          "stock": "tech",
+          "text": "코요테크의 □□□□ □□□□□ 매수량□□ 많을 경우 □□□□□□, 그렇지 않으면 □□□□□"
+        },
+        {
+          "stock": "electronics",
+          "text": "□□□□□ □□ □□□ □□□ 이상 □□□ 이하이면 +1500원, 그렇지 않으면 □□□□□□"
+        }
+      ],
+      "events": [
+        {
+          "type": "pieceCash",
+          "player": "장동민",
+          "piecesSpent": 4,
+          "cashAdded": 40000
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 6,
+      "openingBoard": {
+        "volumeRound": 5,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 6561,
+            "bought": 1,
+            "sold": 0,
+            "held": 4,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 7217,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 8000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 8938,
+            "bought": 0,
+            "sold": 0,
+            "held": 1,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12800,
+            "bought": 704,
+            "sold": 660,
+            "held": 52,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 7,
+      "openingBoard": {
+        "volumeRound": 6,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 5904,
+            "bought": 0,
+            "sold": 1,
+            "held": 3,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 6495,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 8500,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 10099,
+            "bought": 38,
+            "sold": 19,
+            "held": 20,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 14200,
+            "bought": 1025,
+            "sold": 1031,
+            "held": 46,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "piecePreview",
+          "player": "존박",
+          "piecesSpent": 1,
+          "stock": "construction",
+          "text": "대상 종목의 주가가 상승할 때 +10%라는 부분을 확인.",
+          "publicRevealRound": 10
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 8,
+      "openingBoard": {
+        "volumeRound": 7,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 5904,
+            "bought": 0,
+            "sold": 0,
+            "held": 3,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 5845,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 8600,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 11411,
+            "bought": 44,
+            "sold": 0,
+            "held": 64,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 13500,
+            "bought": 0,
+            "sold": 46,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "secret",
+          "player": "유리사",
+          "stock": "electronics",
+          "effectiveFromRound": 9,
+          "effectiveThroughRound": 10
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 9,
+      "openingBoard": {
+        "volumeRound": 8,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 5904,
+            "bought": 0,
+            "sold": 0,
+            "held": 3,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 5260,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 1,
+            "sold": 1,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 6200,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 12894,
+            "bought": 70,
+            "sold": 27,
+            "held": 107,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12800,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 10,
+      "openingBoard": {
+        "volumeRound": 9,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 5904,
+            "bought": 0,
+            "sold": 3,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 4734,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 4300,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 14570,
+            "bought": 7,
+            "sold": 6,
+            "held": 108,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12100,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [
+        {
+          "stock": "finance",
+          "text": "□□ □□□ 주식이 □□□ 경우 다음 라운드 +20%, □□ □□□ 주식이 □□□ □□ 다음 라운드 -10%"
+        },
+        {
+          "stock": "construction",
+          "text": "□□□□□ 가격이 올랐으면 +10%, 그렇지 않으면 □□□□"
+        },
+        {
+          "stock": "steel",
+          "text": "□□□□□ 보유 총량이 □□□ □□ 1주당 -200원, □□□ □□ 1주당 +200원"
+        },
+        {
+          "stock": "entertainment",
+          "text": "알트엔터의 주가 변동 □□□□ □□□□ □□□ □□□ □□한다"
+        },
+        {
+          "stock": "security",
+          "text": "□□□□□ □□□□ □□ 있으면 +13%, 그렇지 않으면 -1000원"
+        },
+        {
+          "stock": "tech",
+          "text": "코요테크의 □□□□ □□□□□ 매수량□□ 많을 경우 +1400원, 그렇지 않으면 -700원"
+        },
+        {
+          "stock": "electronics",
+          "text": "후자전자의 □□ □□□ □□□ 이상 □□□ 이하이면 +1500원, 그렇지 않으면 □□□□□□"
+        }
+      ],
+      "events": [
+        {
+          "type": "piecePreview",
+          "player": "정현규",
+          "piecesSpent": 1,
+          "stock": "finance",
+          "text": "주식이 상승할 경우와 하락할 경우의 조건이 따로 있다.",
+          "publicRevealRound": 15
+        },
+        {
+          "type": "piecePreview",
+          "player": "서출구",
+          "piecesSpent": 1,
+          "stock": "steel",
+          "text": "전체 보유량의 증감에 따라 1주당 200원씩 반대 방향으로 움직인다.",
+          "publicRevealRound": 15
+        },
+        {
+          "type": "piecePreview",
+          "player": "하석진",
+          "piecesSpent": 1,
+          "stock": null,
+          "text": null,
+          "publicRevealRound": 15
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 11,
+      "openingBoard": {
+        "volumeRound": 10,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 5313,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 4260,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 6000,
+            "bought": 12,
+            "sold": 12,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 16464,
+            "bought": 15,
+            "sold": 31,
+            "held": 92,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 11400,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 12,
+      "openingBoard": {
+        "volumeRound": 11,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 5313,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 3834,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 9600,
+            "bought": 17,
+            "sold": 15,
+            "held": 2,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 5500,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 18604,
+            "bought": 19,
+            "sold": 2,
+            "held": 109,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 10700,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 13,
+      "openingBoard": {
+        "volumeRound": 12,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 4781,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 3450,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 9600,
+            "bought": 1,
+            "sold": 1,
+            "held": 2,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 4600,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 21022,
+            "bought": 59,
+            "sold": 59,
+            "held": 109,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 10000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "trade",
+          "player": "재재",
+          "stock": "steel",
+          "side": "buy",
+          "quantity": 1,
+          "unitPrice": 9600
+        },
+        {
+          "type": "trade",
+          "player": "존박",
+          "stock": "steel",
+          "side": "buy",
+          "quantity": 1,
+          "unitPrice": 9600
+        },
+        {
+          "type": "trade",
+          "player": "유리사",
+          "stock": "steel",
+          "side": "buy",
+          "quantity": 1,
+          "unitPrice": 9600
+        },
+        {
+          "type": "trade",
+          "player": "신동",
+          "stock": "steel",
+          "side": "buy",
+          "quantity": 1,
+          "unitPrice": 9600
+        },
+        {
+          "type": "secret",
+          "player": null,
+          "stock": "steel",
+          "effectiveFromRound": 14,
+          "effectiveThroughRound": 15
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 14,
+      "openingBoard": {
+        "volumeRound": 13,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 4302,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 3105,
+            "bought": 2,
+            "sold": 2,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          },
+          "entertainment": {
+            "price": 3200,
+            "bought": 1,
+            "sold": 1,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 23754,
+            "bought": 26,
+            "sold": 88,
+            "held": 47,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 11400,
+            "bought": 3150,
+            "sold": 3022,
+            "held": 128,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "secret",
+          "player": null,
+          "stock": "finance",
+          "effectiveFromRound": 15,
+          "effectiveThroughRound": 16
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 15,
+      "openingBoard": {
+        "volumeRound": 14,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          },
+          "construction": {
+            "price": 2794,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          },
+          "entertainment": {
+            "price": 5000,
+            "bought": 336,
+            "sold": 0,
+            "held": 336,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 26842,
+            "bought": 13,
+            "sold": 47,
+            "held": 13,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12800,
+            "bought": 14,
+            "sold": 142,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [
+        {
+          "stock": "finance",
+          "text": "□□ □□□ 주식이 상승할 경우 다음 라운드 +20%, □□ □□□ 주식이 하락할 경우 다음 라운드 -10%"
+        },
+        {
+          "stock": "construction",
+          "text": "□□□□□ 가격이 올랐으면 +10%, 그렇지 않으면 -10%"
+        },
+        {
+          "stock": "steel",
+          "text": "□□□□□ 보유 총량이 증가한 만큼 1주당 -200원, 감소한 만큼 1주당 +200원"
+        },
+        {
+          "stock": "entertainment",
+          "text": "알트엔터의 주가 변동 그래프는 □□□□ □□□ □□와 일치한다"
+        },
+        {
+          "stock": "security",
+          "text": "후자전자에 □□□□ □□ 있으면 +13%, 그렇지 않으면 -1000원"
+        },
+        {
+          "stock": "tech",
+          "text": "코요테크의 매수량이 □□□□□ 매수량보다 많을 경우 +1400원, 그렇지 않으면 -700원"
+        },
+        {
+          "stock": "electronics",
+          "text": "후자전자의 보유 총량이 □□□ 이상 □□□ 이하이면 +1500원, 그렇지 않으면 -1500원"
+        }
+      ],
+      "events": [
+        {
+          "type": "piecePreview",
+          "player": "정원영",
+          "piecesSpent": 1,
+          "stock": null,
+          "text": null,
+          "publicRevealRound": 20
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 16,
+      "openingBoard": {
+        "volumeRound": 15,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          },
+          "construction": {
+            "price": 3073,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 9400,
+            "bought": 3,
+            "sold": 7,
+            "held": 3,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 3700,
+            "bought": 98,
+            "sold": 434,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 30331,
+            "bought": 106,
+            "sold": 6,
+            "held": 113,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12100,
+            "bought": 1,
+            "sold": 0,
+            "held": 1,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "piecePreview",
+          "player": "현경렬",
+          "piecesSpent": 1,
+          "stock": "electronics",
+          "text": "보유 총량 10~30주 조건.",
+          "publicRevealRound": 20
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 17,
+      "openingBoard": {
+        "volumeRound": 16,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 3134,
+            "bought": 0,
+            "sold": 3,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 2765,
+            "bought": 361,
+            "sold": 361,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 8000,
+            "bought": 12,
+            "sold": 5,
+            "held": 10,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 2400,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 34274,
+            "bought": 69,
+            "sold": 73,
+            "held": 109,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 11400,
+            "bought": 16,
+            "sold": 15,
+            "held": 2,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 18,
+      "openingBoard": {
+        "volumeRound": 17,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 2820,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 2488,
+            "bought": 75,
+            "sold": 1,
+            "held": 74,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 3000,
+            "bought": 26,
+            "sold": 1,
+            "held": 35,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 1300,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 33274,
+            "bought": 0,
+            "sold": 83,
+            "held": 26,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12800,
+            "bought": 10298,
+            "sold": 10108,
+            "held": 192,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 3000,
+            "bought": 46,
+            "sold": 3,
+            "held": 45,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": 811312
+          },
+          {
+            "player": "서출구",
+            "rank": 2,
+            "assetValue": 529650
+          },
+          {
+            "player": "김동재",
+            "rank": 3,
+            "assetValue": 484334
+          },
+          {
+            "player": "오현민",
+            "rank": 4,
+            "assetValue": 483079
+          },
+          {
+            "player": "하석진",
+            "rank": 5,
+            "assetValue": 322119
+          },
+          {
+            "player": "현경렬",
+            "rank": 6,
+            "assetValue": 310264
+          },
+          {
+            "player": "정현규",
+            "rank": 7,
+            "assetValue": 240119
+          },
+          {
+            "player": "재재",
+            "rank": 8,
+            "assetValue": 226795
+          },
+          {
+            "player": "존박",
+            "rank": 9,
+            "assetValue": 209158
+          },
+          {
+            "player": "유리사",
+            "rank": 10,
+            "assetValue": 207542
+          },
+          {
+            "player": "신동",
+            "rank": 11,
+            "assetValue": 183805
+          },
+          {
+            "player": "정원영",
+            "rank": 12,
+            "assetValue": 89242
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "observation",
+          "player": "하석진",
+          "holdings": {
+            "tech": 24
+          }
+        },
+        {
+          "type": "trade",
+          "player": "재재",
+          "stock": "tech",
+          "side": "buy",
+          "quantity": 15,
+          "unitPrice": 12800
+        },
+        {
+          "type": "trade",
+          "player": "존박",
+          "stock": "tech",
+          "side": "buy",
+          "quantity": 16,
+          "unitPrice": 12800
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 19,
+      "openingBoard": {
+        "volumeRound": 18,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 2538,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 2736,
+            "bought": 0,
+            "sold": 8,
+            "held": 66,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 4000,
+            "bought": 76,
+            "sold": 81,
+            "held": 30,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 1000,
+            "bought": 2538,
+            "sold": 236,
+            "held": 2302,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 32274,
+            "bought": 0,
+            "sold": 26,
+            "held": 0,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 14200,
+            "bought": 1312,
+            "sold": 1449,
+            "held": 55,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 2000,
+            "bought": 2,
+            "sold": 47,
+            "held": 0,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": 624112
+          },
+          {
+            "player": "서출구",
+            "rank": 2,
+            "assetValue": 407550
+          },
+          {
+            "player": "김동재",
+            "rank": 3,
+            "assetValue": 377834
+          },
+          {
+            "player": "오현민",
+            "rank": 4,
+            "assetValue": 371779
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": 343864
+          },
+          {
+            "player": "하석진",
+            "rank": 6,
+            "assetValue": 271119
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": 248795
+          },
+          {
+            "player": "존박",
+            "rank": 8,
+            "assetValue": 231558
+          },
+          {
+            "player": "신동",
+            "rank": 9,
+            "assetValue": 206173
+          },
+          {
+            "player": "정현규",
+            "rank": 10,
+            "assetValue": 184919
+          },
+          {
+            "player": "유리사",
+            "rank": 11,
+            "assetValue": 159842
+          },
+          {
+            "player": "정원영",
+            "rank": 12,
+            "assetValue": 102642
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "pieceCash",
+          "player": "유리사",
+          "piecesSpent": 2,
+          "cashAdded": 20000
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 20,
+      "openingBoard": {
+        "volumeRound": 19,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 2284,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 2462,
+            "bought": 0,
+            "sold": 0,
+            "held": 66,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 4000,
+            "bought": 0,
+            "sold": 0,
+            "held": 30,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 2400,
+            "bought": 939,
+            "sold": 0,
+            "held": 3241,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 31274,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 15600,
+            "bought": 20,
+            "sold": 75,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 1000,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": 1497712
+          },
+          {
+            "player": "서출구",
+            "rank": 2,
+            "assetValue": 977350
+          },
+          {
+            "player": "오현민",
+            "rank": 3,
+            "assetValue": 891179
+          },
+          {
+            "player": "김동재",
+            "rank": 4,
+            "assetValue": 888834
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": 824064
+          },
+          {
+            "player": "하석진",
+            "rank": 6,
+            "assetValue": 650519
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": 590395
+          },
+          {
+            "player": "존박",
+            "rank": 8,
+            "assetValue": 554958
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": 442519
+          },
+          {
+            "player": "유리사",
+            "rank": 10,
+            "assetValue": 430442
+          },
+          {
+            "player": "신동",
+            "rank": 11,
+            "assetValue": 188089
+          },
+          {
+            "player": "정원영",
+            "rank": 12,
+            "assetValue": 133442
+          }
+        ]
+      },
+      "ruleReveals": [
+        {
+          "stock": "finance",
+          "text": "주식 4개 이상이 오르면 다음 라운드 +20%, 4개 이상이 내리면 다음 라운드 -10%."
+        },
+        {
+          "stock": "construction",
+          "text": "방어제철 주가가 올랐으면 +10%, 그 외에는 -10%."
+        },
+        {
+          "stock": "steel",
+          "text": "전체 보유량이 늘어난 1주마다 200원 하락, 줄어든 1주마다 200원 상승."
+        },
+        {
+          "stock": "entertainment",
+          "text": "주가 추이가 미스터리 거래소 로고의 선과 일치한다."
+        },
+        {
+          "stock": "security",
+          "text": "후자전자에 시크릿이 적용 중이면 +13%, 그 외에는 -1,000원."
+        },
+        {
+          "stock": "tech",
+          "text": "코요테크 매수량이 후자전자보다 많으면 +1,400원, 그 외에는 -700원."
+        },
+        {
+          "stock": "electronics",
+          "text": "후자전자 전체 보유량이 10~30주면 +1,500원, 범위 밖이면 -1,000원."
+        }
+      ],
+      "events": [
+        {
+          "type": "trade",
+          "player": "정원영",
+          "stock": "electronics",
+          "side": "buy",
+          "quantity": 242,
+          "unitPrice": 1000
+        },
+        {
+          "type": "trade",
+          "player": "정원영",
+          "stock": "electronics",
+          "side": "sell",
+          "quantity": 242,
+          "unitPrice": 1000
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 21,
+      "openingBoard": {
+        "volumeRound": 20,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 2055,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 2708,
+            "bought": 0,
+            "sold": 66,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 9200,
+            "bought": 0,
+            "sold": 26,
+            "held": 4,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 4800,
+            "bought": 0,
+            "sold": 40,
+            "held": 3201,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 30274,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 14900,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 100,
+            "bought": 441,
+            "sold": 244,
+            "held": 197,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": 2936212
+          },
+          {
+            "player": "서출구",
+            "rank": 2,
+            "assetValue": 1954150
+          },
+          {
+            "player": "오현민",
+            "rank": 3,
+            "assetValue": 1781579
+          },
+          {
+            "player": "김동재",
+            "rank": 4,
+            "assetValue": 1780434
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": 1626264
+          },
+          {
+            "player": "하석진",
+            "rank": 6,
+            "assetValue": 1019919
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": 1181195
+          },
+          {
+            "player": "존박",
+            "rank": 8,
+            "assetValue": 1109358
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": 884119
+          },
+          {
+            "player": "유리사",
+            "rank": 10,
+            "assetValue": 860042
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": 133442
+          },
+          {
+            "player": "신동",
+            "rank": 12,
+            "assetValue": 47689
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": [
+        {
+          "type": "secret",
+          "player": null,
+          "stock": "electronics",
+          "effectiveFromRound": 22,
+          "effectiveThroughRound": 23
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 22,
+      "openingBoard": {
+        "volumeRound": 21,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 1849,
+            "bought": 8,
+            "sold": 0,
+            "held": 8,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 2437,
+            "bought": 9,
+            "sold": 0,
+            "held": 9,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 8000,
+            "bought": 9,
+            "sold": 3,
+            "held": 10,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 3300,
+            "bought": 0,
+            "sold": 3201,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 34209,
+            "bought": 400,
+            "sold": 0,
+            "held": 400,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 14200,
+            "bought": 2353,
+            "sold": 2198,
+            "held": 155,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 23,
+      "openingBoard": {
+        "volumeRound": 22,
+        "assetVisibility": "secret",
+        "market": {
+          "finance": {
+            "price": 1664,
+            "bought": 0,
+            "sold": 0,
+            "held": 8,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 2193,
+            "bought": 0,
+            "sold": 9,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 7200,
+            "bought": 4,
+            "sold": 0,
+            "held": 14,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 2800,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 38656,
+            "bought": 113,
+            "sold": 50,
+            "held": 463,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 13500,
+            "bought": 10,
+            "sold": 155,
+            "held": 10,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": null,
+            "bought": null,
+            "sold": null,
+            "held": null,
+            "visibility": "secret"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": null
+          },
+          {
+            "player": "서출구",
+            "rank": 2,
+            "assetValue": null
+          },
+          {
+            "player": "오현민",
+            "rank": 3,
+            "assetValue": null
+          },
+          {
+            "player": "김동재",
+            "rank": 4,
+            "assetValue": null
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": null
+          },
+          {
+            "player": "하석진",
+            "rank": 6,
+            "assetValue": null
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": null
+          },
+          {
+            "player": "존박",
+            "rank": 8,
+            "assetValue": null
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": null
+          },
+          {
+            "player": "유리사",
+            "rank": 10,
+            "assetValue": null
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": null
+          },
+          {
+            "player": "신동",
+            "rank": 12,
+            "assetValue": null
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    },
+    {
+      "phase": "regular",
+      "number": 24,
+      "openingBoard": {
+        "volumeRound": 23,
+        "assetVisibility": "public",
+        "market": {
+          "finance": {
+            "price": 1497,
+            "bought": 0,
+            "sold": 0,
+            "held": 8,
+            "visibility": "public"
+          },
+          "construction": {
+            "price": 1973,
+            "bought": 2105,
+            "sold": 2105,
+            "held": 0,
+            "visibility": "public"
+          },
+          "steel": {
+            "price": 2800,
+            "bought": 23,
+            "sold": 1,
+            "held": 36,
+            "visibility": "public"
+          },
+          "entertainment": {
+            "price": 2400,
+            "bought": 0,
+            "sold": 0,
+            "held": 0,
+            "visibility": "public"
+          },
+          "security": {
+            "price": 37656,
+            "bought": 0,
+            "sold": 438,
+            "held": 25,
+            "visibility": "public"
+          },
+          "tech": {
+            "price": 12800,
+            "bought": 990,
+            "sold": 1000,
+            "held": 0,
+            "visibility": "public"
+          },
+          "electronics": {
+            "price": 100,
+            "bought": 461800,
+            "sold": 461861,
+            "held": 72,
+            "visibility": "public"
+          }
+        },
+        "standings": [
+          {
+            "player": "장동민",
+            "rank": 1,
+            "assetValue": 3660902
+          },
+          {
+            "player": "서출구",
+            "rank": 2,
+            "assetValue": 2490598
+          },
+          {
+            "player": "오현민",
+            "rank": 3,
+            "assetValue": 2267735
+          },
+          {
+            "player": "김동재",
+            "rank": 4,
+            "assetValue": 2264151
+          },
+          {
+            "player": "현경렬",
+            "rank": 5,
+            "assetValue": 1979076
+          },
+          {
+            "player": "하석진",
+            "rank": 6,
+            "assetValue": 1586899
+          },
+          {
+            "player": "재재",
+            "rank": 7,
+            "assetValue": 1195747
+          },
+          {
+            "player": "존박",
+            "rank": 8,
+            "assetValue": 1190968
+          },
+          {
+            "player": "정현규",
+            "rank": 9,
+            "assetValue": 1127197
+          },
+          {
+            "player": "유리사",
+            "rank": 10,
+            "assetValue": 946217
+          },
+          {
+            "player": "정원영",
+            "rank": 11,
+            "assetValue": 142182
+          },
+          {
+            "player": "신동",
+            "rank": 12,
+            "assetValue": 47689
+          }
+        ]
+      },
+      "ruleReveals": [],
+      "events": []
+    }
+  ],
+  "pieces": {
+    "김동재": {
+      "before": 1,
+      "after": 2
+    },
+    "서출구": {
+      "before": 3,
+      "after": 3
+    },
+    "신동": {
+      "before": 1,
+      "after": 0
+    },
+    "오현민": {
+      "before": 2,
+      "after": 3
+    },
+    "유리사": {
+      "before": 2,
+      "after": 0
+    },
+    "장동민": {
+      "before": 5,
+      "after": 3
+    },
+    "재재": {
+      "before": 1,
+      "after": 1
+    },
+    "정원영": {
+      "before": 1,
+      "after": 0
+    },
+    "정현규": {
+      "before": 3,
+      "after": 2
+    },
+    "존박": {
+      "before": 1,
+      "after": 0
+    },
+    "하석진": {
+      "before": 5,
+      "after": 5
+    },
+    "현경렬": {
+      "before": 2,
+      "after": 2
+    }
+  },
+  "results": {
+    "standings": [
+      {
+        "player": "장동민",
+        "rank": 1,
+        "assetValue": 3563702,
+        "piecesAwarded": 2,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "player": "서출구",
+        "rank": 2,
+        "assetValue": 2490598,
+        "piecesAwarded": 1,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "player": "오현민",
+        "rank": 3,
+        "assetValue": 2267735,
+        "piecesAwarded": 1,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "player": "김동재",
+        "rank": 4,
+        "assetValue": 2264151,
+        "piecesAwarded": 1,
+        "assignedArea": "living",
+        "finalArea": "living"
+      },
+      {
+        "player": "현경렬",
+        "rank": 5,
+        "assetValue": 1957476,
+        "piecesAwarded": 1,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "player": "하석진",
+        "rank": 6,
+        "assetValue": 1547899,
+        "piecesAwarded": 1,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "player": "재재",
+        "rank": 7,
+        "assetValue": 1195747,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "player": "존박",
+        "rank": 8,
+        "assetValue": 1190968,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "player": "정현규",
+        "rank": 9,
+        "assetValue": 1027297,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "player": "유리사",
+        "rank": 10,
+        "assetValue": 946217,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "living"
+      },
+      {
+        "player": "정원영",
+        "rank": 11,
+        "assetValue": 142182,
+        "piecesAwarded": 0,
+        "assignedArea": "prison",
+        "finalArea": "prison"
+      },
+      {
+        "player": "신동",
+        "rank": 12,
+        "assetValue": 47689,
+        "piecesAwarded": 0,
+        "assignedArea": "exiled",
+        "finalArea": "exiled"
+      }
+    ],
+    "tokens": [
+      {
+        "type": "alliance",
+        "awardedTo": "장동민",
+        "usedOn": "유리사"
+      }
+    ],
+    "finalMarket": null
+  }
+}

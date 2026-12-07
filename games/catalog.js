@@ -1,0 +1,26 @@
+import { rouletteView } from './roulette.js';
+import { loopFenceView } from './loop-fence.js';
+import { piggyBankView } from './piggy-bank.js';
+import { secretCodeView } from './secret-code.js';
+import { differenceView, bindDifference } from './difference.js';
+import { bindStockMarket, stockMarketView } from './mystery-stock-market.js';
+
+export const games = new Map([
+  ['secret-code', {name: '비밀 코드', type: '유배지 매치', view: secretCodeView}],
+  ['piggy-bank', {name: '돼지 저금통', type: '감옥 매치', view: piggyBankView}],
+  ['loop-fence', {name: '울타리 치기', type: '유배지 매치', view: loopFenceView}],
+  ['mystery-stock-market', {name: '미스터리 거래소', type: '메인 매치', view: stockMarketView, bind: bindStockMarket}],
+  ['russian-roulette', {name: '러시안 룰렛', type: '감옥 매치', view: rouletteView}],
+  ['spot-the-difference', {name: '달라진 그림 찾기', type: '유배지 매치', view: differenceView, bind: bindDifference}],
+]);
+
+// Game names without a registry entry are listed in the season but have no route.
+export const days = [
+  ['양자택일', '무거운 13'],
+  ['미스터리 거래소', '러시안 룰렛', '달라진 그림 찾기', '피스 퍼즐'],
+  ['보석 암시장', '돼지 저금통', '비밀 코드', '울타리 치기'],
+  ['경매 빙고', '벽바둑Ⅱ', '대칭 퍼즐', '신의 시험'],
+  ['히든 워드', '수식의 탑', '만국기', '네모 세기', '신의 시험'],
+  ['HIT, STAY', '그라데이션', '포인트 오목'],
+  ['카드 장기', '컬러 링크', '수식 신호등'],
+];

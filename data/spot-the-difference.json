@@ -1,0 +1,887 @@
+{
+  "players": [
+    "넉살",
+    "스텔라장",
+    "신동",
+    "홍진호"
+  ],
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "imageNumber": 1,
+      "targets": [
+        {
+          "id": 1,
+          "label": "바위 위의 풀",
+          "box": [
+            0.24375,
+            0.77222,
+            0.05156,
+            0.11111
+          ]
+        },
+        {
+          "id": 2,
+          "label": "곰 조끼의 주머니",
+          "box": [
+            0.62656,
+            0.6125,
+            0.03906,
+            0.08194
+          ]
+        },
+        {
+          "id": 3,
+          "label": "냄비 옆의 뚜껑",
+          "box": [
+            0.66797,
+            0.425,
+            0.04922,
+            0.05833
+          ]
+        },
+        {
+          "id": 4,
+          "label": "토끼의 장화 색",
+          "box": [
+            0.70937,
+            0.26528,
+            0.06719,
+            0.06944
+          ]
+        },
+        {
+          "id": 5,
+          "label": "오른쪽 모자 밑의 천 색",
+          "box": [
+            0.85313,
+            0.54028,
+            0.14687,
+            0.14722
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "player": "넉살",
+          "marksComplete": true,
+          "scoreDelta": 4,
+          "marks": [
+            {
+              "point": [
+                0.2723,
+                0.809
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.7235,
+                0.2884
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.6861,
+                0.4419
+              ],
+              "targetId": 3,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.9501,
+                0.5955
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.9397,
+                0.8127
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            }
+          ]
+        },
+        {
+          "player": "스텔라장",
+          "marksComplete": null,
+          "scoreDelta": 3,
+          "marks": [
+            {
+              "point": [
+                0.2744,
+                0.809
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.7256,
+                0.2959
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.9522,
+                0.5955
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        },
+        {
+          "player": "신동",
+          "marksComplete": null,
+          "scoreDelta": 2,
+          "marks": [
+            {
+              "point": [
+                0.7235,
+                0.2846
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.6881,
+                0.4419
+              ],
+              "targetId": 3,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.4407,
+                0.4981
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            }
+          ]
+        },
+        {
+          "player": "홍진호",
+          "marksComplete": true,
+          "scoreDelta": 3,
+          "marks": [
+            {
+              "point": [
+                0.2723,
+                0.824
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.6881,
+                0.4419
+              ],
+              "targetId": 3,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.7256,
+                0.2884
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.8046,
+                0.236
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.5946,
+                0.6704
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            }
+          ]
+        }
+      ],
+      "scoresAfter": {
+        "넉살": 4,
+        "스텔라장": 3,
+        "신동": 2,
+        "홍진호": 3
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "imageNumber": 2,
+      "targets": [
+        {
+          "id": 1,
+          "label": "위쪽 상자에 담긴 채소 색",
+          "box": [
+            0.18828,
+            0.09167,
+            0.08281,
+            0.06667
+          ]
+        },
+        {
+          "id": 2,
+          "label": "줄무늬 옷을 입은 아이의 머리",
+          "box": [
+            0.18125,
+            0.26667,
+            0.07344,
+            0.11667
+          ]
+        },
+        {
+          "id": 3,
+          "label": "장을 보는 손님의 겉옷 색",
+          "box": [
+            0.27969,
+            0.40278,
+            0.14688,
+            0.21389
+          ]
+        },
+        {
+          "id": 4,
+          "label": "오른쪽 손님 손에 든 컵",
+          "box": [
+            0.69844,
+            0.43611,
+            0.04141,
+            0.07639
+          ]
+        },
+        {
+          "id": 5,
+          "label": "아래쪽 저울의 바늘",
+          "box": [
+            0.16328,
+            0.87222,
+            0.04063,
+            0.07778
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "player": "넉살",
+          "marksComplete": true,
+          "scoreDelta": 4,
+          "marks": [
+            {
+              "point": [
+                0.2225,
+                0.0936
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.4886,
+                0.0637
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.2037,
+                0.3221
+              ],
+              "targetId": 2,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.711,
+                0.4682
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.1746,
+                0.9213
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        },
+        {
+          "player": "스텔라장",
+          "marksComplete": true,
+          "scoreDelta": 4,
+          "marks": [
+            {
+              "point": [
+                0.2225,
+                0.0936
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.2037,
+                0.3221
+              ],
+              "targetId": 2,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.7131,
+                0.4682
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.8046,
+                0.573
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.1746,
+                0.9213
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        },
+        {
+          "player": "신동",
+          "marksComplete": true,
+          "scoreDelta": 4,
+          "marks": [
+            {
+              "point": [
+                0.2225,
+                0.0936
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.2017,
+                0.3184
+              ],
+              "targetId": 2,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.5094,
+                0.3858
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.711,
+                0.4644
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.1746,
+                0.9176
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        },
+        {
+          "player": "홍진호",
+          "marksComplete": true,
+          "scoreDelta": 4,
+          "marks": [
+            {
+              "point": [
+                0.2225,
+                0.0936
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.4948,
+                0.0674
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.2037,
+                0.3221
+              ],
+              "targetId": 2,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.7131,
+                0.4644
+              ],
+              "targetId": 4,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.1767,
+                0.9139
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        }
+      ],
+      "scoresAfter": {
+        "넉살": 8,
+        "스텔라장": 7,
+        "신동": 6,
+        "홍진호": 7
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "imageNumber": 3,
+      "targets": [
+        {
+          "id": 1,
+          "label": "하늘의 구름",
+          "box": [
+            0.26406,
+            0.06806,
+            0.09375,
+            0.0625
+          ]
+        },
+        {
+          "id": 2,
+          "label": "돌고래가 쓴 모자",
+          "box": [
+            0.16562,
+            0.26667,
+            0.07109,
+            0.08611
+          ]
+        },
+        {
+          "id": 3,
+          "label": "가운데 줄무늬 파라솔의 색",
+          "box": [
+            0.45469,
+            0.54167,
+            0.15156,
+            0.15139
+          ]
+        },
+        {
+          "id": 4,
+          "label": "초록색 반바지를 입은 아이의 신발",
+          "box": [
+            0.77266,
+            0.56111,
+            0.04141,
+            0.07639
+          ]
+        },
+        {
+          "id": 5,
+          "label": "오른쪽 끝 서핑보드의 무늬",
+          "box": [
+            0.95469,
+            0.30694,
+            0.04531,
+            0.18056
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "player": "넉살",
+          "marksComplete": null,
+          "scoreDelta": 1,
+          "marks": [
+            {
+              "point": [
+                0.3451,
+                0.1386
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.7297,
+                0.0936
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.684,
+                0.5019
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.9667,
+                0.3895
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        },
+        {
+          "player": "스텔라장",
+          "marksComplete": true,
+          "scoreDelta": 3,
+          "marks": [
+            {
+              "point": [
+                0.2994,
+                0.0637
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.1913,
+                0.2959
+              ],
+              "targetId": 2,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.5322,
+                0.1948
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.9688,
+                0.3933
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.0499,
+                0.8951
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            }
+          ]
+        },
+        {
+          "player": "신동",
+          "marksComplete": true,
+          "scoreDelta": 3,
+          "marks": [
+            {
+              "point": [
+                0.2994,
+                0.0749
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.1913,
+                0.2959
+              ],
+              "targetId": 2,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.4324,
+                0.4195
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.8981,
+                0.5356
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.9667,
+                0.397
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        },
+        {
+          "player": "홍진호",
+          "marksComplete": null,
+          "scoreDelta": 1,
+          "marks": [
+            {
+              "point": [
+                0.0852,
+                0.4532
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.1185,
+                0.8577
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.9023,
+                0.5356
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.9688,
+                0.4007
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        }
+      ],
+      "scoresAfter": {
+        "넉살": 9,
+        "스텔라장": 10,
+        "신동": 9,
+        "홍진호": 8
+      }
+    },
+    {
+      "phase": "tiebreaker",
+      "number": 1,
+      "imageNumber": 4,
+      "targets": [
+        {
+          "id": 1,
+          "label": "창밖 건물의 창문",
+          "box": [
+            0.40703,
+            0.14722,
+            0.05625,
+            0.12361
+          ]
+        },
+        {
+          "id": 2,
+          "label": "선반에 놓인 화분",
+          "box": [
+            0.76484,
+            0.15,
+            0.04453,
+            0.06944
+          ]
+        },
+        {
+          "id": 3,
+          "label": "바리스타가 커피를 따르는 부분",
+          "box": [
+            0.23203,
+            0.37639,
+            0.09688,
+            0.15139
+          ]
+        },
+        {
+          "id": 4,
+          "label": "왼쪽 강아지의 눈썹",
+          "box": [
+            0.06016,
+            0.65278,
+            0.05781,
+            0.07639
+          ]
+        },
+        {
+          "id": 5,
+          "label": "오른쪽 테이블 아래의 바지 색",
+          "box": [
+            0.81719,
+            0.89306,
+            0.09531,
+            0.09861
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "player": "넉살",
+          "marksComplete": true,
+          "scoreDelta": 3,
+          "marks": [
+            {
+              "point": [
+                0.4423,
+                0.224
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.8432,
+                0.088
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.2844,
+                0.438
+              ],
+              "targetId": 3,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.6327,
+                0.734
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.8679,
+                0.906
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        },
+        {
+          "player": "신동",
+          "marksComplete": true,
+          "scoreDelta": 4,
+          "marks": [
+            {
+              "point": [
+                0.4444,
+                0.2251
+              ],
+              "targetId": 1,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.7973,
+                0.168
+              ],
+              "targetId": 2,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.2833,
+                0.45
+              ],
+              "targetId": 3,
+              "verdict": "correct"
+            },
+            {
+              "point": [
+                0.458,
+                0.686
+              ],
+              "targetId": null,
+              "verdict": "incorrect"
+            },
+            {
+              "point": [
+                0.8645,
+                0.928
+              ],
+              "targetId": 5,
+              "verdict": "correct"
+            }
+          ]
+        }
+      ],
+      "scoresAfter": null
+    }
+  ],
+  "pieces": {
+    "넉살": { "before": 0, "after": 0 },
+    "스텔라장": { "before": 0, "after": 0 },
+    "신동": { "before": 0, "after": 0 },
+    "홍진호": { "before": 0, "after": 0 }
+  },
+  "results": {
+    "넉살": 0,
+    "스텔라장": 1,
+    "신동": 1,
+    "홍진호": 0
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1047" height="334" viewBox="0 0 1047 334">
+  <title>Three puzzles — eight independent pieces</title>
+  <g id="green" fill="#00c968" stroke="#009e53" stroke-width="1.2" stroke-linejoin="round">
+    <polygon id="green-1" points="153,29 7,136 33,165 154,186 126,130"/>
+    <polygon id="green-2" points="153,29 302,133 213,231 181,130"/>
+    <polygon id="green-3" points="33,165 154,186 181,130 213,231 155,297"/>
+  </g>
+  <g id="red" fill="#e92536" stroke="#b91f30" stroke-width="1.2" stroke-linejoin="round">
+    <polygon id="red-1" points="374,102 378,213 453,209 456,293 514,230"/>
+    <polygon id="red-2" points="374,102 565,92 575,284"/>
+    <polygon id="red-3" points="565,92 642,89 647,198 571,202"/>
+  </g>
+  <g id="blue" fill="#0051db" stroke="#003ca8" stroke-width="1.2" stroke-linejoin="round">
+    <polygon id="blue-1" points="799,70 850,108 938,94 863,195 912,232 874,283 773,211 810,159 761,122"/>
+    <polygon id="blue-2" points="938,94 978,44 1027,84 988,133 1036,172 960,272 912,232 948,183 900,145"/>
+  </g>
+</svg>

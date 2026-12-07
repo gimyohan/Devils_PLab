@@ -1,0 +1,49 @@
+import { createServer } from 'node:http';
+import { readdir, readFile } from 'node:fs/promises';
+import { extname } from 'node:path';
+
+const root = new URL('./', import.meta.url);
+const publicFiles = new Set([
+  'index.html', 'styles.css', 'app.js', 'ui/html.js', 'ui/navigation.js',
+  'games/catalog.js', 'games/roulette.js', 'games/difference.js', 'games/difference.css',
+  'games/mystery-stock-market.js', 'games/loop-fence.js', 'games/piggy-bank.js', 'games/secret-code.js',
+  'games/stock-charts.js', 'games/stock-charts.css',
+  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'research/roulette.pdf',
+]);
+for (let round = 1; round <= 4; round++) {
+  for (const version of ['original', 'changed']) {
+    publicFiles.add(`assets/spot-the-difference/round-${round}-${version}.png`);
+  }
+}
+const types = {
+  '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8',
+  '.png': 'image/png', '.webp': 'image/webp', '.pdf': 'application/pdf',
+};
+const portraitDir = 'assets/season-3-players/';
+for (const entry of await readdir(new URL(portraitDir, root), { withFileTypes: true })) {
+  if (entry.isFile() && entry.name.endsWith('.webp')) publicFiles.add(portraitDir + encodeURIComponent(entry.name));
+}
+const tokenDir = 'assets/tokens/';
+for (const entry of await readdir(new URL(tokenDir, root), { withFileTypes: true })) {
+  if (entry.isFile() && entry.name.endsWith('.png')) publicFiles.add(tokenDir + encodeURIComponent(entry.name));
+}
+for (const state of ['present', 'empty', 'unknown']) {
+  publicFiles.add(`assets/russian-roulette/bullet-${state}.png`);
+}
+const server = createServer(async (request, response) => {
+  const pathname = request.url.split('?')[0];
+  const file = pathname === '/' ? 'index.html' : pathname.slice(1);
+  if (!publicFiles.has(file)) return response.writeHead(404).end();
+  try {
+    const content = await readFile(new URL(file, root));
+    response.writeHead(200, { 'Content-Type': types[extname(file)], 'Cache-Control': 'no-store' });
+    response.end(content);
+  } catch (error) {
+    console.error(error);
+    response.writeHead(500).end();
+  }
+});
+server.listen(Number(process.env.PORT ?? 4173), '127.0.0.1', () => {
+  console.log(`DPLab · http://127.0.0.1:${server.address().port}`);
+});

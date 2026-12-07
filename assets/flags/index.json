@@ -1,0 +1,608 @@
+{
+  "AE": {
+    "file": "AE.svg",
+    "nameKo": "아랍에미리트",
+    "sourceUrl": "https://flagcdn.com/ae.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%84%EB%9E%8D%EC%97%90%EB%AF%B8%EB%A6%AC%ED%8A%B8%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "AL": {
+    "file": "AL.svg",
+    "nameKo": "알바니아",
+    "sourceUrl": "https://flagcdn.com/al.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%8C%EB%B0%94%EB%8B%88%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "AM": {
+    "file": "AM.svg",
+    "nameKo": "아르메니아",
+    "sourceUrl": "https://flagcdn.com/am.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%84%EB%A5%B4%EB%A9%94%EB%8B%88%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "AR": {
+    "file": "AR.svg",
+    "nameKo": "아르헨티나",
+    "sourceUrl": "https://flagcdn.com/ar.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%84%EB%A5%B4%ED%97%A8%ED%8B%B0%EB%82%98%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "AT": {
+    "file": "AT.svg",
+    "nameKo": "오스트리아",
+    "sourceUrl": "https://flagcdn.com/at.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%98%A4%EC%8A%A4%ED%8A%B8%EB%A6%AC%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "AZ": {
+    "file": "AZ.svg",
+    "nameKo": "아제르바이잔",
+    "sourceUrl": "https://flagcdn.com/az.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%84%EC%A0%9C%EB%A5%B4%EB%B0%94%EC%9D%B4%EC%9E%94%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "BB": {
+    "file": "BB.svg",
+    "nameKo": "바베이도스",
+    "sourceUrl": "https://flagcdn.com/bb.svg",
+    "namuReference": "https://namu.moe/w/%EB%B0%94%EB%B2%A0%EC%9D%B4%EB%8F%84%EC%8A%A4"
+  },
+  "BE": {
+    "file": "BE.svg",
+    "nameKo": "벨기에",
+    "sourceUrl": "https://flagcdn.com/be.svg",
+    "namuReference": "https://namu.moe/w/%EB%B2%A8%EA%B8%B0%EC%97%90"
+  },
+  "BG": {
+    "file": "BG.svg",
+    "nameKo": "불가리아",
+    "sourceUrl": "https://flagcdn.com/bg.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%B6%88%EA%B0%80%EB%A6%AC%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "BH": {
+    "file": "BH.svg",
+    "nameKo": "바레인",
+    "sourceUrl": "https://flagcdn.com/bh.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%B0%94%EB%A0%88%EC%9D%B8%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "BI": {
+    "file": "BI.svg",
+    "nameKo": "부룬디",
+    "sourceUrl": "https://flagcdn.com/bi.svg",
+    "namuReference": "https://namu.moe/w/%EB%B6%80%EB%A3%AC%EB%94%94"
+  },
+  "BJ": {
+    "file": "BJ.svg",
+    "nameKo": "베냉",
+    "sourceUrl": "https://flagcdn.com/bj.svg",
+    "namuReference": "https://namu.moe/w/%EB%B2%A0%EB%83%89"
+  },
+  "BN": {
+    "file": "BN.svg",
+    "nameKo": "브루나이",
+    "sourceUrl": "https://flagcdn.com/bn.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%B8%8C%EB%A3%A8%EB%82%98%EC%9D%B4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "BO": {
+    "file": "BO.svg",
+    "nameKo": "볼리비아",
+    "sourceUrl": "https://flagcdn.com/bo.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%B3%BC%EB%A6%AC%EB%B9%84%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "BR": {
+    "file": "BR.svg",
+    "nameKo": "브라질",
+    "sourceUrl": "https://flagcdn.com/br.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%B8%8C%EB%9D%BC%EC%A7%88%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "BS": {
+    "file": "BS.svg",
+    "nameKo": "바하마",
+    "sourceUrl": "https://flagcdn.com/bs.svg",
+    "namuReference": "https://namu.moe/w/%EB%B0%94%ED%95%98%EB%A7%88"
+  },
+  "BT": {
+    "file": "BT.svg",
+    "nameKo": "부탄",
+    "sourceUrl": "https://flagcdn.com/bt.svg",
+    "namuReference": "https://namu.moe/w/%EB%B6%80%ED%83%84"
+  },
+  "BW": {
+    "file": "BW.svg",
+    "nameKo": "보츠와나",
+    "sourceUrl": "https://flagcdn.com/bw.svg",
+    "namuReference": "https://namu.moe/w/%EB%B3%B4%EC%B8%A0%EC%99%80%EB%82%98"
+  },
+  "BY": {
+    "file": "BY.svg",
+    "nameKo": "벨라루스",
+    "sourceUrl": "https://flagcdn.com/by.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%B2%A8%EB%9D%BC%EB%A3%A8%EC%8A%A4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "CG": {
+    "file": "CG.svg",
+    "nameKo": "콩고 공화국",
+    "sourceUrl": "https://flagcdn.com/cg.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%BD%A9%EA%B3%A0%20%EA%B3%B5%ED%99%94%EA%B5%AD%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "CI": {
+    "file": "CI.svg",
+    "nameKo": "코트디부아르",
+    "sourceUrl": "https://flagcdn.com/ci.svg",
+    "namuReference": "https://namu.moe/w/%EC%BD%94%ED%8A%B8%EB%94%94%EB%B6%80%EC%95%84%EB%A5%B4"
+  },
+  "CL": {
+    "file": "CL.svg",
+    "nameKo": "칠레",
+    "sourceUrl": "https://flagcdn.com/cl.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%B9%A0%EB%A0%88%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "CM": {
+    "file": "CM.svg",
+    "nameKo": "카메룬",
+    "sourceUrl": "https://flagcdn.com/cm.svg",
+    "namuReference": "https://namu.moe/w/%EC%B9%B4%EB%A9%94%EB%A3%AC"
+  },
+  "CO": {
+    "file": "CO.svg",
+    "nameKo": "콜롬비아",
+    "sourceUrl": "https://flagcdn.com/co.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%BD%9C%EB%A1%AC%EB%B9%84%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "CU": {
+    "file": "CU.svg",
+    "nameKo": "쿠바",
+    "sourceUrl": "https://flagcdn.com/cu.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%BF%A0%EB%B0%94%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "CV": {
+    "file": "CV.svg",
+    "nameKo": "카보베르데",
+    "sourceUrl": "https://flagcdn.com/cv.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%B9%B4%EB%B3%B4%EB%B2%A0%EB%A5%B4%EB%8D%B0%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "CZ": {
+    "file": "CZ.svg",
+    "nameKo": "체코",
+    "sourceUrl": "https://flagcdn.com/cz.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%B2%B4%EC%BD%94%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "DK": {
+    "file": "DK.svg",
+    "nameKo": "덴마크",
+    "sourceUrl": "https://flagcdn.com/dk.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%8D%B4%EB%A7%88%ED%81%AC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "DZ": {
+    "file": "DZ.svg",
+    "nameKo": "알제리",
+    "sourceUrl": "https://flagcdn.com/dz.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%8C%EC%A0%9C%EB%A6%AC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "EE": {
+    "file": "EE.svg",
+    "nameKo": "에스토니아",
+    "sourceUrl": "https://flagcdn.com/ee.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%97%90%EC%8A%A4%ED%86%A0%EB%8B%88%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "EG": {
+    "file": "EG.svg",
+    "nameKo": "이집트",
+    "sourceUrl": "https://flagcdn.com/eg.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%9D%B4%EC%A7%91%ED%8A%B8%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "ET": {
+    "file": "ET.svg",
+    "nameKo": "에티오피아",
+    "sourceUrl": "https://flagcdn.com/et.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "FI": {
+    "file": "FI.svg",
+    "nameKo": "핀란드",
+    "sourceUrl": "https://flagcdn.com/fi.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%95%80%EB%9E%80%EB%93%9C%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "FM": {
+    "file": "FM.svg",
+    "nameKo": "미크로네시아 연방",
+    "sourceUrl": "https://flagcdn.com/fm.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%AF%B8%ED%81%AC%EB%A1%9C%EB%84%A4%EC%8B%9C%EC%95%84%20%EC%97%B0%EB%B0%A9%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "FR": {
+    "file": "FR.svg",
+    "nameKo": "프랑스",
+    "sourceUrl": "https://flagcdn.com/fr.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%94%84%EB%9E%91%EC%8A%A4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "GA": {
+    "file": "GA.svg",
+    "nameKo": "가봉",
+    "sourceUrl": "https://flagcdn.com/ga.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EA%B0%80%EB%B4%89%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "GD": {
+    "file": "GD.svg",
+    "nameKo": "그레나다",
+    "sourceUrl": "https://flagcdn.com/gd.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EA%B7%B8%EB%A0%88%EB%82%98%EB%8B%A4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "GM": {
+    "file": "GM.svg",
+    "nameKo": "감비아",
+    "sourceUrl": "https://flagcdn.com/gm.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EA%B0%90%EB%B9%84%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "GN": {
+    "file": "GN.svg",
+    "nameKo": "기니",
+    "sourceUrl": "https://flagcdn.com/gn.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EA%B8%B0%EB%8B%88%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "GT": {
+    "file": "GT.svg",
+    "nameKo": "과테말라",
+    "sourceUrl": "https://flagcdn.com/gt.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EA%B3%BC%ED%85%8C%EB%A7%90%EB%9D%BC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "GW": {
+    "file": "GW.svg",
+    "nameKo": "기니비사우",
+    "sourceUrl": "https://flagcdn.com/gw.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EA%B8%B0%EB%8B%88%EB%B9%84%EC%82%AC%EC%9A%B0%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "HN": {
+    "file": "HN.svg",
+    "nameKo": "온두라스",
+    "sourceUrl": "https://flagcdn.com/hn.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%98%A8%EB%91%90%EB%9D%BC%EC%8A%A4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "HR": {
+    "file": "HR.svg",
+    "nameKo": "크로아티아",
+    "sourceUrl": "https://flagcdn.com/hr.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%81%AC%EB%A1%9C%EC%95%84%ED%8B%B0%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "HU": {
+    "file": "HU.svg",
+    "nameKo": "헝가리",
+    "sourceUrl": "https://flagcdn.com/hu.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%97%9D%EA%B0%80%EB%A6%AC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "IE": {
+    "file": "IE.svg",
+    "nameKo": "아일랜드",
+    "sourceUrl": "https://flagcdn.com/ie.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "IN": {
+    "file": "IN.svg",
+    "nameKo": "인도",
+    "sourceUrl": "https://flagcdn.com/in.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%9D%B8%EB%8F%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "IQ": {
+    "file": "IQ.svg",
+    "nameKo": "이라크",
+    "sourceUrl": "https://flagcdn.com/iq.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%9D%B4%EB%9D%BC%ED%81%AC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "IS": {
+    "file": "IS.svg",
+    "nameKo": "아이슬란드",
+    "sourceUrl": "https://flagcdn.com/is.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%95%84%EC%9D%B4%EC%8A%AC%EB%9E%80%EB%93%9C%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "JM": {
+    "file": "JM.svg",
+    "nameKo": "자메이카",
+    "sourceUrl": "https://flagcdn.com/jm.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%9E%90%EB%A9%94%EC%9D%B4%EC%B9%B4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "JO": {
+    "file": "JO.svg",
+    "nameKo": "요르단",
+    "sourceUrl": "https://flagcdn.com/jo.svg",
+    "namuReference": "https://namu.moe/w/%EC%9A%94%EB%A5%B4%EB%8B%A8"
+  },
+  "KE": {
+    "file": "KE.svg",
+    "nameKo": "케냐",
+    "sourceUrl": "https://flagcdn.com/ke.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%BC%80%EB%83%90%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "KM": {
+    "file": "KM.svg",
+    "nameKo": "코모로",
+    "sourceUrl": "https://flagcdn.com/km.svg",
+    "namuReference": "https://namu.moe/w/%EC%BD%94%EB%AA%A8%EB%A1%9C"
+  },
+  "KW": {
+    "file": "KW.svg",
+    "nameKo": "쿠웨이트",
+    "sourceUrl": "https://flagcdn.com/kw.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%BF%A0%EC%9B%A8%EC%9D%B4%ED%8A%B8%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "LB": {
+    "file": "LB.svg",
+    "nameKo": "레바논",
+    "sourceUrl": "https://flagcdn.com/lb.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A0%88%EB%B0%94%EB%85%BC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "LC": {
+    "file": "LC.svg",
+    "nameKo": "세인트루시아",
+    "sourceUrl": "https://flagcdn.com/lc.svg",
+    "namuReference": "https://namu.moe/w/%EC%84%B8%EC%9D%B8%ED%8A%B8%EB%A3%A8%EC%8B%9C%EC%95%84"
+  },
+  "LS": {
+    "file": "LS.svg",
+    "nameKo": "레소토",
+    "sourceUrl": "https://flagcdn.com/ls.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A0%88%EC%86%8C%ED%86%A0%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "LU": {
+    "file": "LU.svg",
+    "nameKo": "룩셈부르크",
+    "sourceUrl": "https://flagcdn.com/lu.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A3%A9%EC%85%88%EB%B6%80%EB%A5%B4%ED%81%AC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "LY": {
+    "file": "LY.svg",
+    "nameKo": "리비아",
+    "sourceUrl": "https://flagcdn.com/ly.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A6%AC%EB%B9%84%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "MA": {
+    "file": "MA.svg",
+    "nameKo": "모로코",
+    "sourceUrl": "https://flagcdn.com/ma.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%AA%A8%EB%A1%9C%EC%BD%94%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "MC": {
+    "file": "MC.svg",
+    "nameKo": "모나코",
+    "sourceUrl": "https://flagcdn.com/mc.svg",
+    "namuReference": "https://namu.moe/w/%EB%AA%A8%EB%82%98%EC%BD%94"
+  },
+  "MG": {
+    "file": "MG.svg",
+    "nameKo": "마다가스카르",
+    "sourceUrl": "https://flagcdn.com/mg.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A7%88%EB%8B%A4%EA%B0%80%EC%8A%A4%EC%B9%B4%EB%A5%B4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "MM": {
+    "file": "MM.svg",
+    "nameKo": "미얀마",
+    "sourceUrl": "https://flagcdn.com/mm.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "MN": {
+    "file": "MN.svg",
+    "nameKo": "몽골",
+    "sourceUrl": "https://flagcdn.com/mn.svg",
+    "namuReference": "https://namu.moe/w/%EB%AA%BD%EA%B3%A8"
+  },
+  "MT": {
+    "file": "MT.svg",
+    "nameKo": "몰타",
+    "sourceUrl": "https://flagcdn.com/mt.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%AA%B0%ED%83%80%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "MU": {
+    "file": "MU.svg",
+    "nameKo": "모리셔스",
+    "sourceUrl": "https://flagcdn.com/mu.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%AA%A8%EB%A6%AC%EC%85%94%EC%8A%A4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "MV": {
+    "file": "MV.svg",
+    "nameKo": "몰디브",
+    "sourceUrl": "https://flagcdn.com/mv.svg",
+    "namuReference": "https://namu.moe/w/%EB%AA%B0%EB%94%94%EB%B8%8C"
+  },
+  "MW": {
+    "file": "MW.svg",
+    "nameKo": "말라위",
+    "sourceUrl": "https://flagcdn.com/mw.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A7%90%EB%9D%BC%EC%9C%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "MX": {
+    "file": "MX.svg",
+    "nameKo": "멕시코",
+    "sourceUrl": "https://flagcdn.com/mx.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A9%95%EC%8B%9C%EC%BD%94%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "NG": {
+    "file": "NG.svg",
+    "nameKo": "나이지리아",
+    "sourceUrl": "https://flagcdn.com/ng.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%82%98%EC%9D%B4%EC%A7%80%EB%A6%AC%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "NI": {
+    "file": "NI.svg",
+    "nameKo": "니카라과",
+    "sourceUrl": "https://flagcdn.com/ni.svg",
+    "namuReference": "https://namu.moe/w/%EB%8B%88%EC%B9%B4%EB%9D%BC%EA%B3%BC"
+  },
+  "NL": {
+    "file": "NL.svg",
+    "nameKo": "네덜란드",
+    "sourceUrl": "https://flagcdn.com/nl.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "NO": {
+    "file": "NO.svg",
+    "nameKo": "노르웨이",
+    "sourceUrl": "https://flagcdn.com/no.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "OM": {
+    "file": "OM.svg",
+    "nameKo": "오만",
+    "sourceUrl": "https://flagcdn.com/om.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%98%A4%EB%A7%8C%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "PG": {
+    "file": "PG.svg",
+    "nameKo": "파푸아뉴기니",
+    "sourceUrl": "https://flagcdn.com/pg.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%8C%8C%ED%91%B8%EC%95%84%EB%89%B4%EA%B8%B0%EB%8B%88%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "PH": {
+    "file": "PH.svg",
+    "nameKo": "필리핀",
+    "sourceUrl": "https://flagcdn.com/ph.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%95%84%EB%A6%AC%ED%95%80%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "PL": {
+    "file": "PL.svg",
+    "nameKo": "폴란드",
+    "sourceUrl": "https://flagcdn.com/pl.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%8F%B4%EB%9E%80%EB%93%9C%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "PW": {
+    "file": "PW.svg",
+    "nameKo": "팔라우",
+    "sourceUrl": "https://flagcdn.com/pw.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%8C%94%EB%9D%BC%EC%9A%B0%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "RO": {
+    "file": "RO.svg",
+    "nameKo": "루마니아",
+    "sourceUrl": "https://flagcdn.com/ro.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%A3%A8%EB%A7%88%EB%8B%88%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "RS": {
+    "file": "RS.svg",
+    "nameKo": "세르비아",
+    "sourceUrl": "https://flagcdn.com/rs.svg",
+    "namuReference": "https://namu.moe/w/%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84"
+  },
+  "RW": {
+    "file": "RW.svg",
+    "nameKo": "르완다",
+    "sourceUrl": "https://flagcdn.com/rw.svg",
+    "namuReference": "https://namu.moe/w/%EB%A5%B4%EC%99%84%EB%8B%A4"
+  },
+  "SA": {
+    "file": "SA.svg",
+    "nameKo": "사우디아라비아",
+    "sourceUrl": "https://flagcdn.com/sa.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%82%AC%EC%9A%B0%EB%94%94%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "SC": {
+    "file": "SC.svg",
+    "nameKo": "세이셸",
+    "sourceUrl": "https://flagcdn.com/sc.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%84%B8%EC%9D%B4%EC%85%B8%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "SD": {
+    "file": "SD.svg",
+    "nameKo": "수단",
+    "sourceUrl": "https://flagcdn.com/sd.svg",
+    "namuReference": "https://namu.moe/w/%EC%88%98%EB%8B%A8%20%EA%B3%B5%ED%99%94%EA%B5%AD"
+  },
+  "SG": {
+    "file": "SG.svg",
+    "nameKo": "싱가포르",
+    "sourceUrl": "https://flagcdn.com/sg.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%8B%B1%EA%B0%80%ED%8F%AC%EB%A5%B4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "SI": {
+    "file": "SI.svg",
+    "nameKo": "슬로베니아",
+    "sourceUrl": "https://flagcdn.com/si.svg",
+    "namuReference": "https://namu.moe/w/%EC%8A%AC%EB%A1%9C%EB%B2%A0%EB%8B%88%EC%95%84"
+  },
+  "SK": {
+    "file": "SK.svg",
+    "nameKo": "슬로바키아",
+    "sourceUrl": "https://flagcdn.com/sk.svg",
+    "namuReference": "https://namu.moe/w/%EC%8A%AC%EB%A1%9C%EB%B0%94%ED%82%A4%EC%95%84"
+  },
+  "SL": {
+    "file": "SL.svg",
+    "nameKo": "시에라리온",
+    "sourceUrl": "https://flagcdn.com/sl.svg",
+    "namuReference": "https://namu.moe/w/%EC%8B%9C%EC%97%90%EB%9D%BC%EB%A6%AC%EC%98%A8"
+  },
+  "SN": {
+    "file": "SN.svg",
+    "nameKo": "세네갈",
+    "sourceUrl": "https://flagcdn.com/sn.svg",
+    "namuReference": "https://namu.moe/w/%EC%84%B8%EB%84%A4%EA%B0%88"
+  },
+  "SV": {
+    "file": "SV.svg",
+    "nameKo": "엘살바도르",
+    "sourceUrl": "https://flagcdn.com/sv.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%97%98%EC%82%B4%EB%B0%94%EB%8F%84%EB%A5%B4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "SY": {
+    "file": "SY.svg",
+    "nameKo": "시리아",
+    "sourceUrl": "https://flagcdn.com/sy.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%8B%9C%EB%A6%AC%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "TD": {
+    "file": "TD.svg",
+    "nameKo": "차드",
+    "sourceUrl": "https://flagcdn.com/td.svg",
+    "namuReference": "https://namu.moe/w/%EC%B0%A8%EB%93%9C"
+  },
+  "TL": {
+    "file": "TL.svg",
+    "nameKo": "동티모르",
+    "sourceUrl": "https://flagcdn.com/tl.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%8F%99%ED%8B%B0%EB%AA%A8%EB%A5%B4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "TN": {
+    "file": "TN.svg",
+    "nameKo": "튀니지",
+    "sourceUrl": "https://flagcdn.com/tn.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%8A%80%EB%8B%88%EC%A7%80%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "TO": {
+    "file": "TO.svg",
+    "nameKo": "통가",
+    "sourceUrl": "https://flagcdn.com/to.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%86%B5%EA%B0%80%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "TR": {
+    "file": "TR.svg",
+    "nameKo": "튀르키예",
+    "sourceUrl": "https://flagcdn.com/tr.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%ED%8A%80%EB%A5%B4%ED%82%A4%EC%98%88%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "UG": {
+    "file": "UG.svg",
+    "nameKo": "우간다",
+    "sourceUrl": "https://flagcdn.com/ug.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%9A%B0%EA%B0%84%EB%8B%A4%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "VC": {
+    "file": "VC.svg",
+    "nameKo": "세인트빈센트 그레나딘",
+    "sourceUrl": "https://flagcdn.com/vc.svg",
+    "namuReference": "https://namu.moe/w/%EC%84%B8%EC%9D%B8%ED%8A%B8%EB%B9%88%EC%84%BC%ED%8A%B8%20%EA%B7%B8%EB%A0%88%EB%82%98%EB%94%98"
+  },
+  "VU": {
+    "file": "VU.svg",
+    "nameKo": "바누아투",
+    "sourceUrl": "https://flagcdn.com/vu.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EB%B0%94%EB%88%84%EC%95%84%ED%88%AC%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "WS": {
+    "file": "WS.svg",
+    "nameKo": "사모아",
+    "sourceUrl": "https://flagcdn.com/ws.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%82%AC%EB%AA%A8%EC%95%84%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "YE": {
+    "file": "YE.svg",
+    "nameKo": "예멘",
+    "sourceUrl": "https://flagcdn.com/ye.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%98%88%EB%A9%98%20%EA%B5%AD%EA%B8%B0.svg"
+  },
+  "ZW": {
+    "file": "ZW.svg",
+    "nameKo": "짐바브웨",
+    "sourceUrl": "https://flagcdn.com/zw.svg",
+    "namuReference": "https://namu.moe/w/%ED%8C%8C%EC%9D%BC%3A%EC%A7%90%EB%B0%94%EB%B8%8C%EC%9B%A8%20%EA%B5%AD%EA%B8%B0.svg"
+  }
+}
