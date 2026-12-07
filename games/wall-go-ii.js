@@ -66,7 +66,8 @@ function record(round) {
   for (let i = 0; i < round.turns.length; i += size) {
     const moves = round.turns.slice(i,i+size).map(t => {
       const label = `${t.number}턴 ${t.player} · ${shapeName(pieces.get(t.pieceId))} · ${t.path.map(cell).join(' → ')}`;
-      return `<td><button type="button" data-wall-turn="${t.number}" aria-pressed="${t.number === last}" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}">${pieces.get(t.pieceId).shape === 'round' ? '●' : '■'} ${cell(t.path.at(-1))}</button></td>`;
+      const symbol = pieces.get(t.pieceId).shape === 'round' ? '⬤' : '■';
+      return `<td><button type="button" data-wall-turn="${t.number}" aria-pressed="${t.number === last}" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}"><span class="wall-move-symbol" aria-hidden="true">${symbol}</span> ${cell(t.path.at(-1))}</button></td>`;
     });
     records.push(`<tr><th scope="row">${1+i/size}</th>${moves.join('')}</tr>`);
   }

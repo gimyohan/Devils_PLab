@@ -1,11 +1,16 @@
 import { escapeHtml, mainMatchOutcomePanels, recordPanels, rulesPanels, table } from '../ui/html.js';
 
-const shapes = { circle: ['●', '원'], triangle: ['▲', '세모'], star: ['★', '별'] };
+// The pointed shapes use a wider silhouette to balance the solid circle.
+const shapes = {
+  circle: { name: '원', drawing: '<circle cx="10" cy="10" r="6.3"/>' },
+  triangle: { name: '세모', drawing: '<polygon points="10,2 18,16 2,16"/>' },
+  star: { name: '별', drawing: '<polygon points="10,0.8 12.8,6.8 19.2,7.5 14.4,12 15.7,18.5 10,15.3 4.3,18.5 5.6,12 0.8,7.5 7.2,6.8"/>' },
+};
 const value = item => escapeHtml(item ?? '미확인');
 
 function shape(id) {
-  const [symbol, name] = shapes[id];
-  return `<span aria-label="${name}" title="${name}">${symbol}</span>`;
+  const { name, drawing } = shapes[id];
+  return `<svg class="bingo-shape" viewBox="0 0 20 20" width="18" height="18" role="img" aria-label="${name}"><title>${name}</title>${drawing}</svg>`;
 }
 
 function board(template, filled) {
@@ -13,7 +18,7 @@ function board(template, filled) {
     const used = !filled || filled[y][x];
     return `<span class="${used ? 'filled' : 'empty'}">${used ? shape(id) : '·'}</span>`;
   }));
-  return `<div class="bingo-board" role="img" aria-label="${template.map((row,y) => row.map((id,x) => !filled || filled[y][x] ? shapes[id][1] : '빈칸').join(' ')).join(', ')}">${cells.join('')}</div>`;
+  return `<div class="bingo-board" role="img" aria-label="${template.map((row,y) => row.map((id,x) => !filled || filled[y][x] ? shapes[id].name : '빈칸').join(' ')).join(', ')}">${cells.join('')}</div>`;
 }
 
 function rules(data) {

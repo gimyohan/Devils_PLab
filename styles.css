@@ -90,6 +90,7 @@ sup { font-weight: bold; }
 .wall-history :is(th, td) { padding: 2px; white-space: nowrap; }
 .wall-history button { background: var(--side); color: var(--text); border: 0; border-radius: 2px; padding: 4px; font-size: 12px; }
 .wall-history td button { width: 100%; }
+.wall-move-symbol { display: inline-block; width: 1em; text-align: center; font-family: "Segoe UI Symbol", sans-serif; }
 .wall-history button[aria-pressed="true"] { background: var(--accent); color: white; }
 .wall-trail, .wall-origin, .wall-moved { stroke: var(--text); }
 .wall-trail { fill: none; stroke-width: .09; stroke-dasharray: .14 .08; }
@@ -101,6 +102,7 @@ sup { font-weight: bold; }
 .bingo-board > span { display: grid; place-items: center; aspect-ratio: 1; background: var(--side); }
 .bingo-board .filled { color: var(--link); }
 .bingo-board .empty { color: var(--muted); }
+.bingo-shape { display: block; fill: currentColor; }
 .auction-divider { margin: 16px 0 10px; border: 0; border-top: 1px solid var(--line); }
 .auction-divider + h3 { margin: 0 0 6px; font-size: 14px; }
 .gem-icon { object-fit: contain; vertical-align: middle; }
