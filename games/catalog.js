@@ -5,12 +5,18 @@ import { secretCodeView } from './secret-code.js';
 import { gemMarketView } from './gem-black-market.js';
 import { auctionBingoView } from './auction-bingo.js';
 import { bindWallGo, wallGoView } from './wall-go-ii.js';
-import { bindSymmetry, symmetryView } from './symmetrical-puzzle.js';
+import { symmetryView } from './symmetrical-puzzle.js';
+import { bindDivineTest, divineTestView } from './divine-test-day-4.js';
+import { hiddenWordView } from './hidden-word.js';
+import { equationTowerView } from './tower-of-equations.js';
 import { differenceView, bindDifference } from './difference.js';
 import { bindStockMarket, stockMarketView } from './mystery-stock-market.js';
 
 export const games = new Map([
-  ['symmetrical-puzzle', {name: '대칭 퍼즐', type: '유배지 매치', view: symmetryView, bind: bindSymmetry}],
+  ['tower-of-equations', {name: '수식의 탑', day: 5, type: '감옥 매치', view: equationTowerView}],
+  ['hidden-word', {name: '히든 워드', day: 5, type: '메인 매치', view: hiddenWordView}],
+  ['divine-test-day-4', {name: '신의 시험', day: 4, type: '유배지 도전', view: divineTestView, bind: bindDivineTest}],
+  ['symmetrical-puzzle', {name: '대칭 퍼즐', type: '유배지 매치', view: symmetryView}],
   ['wall-go-ii', {name: '벽바둑Ⅱ', type: '감옥 매치', view: wallGoView, bind: bindWallGo}],
   ['auction-bingo', {name: '경매 빙고', type: '메인 매치', view: auctionBingoView}],
   ['gem-black-market', {name: '보석 암시장', type: '메인 매치', view: gemMarketView}],

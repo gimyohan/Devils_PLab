@@ -1,0 +1,1104 @@
+{
+  "players": [
+    "존박",
+    "서출구",
+    "재재"
+  ],
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "startTowers": [
+        [
+          "-7",
+          "+5",
+          "-2",
+          "×5",
+          "+3",
+          "3"
+        ],
+        [
+          "×7",
+          "×2",
+          "+7",
+          "5",
+          "+2"
+        ],
+        [
+          "×3",
+          "-5",
+          "2",
+          "-3",
+          "7"
+        ],
+        []
+      ],
+      "targetNumber": 94,
+      "targetHeight": 5,
+      "attempt": {
+        "player": "서출구",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "3 - 7 + 7 × 2 × 7 = 94"
+      },
+      "scoresAfter": {
+        "서출구": 1,
+        "재재": 0,
+        "존박": 0
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "startTowers": [
+        [
+          "+3",
+          "×5",
+          "-2",
+          "+5"
+        ],
+        [
+          "5",
+          "+2"
+        ],
+        [
+          "×3",
+          "-5",
+          "2",
+          "-3",
+          "7"
+        ],
+        [
+          "3",
+          "-7",
+          "+7",
+          "×2",
+          "×7"
+        ]
+      ],
+      "targetNumber": 22,
+      "targetHeight": 4,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 1,
+        "outcome": "forfeit",
+        "scoreDelta": -1
+      },
+      "scoresAfter": {
+        "서출구": 1,
+        "재재": 0,
+        "존박": -1
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "startTowers": [
+        [
+          "+3",
+          "×5",
+          "-2",
+          "+5"
+        ],
+        [
+          "5",
+          "+2"
+        ],
+        [
+          "×3",
+          "-5",
+          "2",
+          "-3",
+          "7"
+        ],
+        [
+          "3",
+          "-7",
+          "+7",
+          "×2",
+          "×7"
+        ]
+      ],
+      "targetNumber": 6,
+      "targetHeight": 3,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 2,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "3 - 2 + 5 = 6"
+      },
+      "scoresAfter": {
+        "서출구": 1,
+        "재재": 0,
+        "존박": 0
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 4,
+      "startTowers": [
+        [
+          "3",
+          "-2",
+          "+5"
+        ],
+        [
+          "×5",
+          "+3",
+          "5",
+          "+2"
+        ],
+        [
+          "×3",
+          "-5",
+          "2",
+          "-3",
+          "7"
+        ],
+        [
+          "-7",
+          "+7",
+          "×2",
+          "×7"
+        ]
+      ],
+      "targetNumber": 82,
+      "targetHeight": 4,
+      "attempt": {
+        "player": "서출구",
+        "declaredMoves": 5,
+        "outcome": "timeout",
+        "scoreDelta": -1
+      },
+      "scoresAfter": {
+        "서출구": 0,
+        "재재": 0,
+        "존박": 0
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 5,
+      "startTowers": [
+        [
+          "3",
+          "-2",
+          "+5"
+        ],
+        [
+          "-7",
+          "+7",
+          "×3",
+          "×5",
+          "+3",
+          "5",
+          "+2"
+        ],
+        [
+          "-5",
+          "2",
+          "-3",
+          "7"
+        ],
+        [
+          "×2",
+          "×7"
+        ]
+      ],
+      "targetNumber": 18,
+      "targetHeight": 5,
+      "attempt": {
+        "player": "재재",
+        "declaredMoves": 4,
+        "outcome": "timeout",
+        "scoreDelta": -1
+      },
+      "scoresAfter": {
+        "서출구": 0,
+        "재재": -1,
+        "존박": 0
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 6,
+      "startTowers": [
+        [
+          "3",
+          "-2",
+          "+5"
+        ],
+        [
+          "-7",
+          "+7",
+          "×3",
+          "×5",
+          "+3",
+          "5",
+          "+2"
+        ],
+        [
+          "-5",
+          "2",
+          "-3",
+          "7"
+        ],
+        [
+          "×2",
+          "×7"
+        ]
+      ],
+      "targetNumber": 34,
+      "targetHeight": 4,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 6,
+        "outcome": "timeout",
+        "scoreDelta": -1
+      },
+      "scoresAfter": {
+        "서출구": 0,
+        "재재": -1,
+        "존박": -1
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 7,
+      "startTowers": [
+        [
+          "3",
+          "-2",
+          "+5"
+        ],
+        [
+          "×5",
+          "+3",
+          "5",
+          "+2"
+        ],
+        [
+          "-7",
+          "×2",
+          "×7",
+          "-5",
+          "2",
+          "-3",
+          "7"
+        ],
+        [
+          "×3",
+          "+7"
+        ]
+      ],
+      "targetNumber": 4,
+      "targetHeight": 3,
+      "firstBid": {
+        "player": "존박",
+        "moves": 4
+      },
+      "attempt": {
+        "player": "재재",
+        "declaredMoves": 3,
+        "outcome": "success",
+        "scoreDelta": 2,
+        "resultExpression": "2 - 5 + 7 = 4"
+      },
+      "scoresAfter": {
+        "서출구": 0,
+        "재재": 1,
+        "존박": -1
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 8,
+      "startTowers": [
+        [
+          "3",
+          "-2",
+          "+5"
+        ],
+        [
+          "×3",
+          "×5",
+          "+3",
+          "5",
+          "+2"
+        ],
+        [
+          "×7",
+          "×2",
+          "-7",
+          "-3",
+          "7"
+        ],
+        [
+          "2",
+          "-5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 64,
+      "targetHeight": 5,
+      "firstBid": {
+        "player": "존박",
+        "moves": 8
+      },
+      "attempt": {
+        "player": "서출구",
+        "declaredMoves": 7,
+        "outcome": "success",
+        "scoreDelta": 2,
+        "resultExpression": "3 × 3 × 7 - 2 + 3 = 64"
+      },
+      "scoresAfter": {
+        "서출구": 2,
+        "재재": 1,
+        "존박": -1
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 9,
+      "startTowers": [
+        [
+          "3",
+          "×3",
+          "×7",
+          "-2",
+          "+3"
+        ],
+        [
+          "×5",
+          "5",
+          "+2"
+        ],
+        [
+          "×2",
+          "-7",
+          "-3",
+          "7"
+        ],
+        [
+          "+5",
+          "2",
+          "-5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 31,
+      "targetHeight": 5,
+      "attempt": {
+        "player": "재재",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "3 × 2 × 5 - 2 + 3 = 31"
+      },
+      "scoresAfter": {
+        "서출구": 2,
+        "재재": 2,
+        "존박": -1
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 10,
+      "startTowers": [
+        [
+          "3",
+          "×2",
+          "×5",
+          "-2",
+          "+3"
+        ],
+        [
+          "5",
+          "+2"
+        ],
+        [
+          "×3",
+          "×7",
+          "-7",
+          "-3",
+          "7"
+        ],
+        [
+          "+5",
+          "2",
+          "-5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 21,
+      "targetHeight": 3,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 5,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "7 × 2 + 7 = 21"
+      },
+      "scoresAfter": {
+        "서출구": 2,
+        "재재": 2,
+        "존박": 0
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 11,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 12,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 13,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 14,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 15,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 16,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 17,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 18,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 19,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 20,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": null
+    },
+    {
+      "phase": "regular",
+      "number": 21,
+      "startTowers": null,
+      "targetNumber": null,
+      "targetHeight": null,
+      "attempt": null,
+      "scoresAfter": {
+        "서출구": 3,
+        "재재": 3,
+        "존박": 3
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 22,
+      "startTowers": [
+        [
+          "7",
+          "×5",
+          "-2",
+          "+3"
+        ],
+        [
+          "×7",
+          "2",
+          "-3",
+          "-7"
+        ],
+        [
+          "×2",
+          "-5",
+          "5",
+          "+2",
+          "3",
+          "×3"
+        ],
+        [
+          "+5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 45,
+      "targetHeight": 3,
+      "attempt": {
+        "player": "재재",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "3 × 5 × 3 = 45"
+      },
+      "scoresAfter": {
+        "서출구": 3,
+        "재재": 4,
+        "존박": 3
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 23,
+      "startTowers": [
+        [
+          "-2",
+          "+3"
+        ],
+        [
+          "×7",
+          "2",
+          "-3",
+          "-7"
+        ],
+        [
+          "3",
+          "×5",
+          "×3"
+        ],
+        [
+          "7",
+          "×2",
+          "-5",
+          "5",
+          "+2",
+          "+5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 76,
+      "targetHeight": 5,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "5 × 5 × 3 - 2 + 3 = 76"
+      },
+      "scoresAfter": {
+        "서출구": 3,
+        "재재": 4,
+        "존박": 4
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 24,
+      "startTowers": [
+        [
+          "5",
+          "×5",
+          "×3",
+          "-2",
+          "+3"
+        ],
+        [
+          "3",
+          "×7",
+          "2",
+          "-3",
+          "-7"
+        ],
+        [],
+        [
+          "7",
+          "×2",
+          "-5",
+          "+2",
+          "+5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 25,
+      "targetHeight": 5,
+      "firstBid": {
+        "player": "존박",
+        "moves": 5
+      },
+      "attempt": {
+        "player": "서출구",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 2,
+        "resultExpression": "2 × 7 × 2 - 5 + 2 = 25"
+      },
+      "scoresAfter": {
+        "서출구": 5,
+        "재재": 4,
+        "존박": 4
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 25,
+      "startTowers": [
+        [
+          "7",
+          "5",
+          "×5",
+          "×3",
+          "-2",
+          "+3"
+        ],
+        [
+          "3",
+          "-3",
+          "-7"
+        ],
+        [
+          "2",
+          "×7",
+          "×2",
+          "-5",
+          "+2"
+        ],
+        [
+          "+5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 78,
+      "targetHeight": 4,
+      "firstBid": {
+        "player": "서출구",
+        "moves": 4
+      },
+      "attempt": {
+        "player": "재재",
+        "declaredMoves": 3,
+        "outcome": "success",
+        "scoreDelta": 2,
+        "resultExpression": "5 × 5 × 3 + 3 = 78"
+      },
+      "scoresAfter": {
+        "서출구": 5,
+        "재재": 6,
+        "존박": 4
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 26,
+      "startTowers": [
+        [
+          "5",
+          "×5",
+          "×3",
+          "+3"
+        ],
+        [
+          "-2",
+          "3",
+          "-3",
+          "-7"
+        ],
+        [
+          "7",
+          "2",
+          "×7",
+          "×2",
+          "-5",
+          "+2"
+        ],
+        [
+          "+5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 51,
+      "targetHeight": 3,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "7 × 7 + 2 = 51"
+      },
+      "scoresAfter": {
+        "서출구": 5,
+        "재재": 6,
+        "존박": 5
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 27,
+      "startTowers": [
+        [
+          "5",
+          "×5",
+          "×3",
+          "+3"
+        ],
+        [
+          "-2",
+          "3",
+          "-3",
+          "-7"
+        ],
+        [
+          "7",
+          "×7",
+          "+2"
+        ],
+        [
+          "2",
+          "×2",
+          "-5",
+          "+5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 91,
+      "targetHeight": 4,
+      "attempt": {
+        "player": "서출구",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "7 × 7 × 2 - 7 = 91"
+      },
+      "scoresAfter": {
+        "서출구": 6,
+        "재재": 6,
+        "존박": 5
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 28,
+      "startTowers": [
+        [
+          "5",
+          "×5",
+          "×3",
+          "+3"
+        ],
+        [
+          "7",
+          "×7",
+          "×2",
+          "-7"
+        ],
+        [
+          "-2",
+          "3",
+          "-3",
+          "+2"
+        ],
+        [
+          "2",
+          "-5",
+          "+5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 32,
+      "targetHeight": 3,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 2,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "5 × 5 + 7 = 32"
+      },
+      "scoresAfter": {
+        "서출구": 6,
+        "재재": 6,
+        "존박": 6
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 29,
+      "startTowers": [
+        [
+          "×3",
+          "+3"
+        ],
+        [
+          "7",
+          "×7",
+          "×2",
+          "-7"
+        ],
+        [
+          "2",
+          "-5",
+          "+5",
+          "-2",
+          "3",
+          "-3",
+          "+2"
+        ],
+        [
+          "5",
+          "×5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 64,
+      "targetHeight": 4,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 4,
+        "outcome": "timeout",
+        "scoreDelta": -1
+      },
+      "scoresAfter": {
+        "서출구": 6,
+        "재재": 6,
+        "존박": 5
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 30,
+      "startTowers": [
+        [
+          "×3",
+          "+3"
+        ],
+        [
+          "7",
+          "×7",
+          "×2",
+          "-7"
+        ],
+        [
+          "2",
+          "-5",
+          "+5",
+          "-2",
+          "3",
+          "-3",
+          "+2"
+        ],
+        [
+          "5",
+          "×5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 59,
+      "targetHeight": 5,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 4,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "5 × 5 × 2 + 3 × 3 = 59"
+      },
+      "scoresAfter": {
+        "서출구": 6,
+        "재재": 6,
+        "존박": 6
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 31,
+      "startTowers": [
+        [
+          "5",
+          "×5",
+          "×2",
+          "+3",
+          "×3"
+        ],
+        [
+          "7",
+          "×7",
+          "-7"
+        ],
+        [
+          "2",
+          "-5",
+          "+5",
+          "-2",
+          "3",
+          "-3",
+          "+2"
+        ],
+        [
+          "+7"
+        ]
+      ],
+      "targetNumber": 94,
+      "targetHeight": 5,
+      "attempt": {
+        "player": "존박",
+        "declaredMoves": 3,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "7 × 7 × 2 + 3 - 7 = 94"
+      },
+      "scoresAfter": {
+        "서출구": 6,
+        "재재": 6,
+        "존박": 7
+      }
+    },
+    {
+      "phase": "tiebreaker",
+      "number": 1,
+      "startTowers": [
+        [
+          "×3"
+        ],
+        [
+          "7",
+          "×7",
+          "×2",
+          "+3",
+          "-7"
+        ],
+        [
+          "2",
+          "-5",
+          "+5",
+          "-2",
+          "3",
+          "-3",
+          "+2"
+        ],
+        [
+          "5",
+          "×5",
+          "+7"
+        ]
+      ],
+      "targetNumber": 22,
+      "targetHeight": 4,
+      "attempt": {
+        "player": "재재",
+        "declaredMoves": 6,
+        "outcome": "success",
+        "scoreDelta": 1,
+        "resultExpression": "7 × 3 + 3 - 2 = 22"
+      },
+      "scoresAfter": {
+        "서출구": 6,
+        "재재": 7,
+        "존박": 7
+      },
+      "events": [
+        {
+          "player": "서출구",
+          "type": "buzzer_timeout_without_declaration"
+        }
+      ]
+    }
+  ],
+  "pieces": {
+    "존박": {
+      "before": 1,
+      "after": 4
+    },
+    "서출구": {
+      "before": 0,
+      "after": 0
+    },
+    "재재": {
+      "before": 4,
+      "after": 4
+    }
+  },
+  "results": {
+    "standings": [
+      {
+        "rank": 1,
+        "player": "존박",
+        "score": 7,
+        "piecesAwarded": 3,
+        "status": "safe"
+      },
+      {
+        "rank": 2,
+        "player": "재재",
+        "score": 7,
+        "piecesAwarded": 0,
+        "status": "safe"
+      },
+      {
+        "rank": 3,
+        "player": "서출구",
+        "score": 6,
+        "piecesAwarded": 0,
+        "status": "exiled"
+      }
+    ],
+    "players": [
+      {
+        "player": "존박",
+        "status": "safe"
+      },
+      {
+        "player": "재재",
+        "status": "safe"
+      },
+      {
+        "player": "서출구",
+        "status": "exiled"
+      }
+    ]
+  }
+}

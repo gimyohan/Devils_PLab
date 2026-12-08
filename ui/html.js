@@ -1,3 +1,7 @@
+export function verdictText(label, positive) {
+  return `<span class="verdict-${positive ? 'positive' : 'negative'}">${escapeHtml(label)}</span>`;
+}
+
 export function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, character => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -58,13 +62,13 @@ export function rulesPanels(players, sections, outcomes) {
 }
 
 // Both final-result panels follow the same order, including ties within a verdict.
-export function mainMatchOutcomePanels(main, { standings, tokens }, pieces) {
+export function mainMatchOutcomePanels(main, { standings, tokens = [] }, pieces) {
   const areas = { living: '생활동', prison: '감옥', exiled: '유배지', eliminated: '탈락', guest: '게스트' };
   const recipients = new Set(tokens.filter(token => token.type === 'alliance' && !token.nullifiedBy).map(token => token.usedOn));
   const salvation = new Set(tokens.filter(token => token.type === 'salvation' && !token.nullifiedBy).map(token => token.usedOn));
   const entries = standings.map(s => ({
     name: s.player,
-    status: areas[s.finalArea] ?? '미확인',
+    status: areas[s.finalArea ?? s.area] ?? '미확인',
     rescuedByAlliance: recipients.has(s.player) && s.assignedArea === 'prison' && s.finalArea === 'living',
     rescuedBySalvation: salvation.has(s.player) && s.finalArea === 'living',
   }));

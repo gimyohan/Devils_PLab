@@ -4,11 +4,12 @@ import { extname } from 'node:path';
 
 const root = new URL('./', import.meta.url);
 const publicFiles = new Set([
+  'games/divine-test-day-4.js', 'games/hidden-word.js', 'games/tower-of-equations.js',
   'index.html', 'styles.css', 'app.js', 'ui/html.js', 'ui/navigation.js',
   'games/catalog.js', 'games/roulette.js', 'games/difference.js', 'games/difference.css',
   'games/mystery-stock-market.js', 'games/loop-fence.js', 'games/piggy-bank.js', 'games/secret-code.js',
   'games/stock-charts.js', 'games/stock-charts.css', 'games/gem-black-market.js', 'games/auction-bingo.js', 'games/wall-go-ii.js', 'games/symmetrical-puzzle.js',
-  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'data/auction-bingo.json', 'data/wall-go-ii.json', 'data/symmetrical-puzzle.json', 'assets/piece.png', 'assets/shapes.svg', 'research/roulette.pdf',
+  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'data/auction-bingo.json', 'data/wall-go-ii.json', 'data/symmetrical-puzzle.json', 'data/divine-test-day-4.json', 'data/hidden-word.json', 'data/tower-of-equations.json', 'data/count-the-rectangles.json', 'assets/piece.png', 'assets/shapes.svg', 'research/roulette.pdf',
 ]);
 for (let round = 1; round <= 4; round++) {
   for (const version of ['original', 'changed']) {

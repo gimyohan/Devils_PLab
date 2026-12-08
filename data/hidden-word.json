@@ -1,0 +1,1633 @@
+{
+  "players": [
+    "서출구",
+    "장동민",
+    "정원영",
+    "존박",
+    "재재",
+    "현경렬"
+  ],
+  "setup": {
+    "confirmedWordPools": [
+      {
+        "player": "서출구",
+        "wordsKo": [
+          "우비",
+          "화가",
+          "공항",
+          "수영",
+          "대기"
+        ]
+      },
+      {
+        "player": "재재",
+        "wordsKo": [
+          "우유",
+          "요리사",
+          "서점",
+          "대화",
+          "전복"
+        ]
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "phase": "practice",
+      "number": 1,
+      "pointMultiplier": 1,
+      "turns": [
+        {
+          "setter": "현경렬",
+          "answerKo": "나무",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "삼투압",
+                  "similarityPercent": 48.5
+                },
+                {
+                  "wordKo": "딱딱함",
+                  "similarityPercent": 54
+                },
+                {
+                  "wordKo": "바람",
+                  "similarityPercent": 78.5
+                },
+                {
+                  "wordKo": "물",
+                  "similarityPercent": 78.5
+                },
+                {
+                  "wordKo": "질책",
+                  "similarityPercent": 2.5
+                },
+                {
+                  "wordKo": "도토리",
+                  "similarityPercent": 78.5
+                },
+                {
+                  "wordKo": "버섯",
+                  "similarityPercent": 82
+                },
+                {
+                  "wordKo": "소나무",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [
+                "정원영"
+              ],
+              "scoreDeltas": {
+                "정원영": 1
+              },
+              "guesses": [
+                {
+                  "player": "재재",
+                  "wordKo": "솔방울",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "친구들아 미안해 ㅠㅠ",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "나무",
+                  "correct": true
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "솔방울",
+                  "correct": false
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "솔방울",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "재재",
+          "answerKo": "질문",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "호기심",
+                  "similarityPercent": 84.5
+                },
+                {
+                  "wordKo": "꾸중",
+                  "similarityPercent": 32.5
+                },
+                {
+                  "wordKo": "오답",
+                  "similarityPercent": 63
+                },
+                {
+                  "wordKo": "궁금증",
+                  "similarityPercent": 92.5
+                },
+                {
+                  "wordKo": "물음표",
+                  "similarityPercent": 84.5
+                },
+                {
+                  "wordKo": "물음",
+                  "similarityPercent": 99.8
+                }
+              ],
+              "correctPlayers": [
+                "정원영",
+                "존박",
+                "서출구"
+              ],
+              "scoreDeltas": {
+                "서출구": 1,
+                "정원영": 1,
+                "존박": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "문질",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "여보 사랑해 ♡",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "질문",
+                  "correct": true
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "질문",
+                  "correct": true
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "질문",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "장동민",
+          "answerKo": "복수",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "원한",
+                  "similarityPercent": 97.5
+                }
+              ],
+              "correctPlayers": [
+                "존박"
+              ],
+              "scoreDeltas": {
+                "존박": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "한",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "분노",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "원수",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "복수",
+                  "correct": true
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "원수",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "정원영",
+          "answerKo": "도장",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "태권도",
+                  "similarityPercent": 97
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "정원영": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "열려라 참깨!",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "무술",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "시우야 내년에 태권도장 다니자 ♡",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "합기도",
+                  "correct": false
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "무술",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "유도",
+                  "similarityPercent": 95.5
+                }
+              ],
+              "correctPlayers": [
+                "존박"
+              ],
+              "scoreDeltas": {
+                "존박": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "신문",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "특공무술",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "지우야 유치원 잘 다녀와 ~ ♡",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "도장",
+                  "correct": true
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "격투기",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "존박",
+          "answerKo": "도로",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "자동차",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "존박": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "택시",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "운전",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "지우야 유치원 버스 늦으면 안돼 ~ ♡",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "주차",
+                  "correct": false
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "엔진",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "버스",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "존박": 2
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "벌레",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "대중교통",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "지우야 유치원 버스 늦으면 안돼 ~ ♡",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "교통",
+                  "correct": false
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "교통",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "hints": [
+                {
+                  "wordKo": "길",
+                  "similarityPercent": 99.5
+                }
+              ],
+              "correctPlayers": [
+                "현경렬",
+                "재재",
+                "정원영"
+              ],
+              "scoreDeltas": {
+                "재재": 1,
+                "현경렬": 1,
+                "정원영": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "도로",
+                  "correct": true
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "도로",
+                  "correct": true
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": null,
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "도로",
+                  "correct": true
+                },
+                {
+                  "player": "서출구",
+                  "wordKo": "차도",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "서출구",
+          "answerKo": "목욕탕",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "각질",
+                  "similarityPercent": 78.5
+                },
+                {
+                  "wordKo": "청결",
+                  "similarityPercent": 85.5
+                },
+                {
+                  "wordKo": "샤워",
+                  "similarityPercent": 97.2
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "서출구": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "샤워실",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "목욕",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "시우 지우 잘 씻는거야 ~ ♡",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "세면",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "목욕",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "목욕",
+                  "similarityPercent": 99.5
+                }
+              ],
+              "correctPlayers": [
+                "현경렬",
+                "재재",
+                "정원영"
+              ],
+              "scoreDeltas": {
+                "정원영": 1,
+                "재재": 1,
+                "현경렬": 1
+              },
+              "guesses": [
+                {
+                  "player": "현경렬",
+                  "wordKo": "목욕탕",
+                  "correct": true
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "목욕탕",
+                  "correct": true
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "시우 지우 잘 씻는거야 ~ ♡",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "목욕탕",
+                  "correct": true
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "욕조",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scoresAfter": {
+        "현경렬": 2,
+        "재재": 2,
+        "장동민": 0,
+        "정원영": 5,
+        "존박": 6,
+        "서출구": 2
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 1,
+      "pointMultiplier": 1,
+      "turns": [
+        {
+          "setter": "서출구",
+          "answerKo": "대기",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "열",
+                  "similarityPercent": 95.5
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "서출구": 1
+              },
+              "guesses": [
+                {
+                  "player": "장동민",
+                  "wordKo": "에너지",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "에너지",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "감기",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "감기",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "감기",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "성급함",
+                  "similarityPercent": 42.5
+                },
+                {
+                  "wordKo": "상태",
+                  "similarityPercent": 85.5
+                },
+                {
+                  "wordKo": "층",
+                  "similarityPercent": 91.5
+                },
+                {
+                  "wordKo": "자",
+                  "similarityPercent": 47.2
+                },
+                {
+                  "wordKo": "순서",
+                  "similarityPercent": 95.5
+                }
+              ],
+              "correctPlayers": [
+                "장동민",
+                "존박"
+              ],
+              "scoreDeltas": {
+                "장동민": 1,
+                "존박": 1
+              },
+              "guesses": [
+                {
+                  "player": "장동민",
+                  "wordKo": "대기",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "행",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "대기",
+                  "correct": true
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "줄",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "난방",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "장동민",
+          "answerKo": "손님",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "주인",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "장동민": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "분실물",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "하인",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "안방",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "집",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "하인",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "식당",
+                  "similarityPercent": 82.5
+                },
+                {
+                  "wordKo": "소유주",
+                  "similarityPercent": 65.5
+                },
+                {
+                  "wordKo": "주인님",
+                  "similarityPercent": 77.4
+                },
+                {
+                  "wordKo": "준비",
+                  "similarityPercent": 69
+                },
+                {
+                  "wordKo": "선물",
+                  "similarityPercent": 78.5
+                },
+                {
+                  "wordKo": "점포",
+                  "similarityPercent": 82.5
+                },
+                {
+                  "wordKo": "인사",
+                  "similarityPercent": 78
+                },
+                {
+                  "wordKo": "고객",
+                  "similarityPercent": 99.8
+                }
+              ],
+              "correctPlayers": [
+                "서출구",
+                "정원영",
+                "존박",
+                "재재",
+                "현경렬"
+              ],
+              "scoreDeltas": {
+                "서출구": 1,
+                "정원영": 1,
+                "존박": 1,
+                "재재": 1,
+                "현경렬": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "손님",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "손님",
+                  "correct": true
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "손님",
+                  "correct": true
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "손님",
+                  "correct": true
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "손님",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "정원영",
+          "answerKo": "사고",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "자동차",
+                  "similarityPercent": 91.5
+                },
+                {
+                  "wordKo": "차",
+                  "similarityPercent": 96.8
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "정원영": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "운전",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "전기",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "트럭",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "행인",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "바퀴",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "인공지능",
+                  "similarityPercent": 68.5
+                },
+                {
+                  "wordKo": "지능",
+                  "similarityPercent": 92.5
+                },
+                {
+                  "wordKo": "테슬라",
+                  "similarityPercent": 52.5
+                },
+                {
+                  "wordKo": "뇌",
+                  "similarityPercent": 95.5
+                }
+              ],
+              "correctPlayers": [
+                "장동민"
+              ],
+              "scoreDeltas": {
+                "장동민": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "자동주행",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "사고",
+                  "correct": true
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "스마트카",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "자율주행",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "자율주행",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "존박",
+          "answerKo": "회사",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "사",
+                  "similarityPercent": 90.5
+                },
+                {
+                  "wordKo": "일",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [
+                "장동민",
+                "현경렬"
+              ],
+              "scoreDeltas": {
+                "장동민": 1,
+                "현경렬": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "변호",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "회사",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "기념",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "달력",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "회사",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "재재",
+          "answerKo": "서점",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "소설",
+                  "similarityPercent": 96.8
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "재재": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "작가",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "대설",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "추리",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "작가",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "만화",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "수필",
+                  "similarityPercent": 80
+                },
+                {
+                  "wordKo": "문학",
+                  "similarityPercent": 91.5
+                },
+                {
+                  "wordKo": "독서",
+                  "similarityPercent": 92.5
+                },
+                {
+                  "wordKo": "책",
+                  "similarityPercent": 97.5
+                }
+              ],
+              "correctPlayers": [
+                "장동민",
+                "존박",
+                "현경렬"
+              ],
+              "scoreDeltas": {
+                "장동민": 1,
+                "존박": 1,
+                "현경렬": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "출판",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "서점",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "소설책",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "서점",
+                  "correct": true
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "서점",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "현경렬",
+          "answerKo": "영화관",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "데이트",
+                  "similarityPercent": 92.5
+                },
+                {
+                  "wordKo": "데이트코스",
+                  "similarityPercent": 84.5
+                },
+                {
+                  "wordKo": "티켓",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [
+                "장동민",
+                "존박",
+                "재재"
+              ],
+              "scoreDeltas": {
+                "장동민": 1,
+                "존박": 1,
+                "재재": 1
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "영화",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "극장",
+                  "additionalWordKo": "영화관",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "영화",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "영화관",
+                  "additionalWordKo": "놀이공원",
+                  "correct": true
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "영화관",
+                  "additionalWordKo": "놀이공원",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scoresAfter": {
+        "장동민": 6,
+        "현경렬": 3,
+        "존박": 4,
+        "서출구": 2,
+        "재재": 3,
+        "정원영": 2
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "pointMultiplier": 2,
+      "turns": [
+        {
+          "setter": "정원영",
+          "answerKo": "이별",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "여행",
+                  "similarityPercent": 68.5
+                },
+                {
+                  "wordKo": "아름다움",
+                  "similarityPercent": 48.5
+                },
+                {
+                  "wordKo": "지구",
+                  "similarityPercent": 8.5
+                },
+                {
+                  "wordKo": "눈물",
+                  "similarityPercent": 94.5
+                },
+                {
+                  "wordKo": "상처",
+                  "similarityPercent": 92.5
+                },
+                {
+                  "wordKo": "사망",
+                  "similarityPercent": 82.5
+                },
+                {
+                  "wordKo": "영원",
+                  "similarityPercent": 62.5
+                },
+                {
+                  "wordKo": "노래",
+                  "similarityPercent": 84.5
+                },
+                {
+                  "wordKo": "슬픔",
+                  "similarityPercent": 97.2
+                }
+              ],
+              "correctPlayers": [
+                "서출구",
+                "장동민",
+                "재재",
+                "존박",
+                "현경렬"
+              ],
+              "scoreDeltas": {
+                "서출구": 2,
+                "장동민": 2,
+                "재재": 2,
+                "존박": 2,
+                "현경렬": 2
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "이별",
+                  "correct": true
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "이별",
+                  "correct": true
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "이별",
+                  "correct": true
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "이별",
+                  "additionalWordKo": "죽음",
+                  "correct": true
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "이별",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "장동민",
+          "answerKo": "머리카락",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "미용실",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [
+                "현경렬"
+              ],
+              "scoreDeltas": {
+                "현경렬": 2
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "원장",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "이발사",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "원장",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "가위",
+                  "additionalWordKo": "미용사",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "머리카락",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "재재",
+          "answerKo": "대화",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "말",
+                  "similarityPercent": 91.5
+                },
+                {
+                  "wordKo": "이야기",
+                  "similarityPercent": 99.5
+                }
+              ],
+              "correctPlayers": [
+                "서출구",
+                "장동민",
+                "존박",
+                "현경렬"
+              ],
+              "scoreDeltas": {
+                "서출구": 2,
+                "장동민": 2,
+                "존박": 2,
+                "현경렬": 2
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "대화",
+                  "additionalWordKo": "소문",
+                  "correct": true
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "대화",
+                  "additionalWordKo": "토론",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "스토리",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "대화",
+                  "additionalWordKo": "얘기",
+                  "correct": true
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "대화",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "서출구",
+          "answerKo": "우비",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "소설",
+                  "similarityPercent": 5
+                },
+                {
+                  "wordKo": "우산",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [
+                "장동민"
+              ],
+              "scoreDeltas": {
+                "장동민": 2
+              },
+              "guesses": [
+                {
+                  "player": "장동민",
+                  "wordKo": "비",
+                  "additionalWordKo": "우비",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "비",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": "장화",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "날씨",
+                  "additionalWordKo": "눈",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "비",
+                  "additionalWordKo": "소나기",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "현경렬",
+          "answerKo": "나침반",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "북",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [
+                "장동민"
+              ],
+              "scoreDeltas": {
+                "장동민": 2
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "방향",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "방위",
+                  "additionalWordKo": "나침반",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "책방",
+                  "correct": false
+                },
+                {
+                  "player": "존박",
+                  "wordKo": null,
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "악기",
+                  "additionalWordKo": "장구",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "setter": "존박",
+          "answerKo": "수도",
+          "stages": [
+            {
+              "number": 1,
+              "hints": [
+                {
+                  "wordKo": "도시",
+                  "similarityPercent": 96.5
+                }
+              ],
+              "correctPlayers": [],
+              "scoreDeltas": {
+                "존박": 2
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "시골",
+                  "correct": false
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "서울",
+                  "correct": false
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "시골",
+                  "correct": false
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "시골",
+                  "additionalWordKo": "번화가",
+                  "correct": false
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "시골",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "hints": [
+                {
+                  "wordKo": "공사",
+                  "similarityPercent": 91.5
+                },
+                {
+                  "wordKo": "관리",
+                  "similarityPercent": 63.5
+                },
+                {
+                  "wordKo": "서울",
+                  "similarityPercent": 99.1
+                }
+              ],
+              "correctPlayers": [
+                "서출구",
+                "장동민",
+                "재재",
+                "정원영",
+                "현경렬"
+              ],
+              "scoreDeltas": {
+                "서출구": 2,
+                "장동민": 2,
+                "재재": 2,
+                "정원영": 2,
+                "현경렬": 2
+              },
+              "guesses": [
+                {
+                  "player": "서출구",
+                  "wordKo": "수도",
+                  "correct": true
+                },
+                {
+                  "player": "장동민",
+                  "wordKo": "수도",
+                  "correct": true
+                },
+                {
+                  "player": "정원영",
+                  "wordKo": "수도",
+                  "correct": true
+                },
+                {
+                  "player": "재재",
+                  "wordKo": "수도",
+                  "correct": true
+                },
+                {
+                  "player": "현경렬",
+                  "wordKo": "수도",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scoresAfter": {
+        "장동민": 16,
+        "현경렬": 11,
+        "존박": 10,
+        "서출구": 8,
+        "재재": 7,
+        "정원영": 4
+      }
+    }
+  ],
+  "pieces": {
+    "서출구": {
+      "before": 1,
+      "after": 0
+    },
+    "장동민": {
+      "before": 8,
+      "after": 8
+    },
+    "정원영": {
+      "before": 0,
+      "after": 0
+    },
+    "존박": {
+      "before": 3,
+      "after": 1
+    },
+    "재재": {
+      "before": 10,
+      "after": 4
+    },
+    "현경렬": {
+      "before": 1,
+      "after": 0
+    }
+  },
+  "results": {
+    "standings": [
+      {
+        "rank": 1,
+        "player": "장동민",
+        "points": 16,
+        "piecesAwarded": 4,
+        "area": "living"
+      },
+      {
+        "rank": 2,
+        "player": "현경렬",
+        "points": 11,
+        "piecesAwarded": 0,
+        "area": "living"
+      },
+      {
+        "rank": 3,
+        "player": "존박",
+        "points": 10,
+        "piecesAwarded": 0,
+        "area": "prison"
+      },
+      {
+        "rank": 4,
+        "player": "서출구",
+        "points": 8,
+        "piecesAwarded": 0,
+        "area": "prison"
+      },
+      {
+        "rank": 5,
+        "player": "재재",
+        "points": 7,
+        "piecesAwarded": 0,
+        "area": "prison"
+      },
+      {
+        "rank": 6,
+        "player": "정원영",
+        "points": 4,
+        "piecesAwarded": 0,
+        "area": "exiled"
+      }
+    ]
+  }
+}

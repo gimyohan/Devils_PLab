@@ -1,0 +1,86 @@
+{
+  "players": [
+    "하석진"
+  ],
+  "setup": {
+    "sideLength": 7,
+    "timeLimitSec": 3600,
+    "targetSum": 175,
+    "fixedCell": {
+      "value": 1,
+      "cell": [1, 4]
+    }
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "player": "하석진",
+      "checkpoints": [
+        {
+          "order": 1,
+          "label": "초기 시작: 고정 칸 1([1, 4])에 이어 2([2, 6]) 배치",
+          "elapsedSec": null,
+          "grid": [
+            ["empty", "empty", "empty", 1, "empty", "empty", "empty"],
+            ["empty", "empty", "empty", "empty", "empty", 2, "empty"],
+            ["empty", "empty", "empty", "empty", "empty", "empty", "empty"],
+            ["empty", "empty", "empty", "empty", "empty", "empty", "empty"],
+            ["empty", "empty", "empty", "empty", "empty", "empty", "empty"],
+            ["empty", "empty", "empty", "empty", "empty", "empty", "empty"],
+            ["empty", "empty", "empty", "empty", "empty", "empty", "empty"]
+          ]
+        },
+        {
+          "order": 2,
+          "label": "1~7 나이트 이동(+1행 +2열 순환) 배치 완료",
+          "elapsedSec": null,
+          "grid": [
+            ["empty", "empty", "empty", 1, "empty", "empty", "empty"],
+            ["empty", "empty", "empty", "empty", "empty", 2, "empty"],
+            [3, "empty", "empty", "empty", "empty", "empty", "empty"],
+            ["empty", "empty", 4, "empty", "empty", "empty", "empty"],
+            ["empty", "empty", "empty", "empty", 5, "empty", "empty"],
+            ["empty", "empty", "empty", "empty", "empty", "empty", 6],
+            ["empty", 7, "empty", "empty", "empty", "empty", "empty"]
+          ]
+        },
+        {
+          "order": 3,
+          "label": "49~44 역순 나이트 이동 병행 배치 시도",
+          "elapsedSec": null,
+          "grid": [
+            ["empty", 49, "empty", 1, "empty", "empty", "empty"],
+            ["empty", "empty", "empty", 48, "empty", 2, "empty"],
+            [3, "empty", "empty", "empty", "empty", 47, "empty"],
+            [46, "empty", 4, "empty", "empty", "empty", "empty"],
+            ["empty", "empty", 45, "empty", 5, "empty", "empty"],
+            ["empty", "empty", "empty", "empty", 44, "empty", 6],
+            ["empty", 7, "empty", "empty", "empty", "empty", "empty"]
+          ]
+        }
+      ],
+      "finalGrid": [
+        ["empty", "empty", "empty", 1, "empty", "empty", "empty"],
+        ["empty", 5, 3, "empty", 4, 6, "empty"],
+        [7, "empty", "empty", 2, "empty", "empty", 8],
+        [9, "empty", "empty", "empty", "empty", "empty", 10],
+        ["empty", 11, "empty", "empty", "empty", 12, "empty"],
+        ["empty", "empty", 13, "empty", 14, "empty", "empty"],
+        ["empty", "empty", "empty", 15, "empty", "empty", "empty"]
+      ],
+      "outcome": "timedOut"
+    }
+  ],
+  "pieces": {
+    "하석진": { "before": 0, "after": 0 }
+  },
+  "results": {
+    "outcome": "timedOut",
+    "reward": "none",
+    "returnedToMainMatch": false,
+    "players": [
+      { "player": "하석진", "status": "eliminated" }
+    ]
+  }
+}

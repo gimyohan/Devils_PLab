@@ -2,13 +2,16 @@ import { days, games } from '../games/catalog.js';
 
 const tabs = [['rules','게임 규칙'], ['record','라운드 기록'], ['final','최종 결과']];
 const pad = number => String(number).padStart(2, '0');
-export const phaseName = phase => phase === 'tiebreaker' ? '연장전' : '본전';
+export const phaseName = phase => ({practice: '연습', tiebreaker: '연장전'})[phase] ?? '본전';
 const route = (game, round, tab = 'record') =>
   `#${game}/${round.phase}/${round.number}${tab === 'record' ? '' : '/' + (tab === 'final' ? 'results' : tab)}`;
 
 export function initDays() {
-  const byName = new Map(Array.from(games, ([key, game]) => [game.name, key]));
   document.querySelector('#days').innerHTML = days.map((names, i) => {
+    const byName = new Map();
+    for (const [key, game] of games) {
+      if (!game.day || game.day === i + 1) byName.set(game.name, key);
+    }
     const available = names.filter(name => byName.has(name)).map(name => {
       const key = byName.get(name);
       return `<a class="game" data-game="${key}" href="${route(key,{phase:'regular',number:1})}"><span aria-hidden="true">└</span> ${name}</a>`;

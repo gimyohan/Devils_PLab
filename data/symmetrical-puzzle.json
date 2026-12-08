@@ -9,6 +9,11 @@
     {
       "phase": "regular",
       "number": 1,
+      "submissions": [
+        { "order": 1, "player": "김동재" },
+        { "order": 2, "player": "재재" },
+        { "order": null, "player": "오현민" }
+      ],
       "puzzles": [
         {
           "id": "blue",
