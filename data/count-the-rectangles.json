@@ -1,0 +1,152 @@
+{
+  "players": [
+    "서출구",
+    "정원영",
+    "유리사"
+  ],
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "numberGrid": [
+        [
+          1,
+          -2,
+          3,
+          -4,
+          5
+        ],
+        [
+          -6,
+          7,
+          -8,
+          9,
+          -10
+        ],
+        [
+          11,
+          -12,
+          13,
+          -14,
+          15
+        ],
+        [
+          -16,
+          17,
+          -18,
+          19,
+          -20
+        ]
+      ],
+      "targetSum": 0,
+      "correctCount": 24,
+      "submissions": [
+        {
+          "player": "정원영",
+          "submittedCount": 24,
+          "outcome": "correct"
+        }
+      ],
+      "survivor": "정원영"
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "numberGrid": [
+        [
+          1,
+          21,
+          11,
+          31,
+          21,
+          11
+        ],
+        [
+          21,
+          41,
+          31,
+          51,
+          11,
+          1
+        ],
+        [
+          31,
+          31,
+          21,
+          41,
+          11,
+          21
+        ],
+        [
+          1,
+          41,
+          11,
+          51,
+          21,
+          41
+        ],
+        [
+          51,
+          21,
+          21,
+          1,
+          11,
+          31
+        ],
+        [
+          11,
+          41,
+          31,
+          11,
+          21,
+          31
+        ]
+      ],
+      "targetSum": 203,
+      "correctCount": 0,
+      "submissions": [
+        {
+          "player": "서출구",
+          "submittedCount": 0,
+          "outcome": "correct"
+        }
+      ],
+      "survivor": "서출구"
+    }
+  ],
+  "pieces": {
+    "서출구": {
+      "before": 0,
+      "after": 0
+    },
+    "정원영": {
+      "before": 0,
+      "after": 0
+    },
+    "유리사": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "results": {
+    "survivors": [
+      "정원영",
+      "서출구"
+    ],
+    "eliminated": "유리사",
+    "players": [
+      {
+        "player": "정원영",
+        "status": "safe"
+      },
+      {
+        "player": "서출구",
+        "status": "safe"
+      },
+      {
+        "player": "유리사",
+        "status": "eliminated"
+      }
+    ]
+  }
+}

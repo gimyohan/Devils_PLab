@@ -1,0 +1,334 @@
+{
+  "players": [
+    "현경렬",
+    "장동민"
+  ],
+  "setup": {
+    "equationLength": 9,
+    "allowedTokens": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "+",
+      "-",
+      "×",
+      "÷",
+      "=",
+      "^"
+    ],
+    "setupTimeLimitSec": 300,
+    "turnTimeLimitSec": 300,
+    "timeoutPenalty": "noClues",
+    "singleRound": true,
+    "rematchOnSimultaneousSolve": true
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "secrets": {
+        "장동민": [
+          "4",
+          "7",
+          "=",
+          "2",
+          "^",
+          "5",
+          "+",
+          "1",
+          "5"
+        ],
+        "현경렬": [
+          "9",
+          "1",
+          "×",
+          "9",
+          "^",
+          "0",
+          "=",
+          "9",
+          "1"
+        ]
+      },
+      "turns": [
+        {
+          "number": 1,
+          "submissions": [
+            {
+              "player": "현경렬",
+              "targetPlayer": "장동민",
+              "status": "submitted",
+              "guess": [
+                "0",
+                "×",
+                "+",
+                "-",
+                "÷",
+                "1",
+                "2",
+                "^",
+                "3"
+              ],
+              "feedback": [
+                "red",
+                "red",
+                "yellow",
+                "red",
+                "red",
+                "yellow",
+                "yellow",
+                "yellow",
+                "red"
+              ]
+            },
+            {
+              "player": "장동민",
+              "targetPlayer": "현경렬",
+              "status": "submitted",
+              "guess": [
+                "3",
+                "4",
+                "=",
+                "5",
+                "×",
+                "6",
+                "+",
+                "7",
+                "8"
+              ],
+              "feedback": [
+                "red",
+                "red",
+                "yellow",
+                "red",
+                "yellow",
+                "red",
+                "red",
+                "red",
+                "red"
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "submissions": [
+            {
+              "player": "현경렬",
+              "targetPlayer": "장동민",
+              "status": "submitted",
+              "guess": [
+                "4",
+                "^",
+                "5",
+                "+",
+                "7",
+                "8",
+                "+",
+                "9",
+                "6"
+              ],
+              "feedback": [
+                "green",
+                "yellow",
+                "yellow",
+                "red",
+                "yellow",
+                "red",
+                "green",
+                "red",
+                "red"
+              ]
+            },
+            {
+              "player": "장동민",
+              "targetPlayer": "현경렬",
+              "status": "submitted",
+              "guess": [
+                "9",
+                "^",
+                "2",
+                "1",
+                "÷",
+                "-",
+                "=",
+                "2",
+                "0"
+              ],
+              "feedback": [
+                "green",
+                "yellow",
+                "red",
+                "yellow",
+                "red",
+                "red",
+                "green",
+                "red",
+                "yellow"
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "submissions": [
+            {
+              "player": "현경렬",
+              "targetPlayer": "장동민",
+              "status": "submitted",
+              "guess": [
+                "1",
+                "1",
+                "^",
+                "2",
+                "=",
+                "5",
+                "+",
+                "7",
+                "7"
+              ],
+              "feedback": [
+                "yellow",
+                "red",
+                "yellow",
+                "green",
+                "yellow",
+                "green",
+                "green",
+                "yellow",
+                "red"
+              ]
+            },
+            {
+              "player": "장동민",
+              "targetPlayer": "현경렬",
+              "status": "submitted",
+              "guess": [
+                "9",
+                "^",
+                "1",
+                "×",
+                "1",
+                "0",
+                "=",
+                "9",
+                "1"
+              ],
+              "feedback": [
+                "green",
+                "yellow",
+                "yellow",
+                "yellow",
+                "red",
+                "green",
+                "green",
+                "green",
+                "green"
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "submissions": [
+            {
+              "player": "현경렬",
+              "targetPlayer": "장동민",
+              "status": "submitted",
+              "guess": [
+                "4",
+                "7",
+                "=",
+                "2",
+                "^",
+                "5",
+                "+",
+                "1",
+                "5"
+              ],
+              "feedback": [
+                "green",
+                "green",
+                "green",
+                "green",
+                "green",
+                "green",
+                "green",
+                "green",
+                "green"
+              ]
+            },
+            {
+              "player": "장동민",
+              "targetPlayer": "현경렬",
+              "status": "submitted",
+              "guess": [
+                "9",
+                "1",
+                "^",
+                "1",
+                "×",
+                "0",
+                "=",
+                "9",
+                "1"
+              ],
+              "feedback": [
+                "green",
+                "green",
+                "yellow",
+                "red",
+                "yellow",
+                "green",
+                "green",
+                "green",
+                "green"
+              ]
+            }
+          ]
+        }
+      ],
+      "outcome": "singleSolve",
+      "winner": "현경렬"
+    }
+  ],
+  "pieces": {
+    "현경렬": {
+      "before": 0,
+      "after": 0
+    },
+    "장동민": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "results": {
+    "winner": "현경렬",
+    "scores": {
+      "현경렬": 1,
+      "장동민": 0
+    },
+    "finalWinner": "현경렬",
+    "finalMatchScore": {
+      "현경렬": 2,
+      "장동민": 1
+    },
+    "players": [
+      {
+        "player": "현경렬",
+        "status": "win"
+      },
+      {
+        "player": "장동민",
+        "status": "lose"
+      }
+    ]
+  }
+}

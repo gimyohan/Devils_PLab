@@ -1,0 +1,663 @@
+{
+  "players": [
+    "김동재",
+    "정원영",
+    "유리사"
+  ],
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "shownFlags": [
+        "NI",
+        "IS",
+        "VU",
+        "BI",
+        "TL",
+        "GT",
+        "CI",
+        "MU",
+        "GM",
+        "MW"
+      ],
+      "flagGrid": [
+        [
+          "RW",
+          "KM",
+          "AT",
+          "BR",
+          "NI"
+        ],
+        [
+          "UG",
+          "GA",
+          "IS",
+          "BB",
+          "IE"
+        ],
+        [
+          "MT",
+          "BT",
+          "MA",
+          "AL",
+          "TL"
+        ],
+        [
+          "SV",
+          "MG",
+          "MN",
+          "SA",
+          "CV"
+        ],
+        [
+          "BJ",
+          "WS",
+          "CI",
+          "CU",
+          "MU"
+        ]
+      ],
+      "targetCells": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "responses": [
+        {
+          "player": "김동재",
+          "selectedCells": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "scoreDelta": 4
+        },
+        {
+          "player": "정원영",
+          "selectedCells": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "scoreDelta": 4
+        },
+        {
+          "player": "유리사",
+          "selectedCells": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "scoreDelta": 5
+        }
+      ],
+      "scoresAfter": {
+        "김동재": 4,
+        "정원영": 4,
+        "유리사": 5
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "shownFlags": [
+        "PH",
+        "SD",
+        "PW",
+        "AZ",
+        "JO",
+        "NO",
+        "BW",
+        "DZ",
+        "MC",
+        "EG"
+      ],
+      "flagGrid": [
+        [
+          "FI",
+          "BH",
+          "SY",
+          "GD",
+          "YE"
+        ],
+        [
+          "FM",
+          "AE",
+          "LC",
+          "DK",
+          "SG"
+        ],
+        [
+          "KW",
+          "MC",
+          "SD",
+          "PG",
+          "NG"
+        ],
+        [
+          "DZ",
+          "ZW",
+          "AZ",
+          "MV",
+          "MM"
+        ],
+        [
+          "IQ",
+          "NO",
+          "LS",
+          "HN",
+          "PL"
+        ]
+      ],
+      "targetCells": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "responses": [
+        {
+          "player": "김동재",
+          "selectedCells": [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "scoreDelta": 3
+        },
+        {
+          "player": "정원영",
+          "selectedCells": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "scoreDelta": 3
+        },
+        {
+          "player": "유리사",
+          "selectedCells": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "scoreDelta": 4
+        }
+      ],
+      "scoresAfter": {
+        "김동재": 7,
+        "정원영": 7,
+        "유리사": 9
+      }
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "shownFlags": [
+        "CL",
+        "VC",
+        "SK",
+        "NL",
+        "TR",
+        "SN",
+        "JM",
+        "HU",
+        "OM",
+        "SI"
+      ],
+      "flagGrid": [
+        [
+          "AE",
+          "TO",
+          "ET",
+          "OM",
+          "RS"
+        ],
+        [
+          "BY",
+          "HU",
+          "GN",
+          "PH",
+          "CG"
+        ],
+        [
+          "KE",
+          "CM",
+          "LY",
+          "SN",
+          "BG"
+        ],
+        [
+          "BN",
+          "CL",
+          "HR",
+          "LB",
+          "CZ"
+        ],
+        [
+          "IN",
+          "TN",
+          "BO",
+          "NL",
+          "SC"
+        ]
+      ],
+      "targetCells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "responses": [
+        {
+          "player": "김동재",
+          "selectedCells": [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "selectionPartial": true,
+          "scoreDelta": 4
+        },
+        {
+          "player": "정원영",
+          "selectedCells": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "selectionPartial": true,
+          "scoreDelta": 4
+        },
+        {
+          "player": "유리사",
+          "selectedCells": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "scoreDelta": 4
+        }
+      ],
+      "scoresAfter": {
+        "김동재": 11,
+        "정원영": 11,
+        "유리사": 13
+      }
+    },
+    {
+      "phase": "tiebreaker",
+      "number": 1,
+      "shownFlags": [
+        "SL",
+        "PH",
+        "MX",
+        "BG",
+        "CO",
+        "KW",
+        "AT",
+        "MN",
+        "GW",
+        "FR"
+      ],
+      "flagGrid": [
+        [
+          "GM",
+          "BG",
+          "SG",
+          "FR",
+          "LS"
+        ],
+        [
+          "KM",
+          "GA",
+          "LU",
+          "YE",
+          "HN"
+        ],
+        [
+          "BE",
+          "IQ",
+          "HU",
+          "BS",
+          "NG"
+        ],
+        [
+          "PH",
+          "BO",
+          "CZ",
+          "SL",
+          "AR"
+        ],
+        [
+          "LY",
+          "AT",
+          "AM",
+          "EE",
+          null
+        ]
+      ],
+      "targetCells": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "flagCandidates": [
+        {
+          "cell": [
+            5,
+            5
+          ],
+          "codes": [
+            "RO",
+            "TD"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "player": "김동재",
+          "selectedCells": [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "scoreDelta": 4
+        },
+        {
+          "player": "정원영",
+          "selectedCells": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "scoreDelta": 5
+        }
+      ],
+      "scoresAfter": {
+        "김동재": 4,
+        "정원영": 5
+      }
+    }
+  ],
+  "pieces": {
+    "김동재": {
+      "before": 0,
+      "after": 0
+    },
+    "정원영": {
+      "before": 0,
+      "after": 0
+    },
+    "유리사": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "results": {
+    "survivors": [
+      "유리사",
+      "정원영"
+    ],
+    "eliminated": "김동재",
+    "players": [
+      {
+        "player": "유리사",
+        "status": "safe"
+      },
+      {
+        "player": "정원영",
+        "status": "safe"
+      },
+      {
+        "player": "김동재",
+        "status": "eliminated"
+      }
+    ]
+  }
+}

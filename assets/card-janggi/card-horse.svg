@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="250" viewBox="0 0 180 250">
+  <rect x="2" y="2" width="176" height="246" rx="12" fill="#171b22" stroke="#d4b46a" stroke-width="2"/>
+  <rect x="7" y="7" width="166" height="236" rx="9" fill="none" stroke="#6f5a2c" stroke-width="1"/>
+  <text x="90" y="34" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#f5edd6">말</text>
+  <text x="90" y="48" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.8" fill="#b79b58">HORSE</text>
+  <rect x="24" y="62" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="51" y="62" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="78" y="62" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="105" y="62" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="132" y="62" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="24" y="89" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="51" y="89" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="78" y="89" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="105" y="89" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="132" y="89" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="24" y="116" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="51" y="116" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="78" y="116" width="24" height="24" rx="3" fill="#2f2718" stroke="#d4b46a" stroke-width="1.3"/>
+  <g transform="translate(78, 116)"><path fill="#f5edd6" d="M11.6 4.8c1.5 0 2.9.6 4 1.6l1.7 1.5c.6.5.9 1.3.6 2-.3.7-1.1 1.1-1.8.9l-1.9-.5-.8 1.4c1.3 1.2 2 2.8 2 4.7v2.4H7.2v-2.4c0-2.5.9-4.7 2.2-6.5L8.2 7.5c-.4-.7.1-1.6.9-1.6h.8l-.4-1.1c.7 0 1.4 0 2.1 0Zm1.9 2.5a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6Z"/></g>
+  <rect x="105" y="116" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="132" y="116" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="24" y="143" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="51" y="143" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="78" y="143" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="105" y="143" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="132" y="143" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="24" y="170" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="51" y="170" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="78" y="170" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <rect x="105" y="170" width="24" height="24" rx="3" fill="#c2cad8" stroke="#eef2f8" stroke-width="1"/>
+  <rect x="132" y="170" width="24" height="24" rx="3" fill="#252b36" stroke="#333b4a" stroke-width="0.8"/>
+  <line x1="28" y1="212" x2="152" y2="212" stroke="#3a4252" stroke-width="1"/>
+  <text x="90" y="229" text-anchor="middle" font-family="sans-serif" font-size="9" letter-spacing="1.2" fill="#8b95a7">CARD JANGGI</text>
+</svg>

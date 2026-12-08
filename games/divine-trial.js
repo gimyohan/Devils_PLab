@@ -27,9 +27,11 @@ export function divineTestView(data, round, tab) {
   if (tab === 'final') {
     const results = data.results;
     const main = gridView(round.finalGrid, data.setup.fixedCell, '종료 시점 배치');
-    return outcomePanels(main, results.players.map(p => ({
+    const panels = outcomePanels(main, results.players.map(p => ({
       name: p.player, status: ({ eliminated: '탈락', safe: '생존' })[p.status] ?? '미확인',
     })), data.pieces);
+    if (results.returnedToMainMatch) panels[2][1] += `<p>${escapeHtml(round.player)} · 본게임 복귀</p>`;
+    return panels;
   }
   const boards = round.checkpoints.map((step,i) =>
     `<div data-divine-grid="${step.order}"${i ? ' hidden' : ''}>${gridView(step.grid, data.setup.fixedCell, '배치 기록 ' + step.order)}</div>`).join('');

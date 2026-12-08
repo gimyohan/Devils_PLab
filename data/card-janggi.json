@@ -1,0 +1,530 @@
+{
+  "players": [
+    "현경렬",
+    "장동민"
+  ],
+  "setup": {
+    "rows": 5,
+    "cols": 6,
+    "colors": {
+      "현경렬": "red",
+      "장동민": "blue"
+    },
+    "homeCells": {
+      "현경렬": [
+        3,
+        1
+      ],
+      "장동민": [
+        3,
+        6
+      ]
+    },
+    "turnTimeLimitSec": 90,
+    "reorderTimeLimitSec": 180,
+    "bestOf": 3,
+    "initialPieces": [
+      {
+        "id": "red-great",
+        "owner": "현경렬",
+        "size": "great",
+        "cell": [
+          3,
+          1
+        ]
+      },
+      {
+        "id": "red-small-1",
+        "owner": "현경렬",
+        "size": "small",
+        "cell": [
+          2,
+          1
+        ]
+      },
+      {
+        "id": "red-small-2",
+        "owner": "현경렬",
+        "size": "small",
+        "cell": [
+          3,
+          2
+        ]
+      },
+      {
+        "id": "red-small-3",
+        "owner": "현경렬",
+        "size": "small",
+        "cell": [
+          4,
+          1
+        ]
+      },
+      {
+        "id": "blue-great",
+        "owner": "장동민",
+        "size": "great",
+        "cell": [
+          3,
+          6
+        ]
+      },
+      {
+        "id": "blue-small-1",
+        "owner": "장동민",
+        "size": "small",
+        "cell": [
+          2,
+          6
+        ]
+      },
+      {
+        "id": "blue-small-2",
+        "owner": "장동민",
+        "size": "small",
+        "cell": [
+          3,
+          5
+        ]
+      },
+      {
+        "id": "blue-small-3",
+        "owner": "장동민",
+        "size": "small",
+        "cell": [
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "firstPlayer": "현경렬",
+      "cardOrders": [
+        {
+          "beforeTurn": 1,
+          "player": "현경렬",
+          "cards": [
+            "rat",
+            "monkey",
+            "horse",
+            "giraffe",
+            "elephant"
+          ]
+        },
+        {
+          "beforeTurn": 1,
+          "player": "장동민",
+          "cards": [
+            "rat",
+            "monkey",
+            "horse",
+            "elephant"
+          ]
+        },
+        {
+          "beforeTurn": 9,
+          "player": "장동민",
+          "cards": [
+            "elephant",
+            "giraffe",
+            "horse",
+            null,
+            null
+          ]
+        },
+        {
+          "beforeTurn": 10,
+          "player": "현경렬",
+          "cards": [
+            "rat",
+            "elephant",
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "turns": [
+        {
+          "number": 1,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "rat",
+          "pieceId": "red-small-3",
+          "from": [
+            4,
+            1
+          ],
+          "to": [
+            4,
+            2
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "monkey"
+        },
+        {
+          "number": 2,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "rat",
+          "pieceId": "blue-small-1",
+          "from": [
+            2,
+            6
+          ],
+          "to": [
+            2,
+            5
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "monkey"
+        },
+        {
+          "number": 3,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "monkey",
+          "pieceId": "red-small-1",
+          "from": [
+            2,
+            1
+          ],
+          "to": [
+            2,
+            2
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "horse"
+        },
+        {
+          "number": 4,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "monkey",
+          "pieceId": "blue-small-3",
+          "from": [
+            4,
+            6
+          ],
+          "to": [
+            4,
+            5
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "horse"
+        },
+        {
+          "number": 5,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "horse",
+          "pieceId": "red-great",
+          "from": [
+            3,
+            1
+          ],
+          "to": [
+            5,
+            2
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "giraffe"
+        },
+        {
+          "number": 6,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "horse",
+          "pieceId": "blue-small-3",
+          "from": [
+            4,
+            5
+          ],
+          "to": [
+            5,
+            3
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "elephant"
+        },
+        {
+          "number": 7,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "giraffe",
+          "pieceId": "red-small-1",
+          "from": [
+            2,
+            2
+          ],
+          "to": [
+            2,
+            4
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "elephant"
+        },
+        {
+          "number": 8,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "elephant",
+          "pieceId": "blue-small-3",
+          "from": [
+            5,
+            3
+          ],
+          "to": [
+            4,
+            2
+          ],
+          "capturedPieceIds": [
+            "red-small-3"
+          ],
+          "nextCard": null
+        },
+        {
+          "number": 9,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "elephant",
+          "pieceId": "red-small-1",
+          "from": [
+            2,
+            4
+          ],
+          "to": [
+            3,
+            5
+          ],
+          "capturedPieceIds": [
+            "blue-small-2"
+          ],
+          "nextCard": null
+        },
+        {
+          "number": 10,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "elephant",
+          "pieceId": "blue-great",
+          "from": [
+            3,
+            6
+          ],
+          "to": [
+            1,
+            4
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "giraffe"
+        },
+        {
+          "number": 11,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "rat",
+          "pieceId": "red-great",
+          "from": [
+            5,
+            2
+          ],
+          "to": [
+            4,
+            2
+          ],
+          "capturedPieceIds": [
+            "blue-small-3"
+          ],
+          "nextCard": "elephant"
+        },
+        {
+          "number": 12,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "giraffe",
+          "pieceId": "blue-great",
+          "from": [
+            1,
+            4
+          ],
+          "to": [
+            1,
+            2
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "horse"
+        }
+      ],
+      "winner": "장동민",
+      "endReason": "forfeit"
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "firstPlayer": "장동민",
+      "cardOrders": [
+        {
+          "beforeTurn": 1,
+          "player": "장동민",
+          "cards": [
+            "rat",
+            "horse",
+            "elephant",
+            null,
+            null
+          ]
+        },
+        {
+          "beforeTurn": 1,
+          "player": "현경렬",
+          "cards": [
+            "elephant",
+            "horse",
+            "giraffe",
+            null
+          ]
+        }
+      ],
+      "turns": [
+        {
+          "number": 1,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "rat",
+          "pieceId": "blue-small-1",
+          "from": [
+            2,
+            6
+          ],
+          "to": [
+            2,
+            5
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "horse"
+        },
+        {
+          "number": 2,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "elephant",
+          "pieceId": "red-great",
+          "from": [
+            3,
+            1
+          ],
+          "to": [
+            5,
+            3
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "horse"
+        },
+        {
+          "number": 3,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "horse",
+          "pieceId": "blue-small-3",
+          "from": [
+            4,
+            6
+          ],
+          "to": [
+            5,
+            4
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "elephant"
+        },
+        {
+          "number": 4,
+          "player": "현경렬",
+          "movedBy": "현경렬",
+          "timedOut": false,
+          "card": "horse",
+          "pieceId": "red-great",
+          "from": [
+            5,
+            3
+          ],
+          "to": [
+            3,
+            4
+          ],
+          "capturedPieceIds": [],
+          "nextCard": "giraffe"
+        },
+        {
+          "number": 5,
+          "player": "장동민",
+          "movedBy": "장동민",
+          "timedOut": false,
+          "card": "elephant",
+          "pieceId": "blue-small-1",
+          "from": [
+            2,
+            5
+          ],
+          "to": [
+            3,
+            4
+          ],
+          "capturedPieceIds": [
+            "red-great"
+          ],
+          "nextCard": null
+        }
+      ],
+      "winner": "장동민",
+      "endReason": "greatCaptured"
+    }
+  ],
+  "pieces": {
+    "현경렬": {
+      "before": 0,
+      "after": 0
+    },
+    "장동민": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "results": {
+    "winner": "장동민",
+    "scores": {
+      "장동민": 2,
+      "현경렬": 0
+    },
+    "players": [
+      {
+        "player": "장동민",
+        "status": "win"
+      },
+      {
+        "player": "현경렬",
+        "status": "lose"
+      }
+    ]
+  }
+}

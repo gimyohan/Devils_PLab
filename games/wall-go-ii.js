@@ -95,7 +95,7 @@ export function wallGoView(data, round, tab) {
     ['라운드 구성', '<p>1라운드는 3인전입니다. 각자 사각·원형 말 하나씩을 정순과 역순으로 배치하며, 이동을 막는 벽을 한 번 부술 수 있습니다.</p><p>2라운드는 남은 두 명 중 1라운드 상위자가 먼저 둡니다. 각자 두 종류의 말을 두 개씩 쓰고, 원형 말은 고정 배치합니다. 벽 부수기는 사용할 수 없습니다.</p>'],
     ['영역 판정', '<p>상대끼리 같은 영역을 공유하지 않으면 종료합니다. 자기 말이 있는 영역의 칸 수를 합산하고, 동점이면 가장 큰 단일 영역을 비교합니다.</p>'],
   ], [['1라운드 1위','생존'],['2라운드 승자','생존'],['2라운드 패자','유배지 이동'],
-    ['생존자 1인당', { icon: '<img class="wall-piece-icon" src="/assets/piece.png" width="20" height="20" alt="피스" title="피스">', label: '1개' }]]);
+    ['생존자 1인당', '피스 1개']]);
   if (tab === 'final') {
     const main = data.rounds.map(r => `<h3>${r.number}라운드</h3>${standings(r)}`).join('');
     const entries = data.results.players.map(p => ({ name: p.player, status: ({ safe: '생존', exiled: '유배지' })[p.status] ?? '미확인' }));

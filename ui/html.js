@@ -46,6 +46,7 @@ function outcomeLabel(status, text = status) {
 function highlightOutcome(text) {
   if (typeof text === 'object') return text.icon + ' ' + highlightOutcome(text.label);
   return escapeHtml(text)
+    .replaceAll('피스', '<img class="piece-icon" src="/assets/piece.png" width="20" height="20" alt="피스" title="피스">')
     .replace(/생활동|생존|감옥동?|유배지|탈락/g, word => outcomeLabel(word === '감옥동' ? '감옥' : word, word))
     .replaceAll('상금의 징표', '<img class="prize-token" src="/assets/tokens/prize-token.png" width="18" height="18" alt="상금의 징표" title="상금의 징표">');
 }

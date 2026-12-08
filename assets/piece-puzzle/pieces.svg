@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="634" viewBox="0 0 928 634">
+  <defs>
+    <linearGradient id="silverPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F6FC"/>
+      <stop offset="45%" stop-color="#C6D0DF"/>
+      <stop offset="100%" stop-color="#8A96AB"/>
+    </linearGradient>
+  </defs>
+  <rect width="928" height="634" rx="14" fill="#1E1F22"/>
+  <text x="32" y="30" font-size="15" font-weight="bold" font-family="Malgun Gothic, sans-serif" fill="#F2F3F5">피스 퍼즐 8개 조각 전개도 (4 × 6 · 두께 0.45 · 홈 폭 0.45)</text>
+  <text x="896" y="30" text-anchor="end" font-size="12" font-family="Consolas, sans-serif" fill="#B5BAC1">+ 왼쪽 홈 · - 오른쪽 홈</text>
+  <g id="piece-1">
+    <rect x="32" y="62" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="134" y="80" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#1</text>
+    <line x1="70" y1="119.0" x2="198" y2="119.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="64" y="123.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+2</text>
+    <line x1="70" y1="158.0" x2="198" y2="158.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="64" y="162.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+3</text>
+    <line x1="70" y1="197.0" x2="198" y2="197.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="204" y="201.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="70" y1="236.0" x2="198" y2="236.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="204" y="240.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-3</text>
+    <polygon points="74.00,86.00 194.00,86.00 194.00,190.25 134.00,190.25 134.00,203.75 194.00,203.75 194.00,229.25 104.00,229.25 104.00,242.75 194.00,242.75 194.00,266.00 74.00,266.00 74.00,164.75 164.00,164.75 164.00,151.25 74.00,151.25 74.00,125.75 134.00,125.75 134.00,112.25 74.00,112.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="74.00,86.00 194.00,86.00 194.00,190.25 134.00,190.25 134.00,203.75 194.00,203.75 194.00,229.25 104.00,229.25 104.00,242.75 194.00,242.75 194.00,266.00 74.00,266.00 74.00,164.75 164.00,164.75 164.00,151.25 74.00,151.25 74.00,125.75 134.00,125.75 134.00,112.25 74.00,112.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="134" y="290" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[2, 3, -2, -3]</text>
+  </g>
+  <g id="piece-2">
+    <rect x="252" y="62" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="354" y="80" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#2</text>
+    <line x1="290" y1="119.0" x2="418" y2="119.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="284" y="123.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+2</text>
+    <line x1="290" y1="158.0" x2="418" y2="158.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="284" y="162.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+3</text>
+    <line x1="290" y1="197.0" x2="418" y2="197.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="424" y="201.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="290" y1="236.0" x2="418" y2="236.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="424" y="240.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-3</text>
+    <polygon points="294.00,86.00 414.00,86.00 414.00,190.25 354.00,190.25 354.00,203.75 414.00,203.75 414.00,229.25 324.00,229.25 324.00,242.75 414.00,242.75 414.00,266.00 294.00,266.00 294.00,164.75 384.00,164.75 384.00,151.25 294.00,151.25 294.00,125.75 354.00,125.75 354.00,112.25 294.00,112.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="294.00,86.00 414.00,86.00 414.00,190.25 354.00,190.25 354.00,203.75 414.00,203.75 414.00,229.25 324.00,229.25 324.00,242.75 414.00,242.75 414.00,266.00 294.00,266.00 294.00,164.75 384.00,164.75 384.00,151.25 294.00,151.25 294.00,125.75 354.00,125.75 354.00,112.25 294.00,112.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="354" y="290" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[2, 3, -2, -3]</text>
+  </g>
+  <g id="piece-3">
+    <rect x="472" y="62" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="574" y="80" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#3</text>
+    <line x1="510" y1="119.0" x2="638" y2="119.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="504" y="123.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+2</text>
+    <line x1="510" y1="158.0" x2="638" y2="158.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="644" y="162.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="510" y1="197.0" x2="638" y2="197.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="504" y="201.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+3</text>
+    <line x1="510" y1="236.0" x2="638" y2="236.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="644" y="240.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-3</text>
+    <polygon points="514.00,86.00 634.00,86.00 634.00,151.25 574.00,151.25 574.00,164.75 634.00,164.75 634.00,229.25 544.00,229.25 544.00,242.75 634.00,242.75 634.00,266.00 514.00,266.00 514.00,203.75 604.00,203.75 604.00,190.25 514.00,190.25 514.00,125.75 574.00,125.75 574.00,112.25 514.00,112.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="514.00,86.00 634.00,86.00 634.00,151.25 574.00,151.25 574.00,164.75 634.00,164.75 634.00,229.25 544.00,229.25 544.00,242.75 634.00,242.75 634.00,266.00 514.00,266.00 514.00,203.75 604.00,203.75 604.00,190.25 514.00,190.25 514.00,125.75 574.00,125.75 574.00,112.25 514.00,112.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="574" y="290" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[2, -2, 3, -3]</text>
+  </g>
+  <g id="piece-4">
+    <rect x="692" y="62" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="794" y="80" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#4</text>
+    <line x1="730" y1="119.0" x2="858" y2="119.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="724" y="123.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+2</text>
+    <line x1="730" y1="158.0" x2="858" y2="158.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="864" y="162.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="730" y1="197.0" x2="858" y2="197.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="724" y="201.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+3</text>
+    <line x1="730" y1="236.0" x2="858" y2="236.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="864" y="240.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-3</text>
+    <polygon points="734.00,86.00 854.00,86.00 854.00,151.25 794.00,151.25 794.00,164.75 854.00,164.75 854.00,229.25 764.00,229.25 764.00,242.75 854.00,242.75 854.00,266.00 734.00,266.00 734.00,203.75 824.00,203.75 824.00,190.25 734.00,190.25 734.00,125.75 794.00,125.75 794.00,112.25 734.00,112.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="734.00,86.00 854.00,86.00 854.00,151.25 794.00,151.25 794.00,164.75 854.00,164.75 854.00,229.25 764.00,229.25 764.00,242.75 854.00,242.75 854.00,266.00 734.00,266.00 734.00,203.75 824.00,203.75 824.00,190.25 734.00,190.25 734.00,125.75 794.00,125.75 794.00,112.25 734.00,112.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="794" y="290" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[2, -2, 3, -3]</text>
+  </g>
+  <g id="piece-5">
+    <rect x="32" y="332" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="134" y="350" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#5</text>
+    <line x1="70" y1="389.0" x2="198" y2="389.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="64" y="393.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+3</text>
+    <line x1="70" y1="428.0" x2="198" y2="428.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="204" y="432.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="70" y1="467.0" x2="198" y2="467.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="204" y="471.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="70" y1="506.0" x2="198" y2="506.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="204" y="510.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <polygon points="74.00,356.00 194.00,356.00 194.00,421.25 134.00,421.25 134.00,434.75 194.00,434.75 194.00,460.25 134.00,460.25 134.00,473.75 194.00,473.75 194.00,499.25 134.00,499.25 134.00,512.75 194.00,512.75 194.00,536.00 74.00,536.00 74.00,395.75 164.00,395.75 164.00,382.25 74.00,382.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="74.00,356.00 194.00,356.00 194.00,421.25 134.00,421.25 134.00,434.75 194.00,434.75 194.00,460.25 134.00,460.25 134.00,473.75 194.00,473.75 194.00,499.25 134.00,499.25 134.00,512.75 194.00,512.75 194.00,536.00 74.00,536.00 74.00,395.75 164.00,395.75 164.00,382.25 74.00,382.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="134" y="560" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[3, -2, -2, -2]</text>
+  </g>
+  <g id="piece-6">
+    <rect x="252" y="332" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="354" y="350" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#6</text>
+    <line x1="290" y1="389.0" x2="418" y2="389.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="284" y="393.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+3</text>
+    <line x1="290" y1="428.0" x2="418" y2="428.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="424" y="432.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="290" y1="467.0" x2="418" y2="467.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="424" y="471.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="290" y1="506.0" x2="418" y2="506.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="424" y="510.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <polygon points="294.00,356.00 414.00,356.00 414.00,421.25 354.00,421.25 354.00,434.75 414.00,434.75 414.00,460.25 354.00,460.25 354.00,473.75 414.00,473.75 414.00,499.25 354.00,499.25 354.00,512.75 414.00,512.75 414.00,536.00 294.00,536.00 294.00,395.75 384.00,395.75 384.00,382.25 294.00,382.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="294.00,356.00 414.00,356.00 414.00,421.25 354.00,421.25 354.00,434.75 414.00,434.75 414.00,460.25 354.00,460.25 354.00,473.75 414.00,473.75 414.00,499.25 354.00,499.25 354.00,512.75 414.00,512.75 414.00,536.00 294.00,536.00 294.00,395.75 384.00,395.75 384.00,382.25 294.00,382.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="354" y="560" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[3, -2, -2, -2]</text>
+  </g>
+  <g id="piece-7">
+    <rect x="472" y="332" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="574" y="350" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#7</text>
+    <line x1="510" y1="389.0" x2="638" y2="389.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="504" y="393.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+3</text>
+    <line x1="510" y1="428.0" x2="638" y2="428.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="644" y="432.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-3</text>
+    <line x1="510" y1="467.0" x2="638" y2="467.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="644" y="471.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="510" y1="506.0" x2="638" y2="506.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="644" y="510.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <polygon points="514.00,356.00 634.00,356.00 634.00,421.25 544.00,421.25 544.00,434.75 634.00,434.75 634.00,460.25 574.00,460.25 574.00,473.75 634.00,473.75 634.00,499.25 574.00,499.25 574.00,512.75 634.00,512.75 634.00,536.00 514.00,536.00 514.00,395.75 604.00,395.75 604.00,382.25 514.00,382.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="514.00,356.00 634.00,356.00 634.00,421.25 544.00,421.25 544.00,434.75 634.00,434.75 634.00,460.25 574.00,460.25 574.00,473.75 634.00,473.75 634.00,499.25 574.00,499.25 574.00,512.75 634.00,512.75 634.00,536.00 514.00,536.00 514.00,395.75 604.00,395.75 604.00,382.25 514.00,382.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="574" y="560" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[3, -3, -2, -2]</text>
+  </g>
+  <g id="piece-8">
+    <rect x="692" y="332" width="204" height="256" rx="10" fill="#2B2D31" stroke="#484A52" stroke-width="1.5"/>
+    <text x="794" y="350" text-anchor="middle" font-size="13" font-weight="bold" font-family="Consolas, sans-serif" fill="#F2F3F5">#8</text>
+    <line x1="730" y1="389.0" x2="858" y2="389.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="724" y="393.0" text-anchor="end" font-size="11" font-family="Consolas, monospace" fill="#7DDAB0">+1</text>
+    <line x1="730" y1="428.0" x2="858" y2="428.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="864" y="432.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-2</text>
+    <line x1="730" y1="467.0" x2="858" y2="467.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="864" y="471.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-1</text>
+    <line x1="730" y1="506.0" x2="858" y2="506.0" stroke="#8B96CC" stroke-opacity="0.22" stroke-dasharray="3 3"/>
+      <text x="864" y="510.0" text-anchor="start" font-size="11" font-family="Consolas, monospace" fill="#F1C278">-3</text>
+    <polygon points="734.00,356.00 854.00,356.00 854.00,421.25 794.00,421.25 794.00,434.75 854.00,434.75 854.00,460.25 824.00,460.25 824.00,473.75 854.00,473.75 854.00,499.25 764.00,499.25 764.00,512.75 854.00,512.75 854.00,536.00 734.00,536.00 734.00,395.75 764.00,395.75 764.00,382.25 734.00,382.25" fill="url(#silverPlate)" stroke="#181A20" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="734.00,356.00 854.00,356.00 854.00,421.25 794.00,421.25 794.00,434.75 854.00,434.75 854.00,460.25 824.00,460.25 824.00,473.75 854.00,473.75 854.00,499.25 764.00,499.25 764.00,512.75 854.00,512.75 854.00,536.00 734.00,536.00 734.00,395.75 764.00,395.75 764.00,382.25 734.00,382.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+    <text x="794" y="560" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#B5BAC1">[1, -2, -1, -3]</text>
+  </g>
+</svg>

@@ -1,4 +1,7 @@
 import { rouletteView } from './roulette.js';
+import { bindCardJanggi, cardJanggiView } from './card-janggi.js';
+import { bindColorLink, colorLinkView } from './color-link.js';
+import { equationTrafficLightView } from './equation-traffic-light.js';
 import { loopFenceView } from './loop-fence.js';
 import { piggyBankView } from './piggy-bank.js';
 import { secretCodeView } from './secret-code.js';
@@ -6,16 +9,24 @@ import { gemMarketView } from './gem-black-market.js';
 import { auctionBingoView } from './auction-bingo.js';
 import { bindWallGo, wallGoView } from './wall-go-ii.js';
 import { symmetryView } from './symmetrical-puzzle.js';
-import { bindDivineTest, divineTestView } from './divine-test-day-4.js';
+import { bindDivineTest, divineTestView } from './divine-trial.js';
 import { hiddenWordView } from './hidden-word.js';
 import { equationTowerView } from './tower-of-equations.js';
+import { bindFlags, flagsView } from './flags-of-the-world.js';
+import { rectangleView } from './count-the-rectangles.js';
 import { differenceView, bindDifference } from './difference.js';
 import { bindStockMarket, stockMarketView } from './mystery-stock-market.js';
 
 export const games = new Map([
+  ['equation-traffic-light', {name: '수식 신호등', day: 7, type: '결승전', view: equationTrafficLightView}],
+  ['color-link', {name: '컬러 링크', day: 7, type: '결승전', view: colorLinkView, bind: bindColorLink}],
+  ['card-janggi', {name: '카드 장기', day: 7, type: '결승전', view: cardJanggiView, bind: bindCardJanggi}],
+  ['count-the-rectangles', {name: '네모 세기', day: 5, type: '유배지 매치', view: rectangleView}],
+  ['flags-of-the-world', {name: '만국기', day: 5, type: '유배지 매치', view: flagsView, bind: bindFlags}],
   ['tower-of-equations', {name: '수식의 탑', day: 5, type: '감옥 매치', view: equationTowerView}],
   ['hidden-word', {name: '히든 워드', day: 5, type: '메인 매치', view: hiddenWordView}],
   ['divine-test-day-4', {name: '신의 시험', day: 4, type: '유배지 도전', view: divineTestView, bind: bindDivineTest}],
+  ['divine-test-day-5', {name: '신의 시험', day: 5, type: '유배지 도전', view: divineTestView, bind: bindDivineTest}],
   ['symmetrical-puzzle', {name: '대칭 퍼즐', type: '유배지 매치', view: symmetryView}],
   ['wall-go-ii', {name: '벽바둑Ⅱ', type: '감옥 매치', view: wallGoView, bind: bindWallGo}],
   ['auction-bingo', {name: '경매 빙고', type: '메인 매치', view: auctionBingoView}],

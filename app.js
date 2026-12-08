@@ -28,7 +28,7 @@ async function render() {
     panes.innerHTML = game.view(data, round, tab).map(([title,body],index) =>
       `<section class="pane${index===0?' active':''}" tabindex="0" aria-labelledby="pane-${index}"><h2 id="pane-${index}"><span aria-hidden="true">›</span> ${escapeHtml(title)}</h2>${body}</section>`
     ).join('');
-    if (tab === 'record') game.bind?.(panes,round);
+    if (tab === 'record') game.bind?.(panes,round,data);
   } catch (error) {
     if (version !== generation) return;
     console.error(error);
