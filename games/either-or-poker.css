@@ -1,0 +1,9 @@
+.eo-poker-set { margin-block-end: 1.4rem; }
+.eo-poker-board { max-width: 19rem; }
+.eo-poker-set table { table-layout: fixed; }
+.eo-poker-board th:first-child { width: 2rem; }
+.eo-poker-board :is(td, th) { text-align: center; padding: .2rem; }
+.eo-poker-card { white-space: nowrap; font-weight: bold; font-variant-numeric: tabular-nums; }
+.eo-poker-card:is([data-suit="D"], [data-suit="H"]) { color: var(--negative); }
+.eo-poker-cell { display: grid; place-items: center; min-height: 2.4rem; border: 1px solid var(--line); border-radius: .22rem; background: var(--side); }
+.eo-poker-cell.picked { border-color: var(--link); }

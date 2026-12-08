@@ -1,0 +1,1970 @@
+{
+  "players": [
+    "김동재",
+    "넉살",
+    "서출구",
+    "스텔라장",
+    "신동",
+    "오현민",
+    "유리사",
+    "이도",
+    "장동민",
+    "재재",
+    "정원영",
+    "정현규",
+    "존박",
+    "하석진",
+    "현경렬",
+    "홍진호"
+  ],
+  "setup": {
+    "board": {
+      "rows": 12,
+      "cols": 25,
+      "playableCount": 114,
+      "playableCells": [
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          7,
+          20
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          11,
+          20
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          11,
+          25
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          12,
+          24
+        ],
+        [
+          12,
+          25
+        ]
+      ]
+    },
+    "tiles": [
+      {
+        "id": 3,
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "holeCells": [],
+        "labelCell": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 4,
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "holeCells": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "labelCell": [
+          2,
+          2
+        ]
+      },
+      {
+        "id": 6,
+        "cells": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "holeCells": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "labelCell": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 7,
+        "cells": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "holeCells": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "labelCell": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 9,
+        "cells": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "holeCells": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "labelCell": [
+          2,
+          2
+        ]
+      },
+      {
+        "id": 11,
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "holeCells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "labelCell": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 13,
+        "cells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "holeCells": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "labelCell": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "tileSelections": [
+        {
+          "order": 1,
+          "player": "이도",
+          "tileId": 9
+        },
+        {
+          "order": 2,
+          "player": "하석진",
+          "tileId": 9
+        },
+        {
+          "order": 3,
+          "player": "넉살",
+          "tileId": 9
+        },
+        {
+          "order": 4,
+          "player": "스텔라장",
+          "tileId": 9
+        },
+        {
+          "order": 5,
+          "player": "존박",
+          "tileId": 9
+        },
+        {
+          "order": 6,
+          "player": "재재",
+          "tileId": 9
+        },
+        {
+          "order": 7,
+          "player": "서출구",
+          "tileId": 9
+        },
+        {
+          "order": 8,
+          "player": "유리사",
+          "tileId": 6
+        },
+        {
+          "order": 9,
+          "player": "홍진호",
+          "tileId": 6
+        },
+        {
+          "order": 10,
+          "player": "정원영",
+          "tileId": 6
+        },
+        {
+          "order": 11,
+          "player": "정현규",
+          "tileId": 9
+        },
+        {
+          "order": 12,
+          "player": "신동",
+          "tileId": 7
+        },
+        {
+          "order": 13,
+          "player": "오현민",
+          "tileId": 9
+        },
+        {
+          "order": 14,
+          "player": "김동재",
+          "tileId": 9
+        },
+        {
+          "order": 15,
+          "player": "현경렬",
+          "tileId": 9
+        },
+        {
+          "order": 16,
+          "player": "장동민",
+          "tileId": 7
+        }
+      ],
+      "playerModifiers": [
+        {
+          "player": "정원영",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "aggressive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "장동민"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "유리사",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "aggressive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "홍진호"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "홍진호",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "aggressive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "유리사"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "장동민",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "aggressive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "정원영"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "신동",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "aggressive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "disruption",
+            "partnerId": null
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "김동재",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "disruption",
+            "partnerId": null
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "tree"
+          }
+        },
+        {
+          "player": "현경렬",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "disruption",
+            "partnerId": null
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "tree"
+          }
+        },
+        {
+          "player": "정현규",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "하석진"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "tree"
+          }
+        },
+        {
+          "player": "하석진",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "정현규"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "서출구",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "disruption",
+            "partnerId": null
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "오현민",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "disruption",
+            "partnerId": null
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "스텔라장",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "존박"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "존박",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "스텔라장"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "이도",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "disruption",
+            "partnerId": null
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "넉살",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "재재"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        },
+        {
+          "player": "재재",
+          "choice6": {
+            "choiceNumber": 6,
+            "mode": "defensive"
+          },
+          "choice7": {
+            "choiceNumber": 7,
+            "mode": "cooperation",
+            "partnerId": "넉살"
+          },
+          "choice8": {
+            "choiceNumber": 8,
+            "obstacle": "manhole"
+          }
+        }
+      ],
+      "boardPlacements": [
+        {
+          "order": 1,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            6,
+            2
+          ]
+        },
+        {
+          "order": 2,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            6,
+            3
+          ]
+        },
+        {
+          "order": 3,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            5,
+            6
+          ]
+        },
+        {
+          "order": 4,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            3,
+            9
+          ]
+        },
+        {
+          "order": 5,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            3,
+            17
+          ]
+        },
+        {
+          "order": 6,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            3,
+            19
+          ]
+        },
+        {
+          "order": 7,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            4,
+            17
+          ]
+        },
+        {
+          "order": 8,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            6,
+            18
+          ]
+        },
+        {
+          "order": 9,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            7,
+            14
+          ]
+        },
+        {
+          "order": 10,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            8,
+            14
+          ]
+        },
+        {
+          "order": 11,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            7,
+            20
+          ]
+        },
+        {
+          "order": 12,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            8,
+            20
+          ]
+        },
+        {
+          "order": 13,
+          "player": null,
+          "type": "manholePlus",
+          "cell": [
+            11,
+            23
+          ]
+        },
+        {
+          "order": 14,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            6,
+            1
+          ]
+        },
+        {
+          "order": 15,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            6,
+            4
+          ]
+        },
+        {
+          "order": 16,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            5,
+            3
+          ]
+        },
+        {
+          "order": 17,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            5,
+            7
+          ]
+        },
+        {
+          "order": 18,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            4,
+            9
+          ]
+        },
+        {
+          "order": 19,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            4,
+            13
+          ]
+        },
+        {
+          "order": 20,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            4,
+            14
+          ]
+        },
+        {
+          "order": 21,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            3,
+            18
+          ]
+        },
+        {
+          "order": 22,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            4,
+            19
+          ]
+        },
+        {
+          "order": 23,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            6,
+            19
+          ]
+        },
+        {
+          "order": 24,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            7,
+            15
+          ]
+        },
+        {
+          "order": 25,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            8,
+            17
+          ]
+        },
+        {
+          "order": 26,
+          "player": null,
+          "type": "manholeMinus",
+          "cell": [
+            11,
+            24
+          ]
+        },
+        {
+          "order": 27,
+          "player": null,
+          "type": "tree",
+          "cell": [
+            5,
+            2
+          ]
+        },
+        {
+          "order": 28,
+          "player": null,
+          "type": "tree",
+          "cell": [
+            4,
+            18
+          ]
+        },
+        {
+          "order": 29,
+          "player": null,
+          "type": "tree",
+          "cell": [
+            7,
+            16
+          ]
+        }
+      ],
+      "tilePlacements": [
+        {
+          "order": 1,
+          "player": "정원영",
+          "tileId": 6,
+          "anchor": [
+            2,
+            18
+          ],
+          "rotationDeg": 0,
+          "trimmedCells": [],
+          "outcome": "placed"
+        },
+        {
+          "order": 2,
+          "player": "유리사",
+          "tileId": 6,
+          "anchor": [
+            3,
+            15
+          ],
+          "rotationDeg": 180,
+          "trimmedCells": [],
+          "outcome": "placed"
+        },
+        {
+          "order": 3,
+          "player": "홍진호",
+          "tileId": 6,
+          "anchor": [
+            6,
+            2
+          ],
+          "rotationDeg": 270,
+          "trimmedCells": [],
+          "outcome": "placed"
+        },
+        {
+          "order": 4,
+          "player": "장동민",
+          "tileId": 7,
+          "anchor": [
+            6,
+            18
+          ],
+          "rotationDeg": 90,
+          "trimmedCells": [],
+          "outcome": "placed"
+        },
+        {
+          "order": 5,
+          "player": "신동",
+          "tileId": 7,
+          "anchor": [
+            3,
+            5
+          ],
+          "rotationDeg": 180,
+          "trimmedCells": [],
+          "outcome": "placed"
+        },
+        {
+          "order": 6,
+          "player": "김동재",
+          "tileId": 9,
+          "anchor": [
+            5,
+            13
+          ],
+          "rotationDeg": 0,
+          "trimmedCells": [
+            [
+              2,
+              1
+            ]
+          ],
+          "outcome": "placed"
+        },
+        {
+          "order": 7,
+          "player": "현경렬",
+          "tileId": 9,
+          "anchor": [
+            7,
+            14
+          ],
+          "rotationDeg": 270,
+          "trimmedCells": [
+            [
+              1,
+              2
+            ]
+          ],
+          "outcome": "placed"
+        },
+        {
+          "order": 8,
+          "player": "정현규",
+          "tileId": 9,
+          "anchor": [
+            10,
+            21
+          ],
+          "rotationDeg": 90,
+          "trimmedCells": [],
+          "outcome": "placed"
+        },
+        {
+          "order": 9,
+          "player": "하석진",
+          "tileId": 9,
+          "anchor": [
+            3,
+            11
+          ],
+          "rotationDeg": 270,
+          "trimmedCells": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "outcome": "placed"
+        },
+        {
+          "order": 10,
+          "player": "서출구",
+          "tileId": 9,
+          "anchor": null,
+          "rotationDeg": null,
+          "trimmedCells": null,
+          "outcome": "failed"
+        },
+        {
+          "order": 11,
+          "player": "오현민",
+          "tileId": 9,
+          "anchor": null,
+          "rotationDeg": null,
+          "trimmedCells": null,
+          "outcome": "failed"
+        },
+        {
+          "order": 12,
+          "player": "스텔라장",
+          "tileId": 9,
+          "anchor": null,
+          "rotationDeg": null,
+          "trimmedCells": null,
+          "outcome": "failed"
+        },
+        {
+          "order": 13,
+          "player": "존박",
+          "tileId": 9,
+          "anchor": null,
+          "rotationDeg": null,
+          "trimmedCells": null,
+          "outcome": "failed"
+        },
+        {
+          "order": 14,
+          "player": "이도",
+          "tileId": 9,
+          "anchor": null,
+          "rotationDeg": null,
+          "trimmedCells": null,
+          "outcome": "failed"
+        },
+        {
+          "order": 15,
+          "player": "넉살",
+          "tileId": 9,
+          "anchor": null,
+          "rotationDeg": null,
+          "trimmedCells": null,
+          "outcome": "failed"
+        },
+        {
+          "order": 16,
+          "player": "재재",
+          "tileId": 9,
+          "anchor": null,
+          "rotationDeg": null,
+          "trimmedCells": null,
+          "outcome": "failed"
+        }
+      ]
+    }
+  ],
+  "pieces": {
+    "김동재": {
+      "before": 1,
+      "after": 1
+    },
+    "넉살": {
+      "before": 1,
+      "after": 1
+    },
+    "서출구": {
+      "before": 1,
+      "after": 1
+    },
+    "스텔라장": {
+      "before": 1,
+      "after": 1
+    },
+    "신동": {
+      "before": 1,
+      "after": 1
+    },
+    "오현민": {
+      "before": 1,
+      "after": 1
+    },
+    "유리사": {
+      "before": 1,
+      "after": 1
+    },
+    "이도": {
+      "before": 1,
+      "after": 1
+    },
+    "장동민": {
+      "before": 4,
+      "after": 4
+    },
+    "재재": {
+      "before": 1,
+      "after": 1
+    },
+    "정원영": {
+      "before": 1,
+      "after": 1
+    },
+    "정현규": {
+      "before": 1,
+      "after": 1
+    },
+    "존박": {
+      "before": 1,
+      "after": 1
+    },
+    "하석진": {
+      "before": 1,
+      "after": 1
+    },
+    "현경렬": {
+      "before": 1,
+      "after": 1
+    },
+    "홍진호": {
+      "before": 1,
+      "after": 1
+    }
+  },
+  "results": {
+    "placedCount": 9,
+    "disruptionTriggered": true,
+    "playerAwards": [
+      {
+        "player": "장동민",
+        "placementPoints": 14,
+        "manholePoints": 2,
+        "cooperationPoints": 1,
+        "disruptionPoints": 0,
+        "totalPoints": 17
+      },
+      {
+        "player": "신동",
+        "placementPoints": 14,
+        "manholePoints": 1,
+        "cooperationPoints": 0,
+        "disruptionPoints": 5,
+        "totalPoints": 20
+      },
+      {
+        "player": "김동재",
+        "placementPoints": 9,
+        "manholePoints": 2,
+        "cooperationPoints": 0,
+        "disruptionPoints": 5,
+        "totalPoints": 16
+      },
+      {
+        "player": "현경렬",
+        "placementPoints": 9,
+        "manholePoints": -1,
+        "cooperationPoints": 0,
+        "disruptionPoints": 5,
+        "totalPoints": 13
+      },
+      {
+        "player": "정원영",
+        "placementPoints": 12,
+        "manholePoints": 0,
+        "cooperationPoints": 1,
+        "disruptionPoints": 0,
+        "totalPoints": 13
+      },
+      {
+        "player": "유리사",
+        "placementPoints": 12,
+        "manholePoints": 2,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 14
+      },
+      {
+        "player": "홍진호",
+        "placementPoints": 12,
+        "manholePoints": 2,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 14
+      },
+      {
+        "player": "정현규",
+        "placementPoints": 9,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 9
+      },
+      {
+        "player": "하석진",
+        "placementPoints": 9,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 9
+      },
+      {
+        "player": "오현민",
+        "placementPoints": 0,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 0
+      },
+      {
+        "player": "서출구",
+        "placementPoints": 0,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 0
+      },
+      {
+        "player": "스텔라장",
+        "placementPoints": 0,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 0
+      },
+      {
+        "player": "존박",
+        "placementPoints": 0,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 0
+      },
+      {
+        "player": "재재",
+        "placementPoints": 0,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 0
+      },
+      {
+        "player": "넉살",
+        "placementPoints": 0,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 0
+      },
+      {
+        "player": "이도",
+        "placementPoints": 0,
+        "manholePoints": 0,
+        "cooperationPoints": 0,
+        "disruptionPoints": 0,
+        "totalPoints": 0
+      }
+    ],
+    "players": [
+      {
+        "player": "장동민",
+        "status": "win"
+      },
+      {
+        "player": "신동",
+        "status": "win"
+      },
+      {
+        "player": "김동재",
+        "status": "win"
+      },
+      {
+        "player": "현경렬",
+        "status": "win"
+      },
+      {
+        "player": "정원영",
+        "status": "win"
+      },
+      {
+        "player": "유리사",
+        "status": "win"
+      },
+      {
+        "player": "홍진호",
+        "status": "win"
+      },
+      {
+        "player": "정현규",
+        "status": "win"
+      },
+      {
+        "player": "하석진",
+        "status": "win"
+      },
+      {
+        "player": "오현민",
+        "status": "lose"
+      },
+      {
+        "player": "서출구",
+        "status": "lose"
+      },
+      {
+        "player": "스텔라장",
+        "status": "lose"
+      },
+      {
+        "player": "존박",
+        "status": "lose"
+      },
+      {
+        "player": "재재",
+        "status": "lose"
+      },
+      {
+        "player": "넉살",
+        "status": "lose"
+      },
+      {
+        "player": "이도",
+        "status": "lose"
+      }
+    ]
+  }
+}

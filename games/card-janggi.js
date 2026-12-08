@@ -1,4 +1,4 @@
-import { escapeHtml, outcomePanels, recordPanels, rulesPanels, table } from '../ui/html.js';
+import { escapeHtml, finalsRulesPanels, outcomePanels, recordPanels, table } from '../ui/html.js';
 
 const cards = {
   rat: ['쥐', '상하좌우 1칸'], monkey: ['원숭이', '주위 8방향 1칸'],
@@ -93,12 +93,13 @@ export function bindCardJanggi(panes, round, data) {
 }
 
 export function cardJanggiView(data, round, tab) {
-  if (tab === 'rules') return rulesPanels(data.players, [
+  if (tab === 'rules') return finalsRulesPanels(data.players, [
     ['시작 배치', '<p>각자 큰 말 1개와 작은 말 3개로 시작합니다. 첫 라운드 선공은 추첨으로 정하고 이후 교대합니다.</p>'],
     ['행마 카드', '<p>모든 말은 공개한 카드에 따라 이동합니다. 경로의 말은 뛰어넘을 수 있고, 도착 칸의 상대 말은 포획합니다. 아군 말이 있는 칸에는 갈 수 없습니다.</p>' + table(['카드', '이동'], Object.entries(cards).map(([id, [name, move]]) => [`<span class="janggi-card-label">${cardImg(id)} ${name}</span>`, move]))],
     ['배치와 공개', '<p>3분 안에 선공은 카드 5장, 후공은 4장의 순서를 정합니다. 첫 카드를 동시에 공개하고 번갈아 착수하며, 수를 마치면 다음 카드를 공개합니다. 배치한 카드를 소진하면 5장 전체를 재배치합니다.</p>'],
     ['착수 제한', '<p>90초를 넘기면 상대가 해당 카드로 내 말을 움직입니다. 가능한 수가 없으면 차례를 넘깁니다.</p>'],
-  ], [['상대 큰 말 포획 · 내 큰 말의 상대 시작 칸 도달 · 상대 기권', '라운드 승리'], ['2라운드 선승', '카드 장기 승리']]);
+    ['승리 조건', '<p>상대 큰 말을 잡거나 내 큰 말이 상대 시작 칸에 도달하면 라운드를 이깁니다. 상대가 기권해도 승리합니다. 먼저 두 라운드를 이기면 게임이 끝납니다.</p>'],
+  ]);
   if (tab === 'final') {
     const entries = data.results.players.map(p => ({name: p.player, status: p.status === 'win' ? '승리' : '패배'}));
     const score = entries.map(p => escapeHtml(p.name) + ' ' + data.results.scores[p.name]).join(' : ');

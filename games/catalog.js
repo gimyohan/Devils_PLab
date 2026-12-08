@@ -1,4 +1,6 @@
 import { rouletteView } from './roulette.js';
+import { heavy13View } from './heavy-13.js';
+import { bindEitherOr, eitherOrView, loadEitherOr } from './either-or.js';
 import { bindCardJanggi, cardJanggiView } from './card-janggi.js';
 import { bindColorLink, colorLinkView } from './color-link.js';
 import { equationTrafficLightView } from './equation-traffic-light.js';
@@ -18,6 +20,8 @@ import { differenceView, bindDifference } from './difference.js';
 import { bindStockMarket, stockMarketView } from './mystery-stock-market.js';
 
 export const games = new Map([
+  ['heavy-13', {name: '무거운 13', day: 1, type: '감옥 매치', view: heavy13View}],
+  ['either-or', {name: '양자택일', day: 1, type: '메인 매치', view: eitherOrView, load: loadEitherOr, bind: bindEitherOr}],
   ['equation-traffic-light', {name: '수식 신호등', day: 7, type: '결승전', view: equationTrafficLightView}],
   ['color-link', {name: '컬러 링크', day: 7, type: '결승전', view: colorLinkView, bind: bindColorLink}],
   ['card-janggi', {name: '카드 장기', day: 7, type: '결승전', view: cardJanggiView, bind: bindCardJanggi}],
@@ -40,6 +44,11 @@ export const games = new Map([
 ]);
 
 // Game names without a registry entry are listed in the season but have no route.
+export const pendingTypes = new Map([
+  ['피스 퍼즐', '유배지 매치'],
+  ['HIT, STAY', '메인 매치'], ['그라데이션', '감옥 매치'], ['포인트 오목', '유배지 매치'],
+]);
+
 export const days = [
   ['양자택일', '무거운 13'],
   ['미스터리 거래소', '러시안 룰렛', '달라진 그림 찾기', '피스 퍼즐'],

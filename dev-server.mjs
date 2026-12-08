@@ -4,6 +4,9 @@ import { extname } from 'node:path';
 
 const root = new URL('./', import.meta.url);
 const publicFiles = new Set([
+  'games/heavy-13.js',
+  'games/either-or.js', 'games/either-or-grass.js', 'games/either-or-poker.js', 'games/either-or-rectangles.js',
+  'games/either-or-grass.css', 'games/either-or-poker.css',
   'games/card-janggi.js', 'games/color-link.js', 'games/equation-traffic-light.js',
   'games/count-the-rectangles.js',
   'games/divine-trial.js', 'games/hidden-word.js', 'games/tower-of-equations.js', 'games/flags-of-the-world.js',
@@ -11,7 +14,7 @@ const publicFiles = new Set([
   'games/catalog.js', 'games/roulette.js', 'games/difference.js', 'games/difference.css',
   'games/mystery-stock-market.js', 'games/loop-fence.js', 'games/piggy-bank.js', 'games/secret-code.js',
   'games/stock-charts.js', 'games/stock-charts.css', 'games/gem-black-market.js', 'games/auction-bingo.js', 'games/wall-go-ii.js', 'games/symmetrical-puzzle.js',
-  'data/russian-roulette.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'data/auction-bingo.json', 'data/wall-go-ii.json', 'data/symmetrical-puzzle.json', 'data/divine-test-day-4.json', 'data/divine-test-day-5.json', 'data/hidden-word.json', 'data/tower-of-equations.json', 'data/flags-of-the-world.json', 'data/count-the-rectangles.json', 'data/card-janggi.json', 'data/color-link.json', 'data/equation-traffic-light.json', 'assets/piece.png', 'assets/shapes.svg', 'research/roulette.pdf',
+  'data/russian-roulette.json', 'data/either-or.json', 'data/spot-the-difference.json', 'data/mystery-stock-market.json', 'data/loop-fence.json', 'data/piggy-bank.json', 'data/gem-black-market.json', 'data/secret-code.json', 'data/auction-bingo.json', 'data/wall-go-ii.json', 'data/symmetrical-puzzle.json', 'data/divine-test-day-4.json', 'data/divine-test-day-5.json', 'data/hidden-word.json', 'data/tower-of-equations.json', 'data/flags-of-the-world.json', 'data/count-the-rectangles.json', 'data/either-or-count-the-rectangles.json', 'data/either-or-lay-the-grass.json', 'data/either-or-memory-poker.json', 'data/heavy-13.json', 'data/card-janggi.json', 'data/color-link.json', 'data/equation-traffic-light.json', 'assets/piece.png', 'assets/shapes.svg', 'research/roulette.pdf',
 ]);
 for (let round = 1; round <= 4; round++) {
   for (const version of ['original', 'changed']) {
@@ -22,6 +25,7 @@ const types = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8',
   '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.pdf': 'application/pdf',
+  '.obj': 'text/plain; charset=utf-8',
 };
 const portraitDir = 'assets/season-3-players/';
 for (const entry of await readdir(new URL(portraitDir, root), { withFileTypes: true })) {
@@ -47,6 +51,9 @@ for (const color of ['red', 'blue']) {
 }
 for (const card of ['rat', 'monkey', 'elephant', 'giraffe', 'horse', 'back']) {
   publicFiles.add(`assets/card-janggi/card-${card}.svg`);
+}
+for (const asset of ['model.json', 'model.obj', 'turntable.png', 'viewer.js']) {
+  publicFiles.add(`assets/count-the-cubes/${asset}`);
 }
 const flagDir = 'assets/flags/';
 for (const entry of await readdir(new URL(flagDir, root), { withFileTypes: true })) {

@@ -1,0 +1,16 @@
+.grass-board { display: block; width: 100%; max-width: 48rem; margin-inline: auto; }
+.grass-board .park-cell { fill: var(--canvas); stroke: var(--line); stroke-width: .055; }
+.grass-board [data-owner="1"] { fill: #82bf96; }
+.grass-board [data-owner="2"] { fill: #81afd4; }
+.grass-board [data-owner="3"] { fill: #c09dd1; }
+.grass-board [data-owner="4"] { fill: #d8ae7e; }
+.grass-board [data-owner="5"] { fill: #a8b67b; }
+.grass-board [data-owner="6"] { fill: #99c9cb; }
+.grass-board [data-owner="7"] { fill: #d27983; }
+.grass-board [data-owner="8"] { fill: #af9bd7; }
+.grass-board [data-owner="9"] { fill: #d5c994; }
+.grass-board circle { fill: var(--canvas); }
+.grass-board text { font-size: .64px; text-anchor: middle; dominant-baseline: middle; font-weight: bold; }
+.grass-board .park-marker { fill: var(--muted); }
+.grass-board .turn-number { fill: var(--canvas); }
+.grass-key { color: var(--muted); font-size: .85rem; }

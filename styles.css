@@ -16,6 +16,30 @@
   background: var(--canvas);
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
+#landing { grid-column: 1 / -1; min-height: 100dvh; padding: clamp(20px, 6vw, 80px); justify-content: safe center; align-items: center; }
+.season-directory { width: min(100%, 48rem); }
+.lab-name { color: var(--link); letter-spacing: .06em; }
+.season-directory h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.2; margin: .5rem 0 1.8rem; }
+.season-list { padding: 0; margin: 0; list-style: none; display: grid; gap: .65rem; }
+.season-entry { display: flex; align-items: center; gap: clamp(.65rem, 3vw, 1.6rem); padding: 1.15rem; border: 1px solid var(--line); border-radius: 6px; background: var(--side); color: var(--muted); }
+.season-number { font-weight: bold; letter-spacing: .06em; }
+.season-entry strong { display: block; }
+.available-season { padding-block: 2rem; background: linear-gradient(110deg, #343956, var(--pane)); border-color: #60699a; text-decoration: none; color: var(--text); }
+.available-season:hover, .available-season:focus-visible { border-color: var(--link); }
+.available-season strong { font-size: 1.5rem; }
+.available-season .season-number, .available-season .season-action { color: var(--link); }
+.season-action { margin-inline-start: auto; flex-shrink: 0; font-size: .85rem; }
+.season a { float: right; font-size: 12px; color: var(--link); padding: 2px 4px; }
+.season .index-link { float: none; font-size: inherit; padding: 0; }
+#season-index { grid-column: 1 / -1; width: min(100%, 76rem); margin-inline: auto; padding: clamp(18px, 4vw, 56px); }
+#index-days { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 12px; align-items: start; }
+.index-day { background: var(--side); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.index-day h2 { margin: 0; padding: .7rem 1rem; font-size: 1.1rem; }
+.index-day ul { list-style: none; padding: 0; margin: 0; }
+.index-game { display: flex; align-items: center; gap: .5rem; padding: .6rem 1rem; border-top: 1px solid var(--line); text-decoration: none; color: var(--text); }
+a.index-game:hover { background: var(--pane); color: var(--link); }
+span.index-game { color: var(--muted); }
 body { margin: 0; height: 100dvh; display: grid; grid-template-columns: clamp(180px,21.5vw,240px) minmax(0,1fr); }
 a { color: var(--link); text-underline-offset: 3px; }
 summary, button { cursor: pointer; }
@@ -52,15 +76,35 @@ small, .caption { font-size: 12px; color: var(--muted); }
 .day[open] > summary { background: #35373c; }
 .day[open] > summary b { background: #4e507e; }
 .day small { margin-left: auto; }
-.game { padding-left: 12px; font-size: 13px; }
+.game { padding-left: 12px; gap: 5px; font-size: 13px; }
+.game-name { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+.game-tag { flex: none; margin-inline-start: auto; padding: 1px 5px; border-radius: 4px; font-size: 11px; font-weight: 600; color: var(--tag-color, var(--muted)); background: var(--canvas); }
+.game-tag[data-type="메인 매치"] { --tag-color: var(--link); }
+.game-tag[data-type="감옥 매치"] { --tag-color: var(--negative); }
+.game-tag[data-type="유배지 매치"] { --tag-color: var(--warning); }
+.game-tag[data-type="유배지 도전"] { --tag-color: var(--positive); }
 aside a, #tabs a { text-decoration: none; color: inherit; }
 .game[aria-current], #rounds [aria-current] { background: #404249; color: var(--link); font-weight: bold; }
-.pending { color: var(--muted); font-size: 12px; padding: 4px 12px; }
+.pending { color: var(--muted); font-size: 12px; padding: 4px 6px 4px 12px; }
+.pending li { display: flex; align-items: center; gap: 5px; padding-block: 2px; }
 .pending ul { margin: 4px 0; padding-left: 20px; }
 .round-picker { border-top: 1px solid var(--line); padding: 10px 0 6px; }
 .round-picker header { display: flex; align-items: center; justify-content: space-between; }
 #rounds small { display: block; margin: 8px 0 3px; }
 #rounds a { display: inline-block; padding: 5px 7px; border-radius: 3px; }
+#rounds { max-height: 45dvh; overflow-y: auto; }
+.either-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; }
+.heavy-chip { display: inline-flex; align-items: center; gap: .35em; white-space: nowrap; }
+.heavy-chip i { width: .8em; height: .8em; border-radius: 50%; }
+.heavy-chip [data-chip="red"] { background: var(--negative); }
+.heavy-chip [data-chip="green"] { background: var(--positive); }
+.heavy-chip [data-chip="blue"] { background: #9dc5ff; }
+.heavy-chip [data-chip="rainbow"] { background: conic-gradient(var(--negative), var(--warning), var(--positive), var(--link), var(--negative)); }
+.heavy-cube { display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; background: var(--side); border: 1px solid var(--line); border-radius: 3px; }
+.either-option { display: grid; grid-row: span 2; grid-template-rows: subgrid; align-items: start; min-width: 0; }
+.either-option + .either-option { border-left: 1px solid var(--line); padding-left: 12px; }
+.either-option h3 { margin: 0; }
+.either-options + .rule-section { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
 #rounds [aria-current] { box-shadow: inset 2px 0 var(--accent); }
 main { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 7px; gap: 8px; }
 #tabs { display: flex; background: var(--side); gap: 1px; }
@@ -122,6 +166,7 @@ sup { font-weight: bold; }
 :is(.divine-grid, .number-grid) caption { text-align: left; margin-bottom: 6px; color: var(--muted); }
 :is(.divine-grid, .number-grid) td { border: 1px solid var(--line); text-align: center; vertical-align: middle; padding: 0; background: var(--side); }
 :is(.divine-grid, .number-grid) td::before { content: ''; display: inline-block; vertical-align: middle; width: 0; padding-top: 100%; }
+.number-grid td.outside-grid { border: none; background: var(--canvas); }
 .divine-grid .divine-fixed { color: var(--link); box-shadow: inset 0 0 0 2px var(--accent); }
 .divine-steps { display: grid; gap: 4px; }
 .divine-steps button { padding: 7px; text-align: left; background: var(--side); color: var(--text); border: 1px solid var(--line); border-radius: 3px; }

@@ -1,4 +1,4 @@
-import { escapeHtml, outcomePanels, recordPanels, rulesPanels, table } from '../ui/html.js';
+import { escapeHtml, finalsRulesPanels, outcomePanels, recordPanels, table } from '../ui/html.js';
 
 const colors = {
   A: '#f48e8e', B: '#83b9ff', C: '#80d5a3', D: '#f5cd70', E: '#d49df9', F: '#72d8db',
@@ -63,11 +63,12 @@ export function bindColorLink(panes, round) {
 
 export function colorLinkView(data, round, tab) {
   const s = data.setup;
-  if (tab === 'rules') return rulesPanels(data.players, [
+  if (tab === 'rules') return finalsRulesPanels(data.players, [
     ['말 배치', `<p>${s.colorCount}가지 색의 말을 두 개씩 공유합니다. 첫 라운드 선공은 추첨으로 정하고, 이후에는 직전 패자가 선후공을 선택합니다. 선공은 첫 턴에 말 하나를, 이후에는 각자 빈칸에 서로 다른 색의 말 두 개를 놓습니다. 한 턴은 ${s.turnTimeLimitSec / 60}분입니다.</p>`],
     ['연결', `<p>고정 말을 포함해 같은 색의 두 말을 상하좌우로 연결합니다. 경로는 양 끝을 포함해 ${s.minPathLength}칸 이상이어야 하며, 벽을 지나거나 다른 경로와 겹칠 수 없습니다.</p>`],
     ['불가능 선언', `<p>상대가 놓은 뒤 모든 색을 연결할 수 없다고 판단하면 배치 대신 불가능을 선언합니다. 상대는 ${s.proofTimeLimitSec / 60}분 안에 짝이 없는 말의 짝을 추가하고 모든 경로를 완성해야 합니다.</p>`],
-  ], [['증명 성공', '증명자 1점'], ['증명 실패 또는 포기', '선언자 1점'], ['배치 시간 초과', '상대 1점'], [`최대 ${s.maxRounds}라운드 중 ${s.targetScore}점 선취`, '컬러 링크 승리']]);
+    ['득점', `<p>증명에 성공하면 증명자가, 실패하거나 포기하면 선언자가 1점을 얻습니다. 배치 시간을 넘기면 상대가 1점을 얻습니다. 최대 ${s.maxRounds}라운드에서 먼저 ${s.targetScore}점을 얻으면 승리합니다.</p>`],
+  ]);
 
   const scores = r => data.players.map(p => r.scoresAfter[p]).join(' – ');
   const scoreHeading = data.players.join(' / ');

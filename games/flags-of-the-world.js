@@ -50,7 +50,7 @@ export function flagsView(data, round, tab) {
     ['국기 암기', '<p>국기 10개를 1초에 하나씩 봅니다. 같은 순서를 세 번 반복해 총 30초 동안 암기합니다.</p>'],
     ['답안 제출', '<p>5초 뒤 5×5 국기판이 공개됩니다. 1분 안에 앞서 본 국기 다섯 개를 찾아 해당 칸에 동그라미를 그립니다. 정답 하나당 1점을 얻습니다.</p>'],
     ['순위 결정', '<p>본전 세 라운드의 점수를 합산합니다. 최하위가 동점이면 동점자끼리 연장전을 치릅니다.</p>'],
-  ], [['최하위 1명','탈락'],['나머지 2명','생존']]);
+  ], [['상위 2명','생존'],['최하위 1명','탈락']]);
   if (tab === 'final') {
     const rows = data.players.map(name => [escapeHtml(name), ...data.rounds.map(r => points(r.scoresAfter[name]))]);
     const headers = data.rounds.map(r => r.phase === 'tiebreaker' ? '연장전' : r.number + 'R 누적');

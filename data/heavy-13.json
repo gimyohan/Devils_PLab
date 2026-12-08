@@ -1,0 +1,1498 @@
+{
+  "players": [
+    "홍진호",
+    "재재",
+    "스텔라장",
+    "존박",
+    "정현규",
+    "하석진",
+    "서출구"
+  ],
+  "setup": {
+    "seatOrder": [
+      "홍진호",
+      "재재",
+      "스텔라장",
+      "존박",
+      "정현규",
+      "하석진",
+      "서출구"
+    ],
+    "rules": {
+      "weights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "chipsPerSet": {
+        "red": 2,
+        "green": 2,
+        "blue": 2,
+        "rainbow": 1
+      },
+      "threshold": 13,
+      "submissionTimeSec": 180,
+      "refillAfterRound": 7
+    },
+    "initialStacks": {
+      "red": [],
+      "green": [],
+      "blue": []
+    }
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "firstPlayer": "홍진호",
+      "submissions": {
+        "재재": {
+          "chip": "green",
+          "weight": 6
+        },
+        "정현규": {
+          "chip": "red",
+          "weight": 6
+        },
+        "홍진호": {
+          "chip": "red",
+          "weight": 5
+        },
+        "스텔라장": {
+          "chip": "blue",
+          "weight": 5
+        },
+        "존박": {
+          "chip": "green",
+          "weight": 5
+        },
+        "하석진": {
+          "chip": "blue",
+          "weight": 5
+        },
+        "서출구": {
+          "chip": "red",
+          "weight": 5
+        }
+      },
+      "passOrder": [],
+      "placements": [
+        {
+          "order": 1,
+          "player": "재재",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "정현규",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "홍진호",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "스텔라장",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "존박",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 6,
+          "player": "하석진",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "서출구",
+          "stand": "red",
+          "penaltyDelta": 2
+        }
+      ],
+      "checkpoints": [
+        {
+          "afterPlacement": 7,
+          "stacks": {
+            "red": [
+              5
+            ],
+            "green": [
+              6,
+              5
+            ],
+            "blue": [
+              5,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "firstPlayer": "서출구",
+      "submissions": {
+        "서출구": {
+          "chip": "red",
+          "weight": 6
+        },
+        "정현규": {
+          "chip": "blue",
+          "weight": 3
+        },
+        "하석진": {
+          "chip": "green",
+          "weight": 3
+        },
+        "홍진호": {
+          "chip": "blue",
+          "weight": 2
+        },
+        "존박": {
+          "chip": "red",
+          "weight": 2
+        },
+        "재재": {
+          "chip": "red",
+          "weight": 1
+        },
+        "스텔라장": {
+          "chip": "green",
+          "weight": 1
+        }
+      },
+      "passOrder": [],
+      "placements": [
+        {
+          "order": 1,
+          "player": "서출구",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "정현규",
+          "stand": "blue",
+          "penaltyDelta": 2
+        },
+        {
+          "order": 3,
+          "player": "하석진",
+          "stand": "green",
+          "penaltyDelta": 2
+        },
+        {
+          "order": 4,
+          "player": "홍진호",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "존박",
+          "stand": "red",
+          "penaltyDelta": 2
+        },
+        {
+          "order": 6,
+          "player": "재재",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "스텔라장",
+          "stand": "green",
+          "penaltyDelta": 0
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "firstPlayer": "존박",
+      "submissions": {
+        "서출구": {
+          "chip": "rainbow",
+          "weight": 4
+        },
+        "존박": {
+          "chip": "blue",
+          "weight": 6
+        },
+        "하석진": {
+          "chip": "red",
+          "weight": 6
+        },
+        "스텔라장": {
+          "chip": "red",
+          "weight": 6
+        },
+        "재재": {
+          "chip": "blue",
+          "weight": 5
+        },
+        "정현규": {
+          "chip": "red",
+          "weight": 4
+        },
+        "홍진호": {
+          "chip": "red",
+          "weight": 4
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "존박"
+        },
+        {
+          "order": 2,
+          "player": "스텔라장"
+        },
+        {
+          "order": 3,
+          "player": "재재"
+        },
+        {
+          "order": 4,
+          "player": "정현규"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "서출구",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "하석진",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "홍진호",
+          "stand": "red",
+          "penaltyDelta": 3
+        },
+        {
+          "order": 4,
+          "player": "정현규",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "재재",
+          "stand": "blue",
+          "penaltyDelta": 3
+        },
+        {
+          "order": 6,
+          "player": "스텔라장",
+          "stand": "red",
+          "penaltyDelta": 2
+        },
+        {
+          "order": 7,
+          "player": "존박",
+          "stand": "blue",
+          "penaltyDelta": 0
+        }
+      ],
+      "checkpoints": [
+        {
+          "afterPlacement": 7,
+          "penalties": {
+            "홍진호": 3,
+            "재재": 3,
+            "스텔라장": 2,
+            "존박": 2,
+            "정현규": 2,
+            "하석진": 2,
+            "서출구": 2
+          }
+        },
+        {
+          "afterPlacement": 7,
+          "stacks": {
+            "red": [
+              6
+            ],
+            "green": [
+              3,
+              1
+            ],
+            "blue": [
+              5,
+              6
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 4,
+      "firstPlayer": "스텔라장",
+      "submissions": {
+        "존박": {
+          "chip": "rainbow",
+          "weight": 3
+        },
+        "정현규": {
+          "chip": "green",
+          "weight": 5
+        },
+        "하석진": {
+          "chip": "red",
+          "weight": 4
+        },
+        "재재": {
+          "chip": "red",
+          "weight": 4
+        },
+        "스텔라장": {
+          "chip": "green",
+          "weight": 3
+        },
+        "서출구": {
+          "chip": "blue",
+          "weight": 3
+        },
+        "홍진호": {
+          "chip": "green",
+          "weight": 1
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "하석진"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "존박",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "정현규",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "재재",
+          "stand": "red",
+          "penaltyDelta": 2
+        },
+        {
+          "order": 4,
+          "player": "스텔라장",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "서출구",
+          "stand": "blue",
+          "penaltyDelta": 2
+        },
+        {
+          "order": 6,
+          "player": "홍진호",
+          "stand": "green",
+          "penaltyDelta": 4
+        },
+        {
+          "order": 7,
+          "player": "하석진",
+          "stand": "red",
+          "penaltyDelta": 0
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 5,
+      "firstPlayer": "홍진호",
+      "submissions": {
+        "스텔라장": {
+          "chip": "rainbow",
+          "weight": 4
+        },
+        "홍진호": {
+          "chip": "rainbow",
+          "weight": 3
+        },
+        "정현규": {
+          "chip": "green",
+          "weight": 2
+        },
+        "하석진": {
+          "chip": "green",
+          "weight": 2
+        },
+        "서출구": {
+          "chip": "green",
+          "weight": 2
+        },
+        "존박": {
+          "chip": "green",
+          "weight": 1
+        },
+        "재재": {
+          "chip": "green",
+          "weight": 0
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "서출구"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "스텔라장",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "홍진호",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "정현규",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "하석진",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "존박",
+          "stand": "green",
+          "penaltyDelta": 5
+        },
+        {
+          "order": 6,
+          "player": "재재",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "서출구",
+          "stand": "green",
+          "penaltyDelta": 0
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 6,
+      "firstPlayer": "존박",
+      "submissions": {
+        "재재": {
+          "chip": "rainbow",
+          "weight": 3
+        },
+        "홍진호": {
+          "chip": "blue",
+          "weight": 6
+        },
+        "존박": {
+          "chip": "red",
+          "weight": 4
+        },
+        "스텔라장": {
+          "chip": "blue",
+          "weight": 2
+        },
+        "서출구": {
+          "chip": "green",
+          "weight": 1
+        },
+        "정현규": {
+          "chip": "blue",
+          "weight": 0
+        },
+        "하석진": {
+          "chip": "blue",
+          "weight": 0
+        }
+      },
+      "passOrder": [],
+      "placements": [
+        {
+          "order": 1,
+          "player": "재재",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "홍진호",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "존박",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "스텔라장",
+          "stand": "blue",
+          "penaltyDelta": 3
+        },
+        {
+          "order": 5,
+          "player": "서출구",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 6,
+          "player": "정현규",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "하석진",
+          "stand": "blue",
+          "penaltyDelta": 0
+        }
+      ],
+      "checkpoints": [
+        {
+          "afterPlacement": 7,
+          "penalties": {
+            "홍진호": 7,
+            "재재": 5,
+            "스텔라장": 5,
+            "존박": 7,
+            "정현규": 2,
+            "하석진": 2,
+            "서출구": 4
+          }
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 7,
+      "firstPlayer": "스텔라장",
+      "submissions": {
+        "정현규": {
+          "chip": "rainbow",
+          "weight": 1
+        },
+        "하석진": {
+          "chip": "rainbow",
+          "weight": 1
+        },
+        "재재": {
+          "chip": "blue",
+          "weight": 2
+        },
+        "스텔라장": {
+          "chip": "red",
+          "weight": 0
+        },
+        "존박": {
+          "chip": "blue",
+          "weight": 0
+        },
+        "서출구": {
+          "chip": "blue",
+          "weight": 0
+        },
+        "홍진호": {
+          "chip": "green",
+          "weight": 0
+        }
+      },
+      "passOrder": [],
+      "placements": [
+        {
+          "order": 1,
+          "player": "정현규",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "하석진",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "재재",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "스텔라장",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "존박",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 6,
+          "player": "서출구",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "홍진호",
+          "stand": "green",
+          "penaltyDelta": 0
+        }
+      ],
+      "checkpoints": [
+        {
+          "afterPlacement": 7,
+          "stacks": {
+            "red": [
+              4,
+              4,
+              4,
+              0
+            ],
+            "green": [
+              1,
+              0,
+              2,
+              1,
+              1,
+              0
+            ],
+            "blue": [
+              2,
+              0,
+              0,
+              1,
+              2,
+              0,
+              0
+            ]
+          },
+          "penalties": {
+            "홍진호": 7,
+            "재재": 5,
+            "스텔라장": 5,
+            "존박": 7,
+            "정현규": 2,
+            "하석진": 2,
+            "서출구": 4
+          }
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 8,
+      "firstPlayer": "스텔라장",
+      "submissions": {
+        "정현규": {
+          "chip": "rainbow",
+          "weight": 6
+        },
+        "서출구": {
+          "chip": "rainbow",
+          "weight": 6
+        },
+        "스텔라장": {
+          "chip": "blue",
+          "weight": 6
+        },
+        "존박": {
+          "chip": "green",
+          "weight": 6
+        },
+        "하석진": {
+          "chip": "red",
+          "weight": 6
+        },
+        "홍진호": {
+          "chip": "blue",
+          "weight": 0
+        },
+        "재재": {
+          "chip": "red",
+          "weight": 0
+        }
+      },
+      "passOrder": [],
+      "placements": [
+        {
+          "order": 1,
+          "player": "정현규",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "서출구",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "스텔라장",
+          "stand": "blue",
+          "penaltyDelta": 8
+        },
+        {
+          "order": 4,
+          "player": "존박",
+          "stand": "green",
+          "penaltyDelta": 7
+        },
+        {
+          "order": 5,
+          "player": "하석진",
+          "stand": "red",
+          "penaltyDelta": 4
+        },
+        {
+          "order": 6,
+          "player": "홍진호",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "재재",
+          "stand": "red",
+          "penaltyDelta": 0
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 9,
+      "firstPlayer": "하석진",
+      "submissions": {
+        "홍진호": {
+          "chip": "rainbow",
+          "weight": 2
+        },
+        "재재": {
+          "chip": "green",
+          "weight": 6
+        },
+        "서출구": {
+          "chip": "red",
+          "weight": 5
+        },
+        "하석진": {
+          "chip": "green",
+          "weight": 4
+        },
+        "정현규": {
+          "chip": "green",
+          "weight": 3
+        },
+        "존박": {
+          "chip": "blue",
+          "weight": 1
+        },
+        "스텔라장": {
+          "chip": "red",
+          "weight": 0
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "재재"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "홍진호",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "서출구",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "하석진",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "정현규",
+          "stand": "green",
+          "penaltyDelta": 3
+        },
+        {
+          "order": 5,
+          "player": "존박",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 6,
+          "player": "스텔라장",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "재재",
+          "stand": "green",
+          "penaltyDelta": 0
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 10,
+      "firstPlayer": "정현규",
+      "submissions": {
+        "재재": {
+          "chip": "rainbow",
+          "weight": 5
+        },
+        "스텔라장": {
+          "chip": "rainbow",
+          "weight": 1
+        },
+        "정현규": {
+          "chip": "blue",
+          "weight": 5
+        },
+        "하석진": {
+          "chip": "blue",
+          "weight": 5
+        },
+        "홍진호": {
+          "chip": "green",
+          "weight": 5
+        },
+        "서출구": {
+          "chip": "blue",
+          "weight": 4
+        },
+        "존박": {
+          "chip": "green",
+          "weight": 3
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "정현규"
+        },
+        {
+          "order": 2,
+          "player": "하석진"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "재재",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "스텔라장",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "홍진호",
+          "stand": "green",
+          "penaltyDelta": 2
+        },
+        {
+          "order": 4,
+          "player": "서출구",
+          "stand": "blue",
+          "penaltyDelta": 4
+        },
+        {
+          "order": 5,
+          "player": "존박",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 6,
+          "player": "하석진",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "정현규",
+          "stand": "blue",
+          "penaltyDelta": 2
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 11,
+      "firstPlayer": "정현규",
+      "submissions": {
+        "정현규": {
+          "chip": "green",
+          "weight": 4
+        },
+        "홍진호": {
+          "chip": "blue",
+          "weight": 4
+        },
+        "스텔라장": {
+          "chip": "green",
+          "weight": 4
+        },
+        "하석진": {
+          "chip": "blue",
+          "weight": 3
+        },
+        "서출구": {
+          "chip": "green",
+          "weight": 2
+        },
+        "존박": {
+          "chip": "blue",
+          "weight": 2
+        },
+        "재재": {
+          "chip": "blue",
+          "weight": 1
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "스텔라장"
+        },
+        {
+          "order": 2,
+          "player": "존박"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "정현규",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "홍진호",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "하석진",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "서출구",
+          "stand": "green",
+          "penaltyDelta": 3
+        },
+        {
+          "order": 5,
+          "player": "재재",
+          "stand": "blue",
+          "penaltyDelta": 3
+        },
+        {
+          "order": 6,
+          "player": "존박",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "스텔라장",
+          "stand": "green",
+          "penaltyDelta": 0
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 12,
+      "firstPlayer": "재재",
+      "submissions": {
+        "존박": {
+          "chip": "rainbow",
+          "weight": 5
+        },
+        "재재": {
+          "chip": "blue",
+          "weight": 4
+        },
+        "스텔라장": {
+          "chip": "blue",
+          "weight": 3
+        },
+        "서출구": {
+          "chip": "blue",
+          "weight": 3
+        },
+        "홍진호": {
+          "chip": "green",
+          "weight": 3
+        },
+        "정현규": {
+          "chip": "blue",
+          "weight": 2
+        },
+        "하석진": {
+          "chip": "red",
+          "weight": 0
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "스텔라장"
+        },
+        {
+          "order": 2,
+          "player": "서출구"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "존박",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "재재",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "홍진호",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "정현규",
+          "stand": "blue",
+          "penaltyDelta": 4
+        },
+        {
+          "order": 5,
+          "player": "하석진",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 6,
+          "player": "서출구",
+          "stand": "blue",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "스텔라장",
+          "stand": "blue",
+          "penaltyDelta": 0
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 13,
+      "firstPlayer": "정현규",
+      "submissions": {
+        "홍진호": {
+          "chip": "red",
+          "weight": 6
+        },
+        "재재": {
+          "chip": "green",
+          "weight": 3
+        },
+        "하석진": {
+          "chip": "green",
+          "weight": 2
+        },
+        "스텔라장": {
+          "chip": "green",
+          "weight": 2
+        },
+        "정현규": {
+          "chip": "red",
+          "weight": 0
+        },
+        "서출구": {
+          "chip": "red",
+          "weight": 0
+        },
+        "존박": {
+          "chip": "red",
+          "weight": 0
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "하석진"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "홍진호",
+          "stand": "red",
+          "penaltyDelta": 6
+        },
+        {
+          "order": 2,
+          "player": "재재",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "스텔라장",
+          "stand": "green",
+          "penaltyDelta": 4
+        },
+        {
+          "order": 4,
+          "player": "정현규",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "서출구",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 6,
+          "player": "존박",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "하석진",
+          "stand": "green",
+          "penaltyDelta": 0
+        }
+      ],
+      "checkpoints": [
+        {
+          "afterPlacement": 7,
+          "penalties": {
+            "홍진호": 15,
+            "재재": 8,
+            "스텔라장": 17,
+            "존박": 14,
+            "정현규": 11,
+            "하석진": 6,
+            "서출구": 11
+          }
+        }
+      ]
+    },
+    {
+      "phase": "regular",
+      "number": 14,
+      "firstPlayer": "스텔라장",
+      "submissions": {
+        "하석진": {
+          "chip": "rainbow",
+          "weight": 1
+        },
+        "스텔라장": {
+          "chip": "red",
+          "weight": 5
+        },
+        "존박": {
+          "chip": "red",
+          "weight": 4
+        },
+        "재재": {
+          "chip": "red",
+          "weight": 2
+        },
+        "정현규": {
+          "chip": "red",
+          "weight": 1
+        },
+        "서출구": {
+          "chip": "green",
+          "weight": 1
+        },
+        "홍진호": {
+          "chip": "red",
+          "weight": 1
+        }
+      },
+      "passOrder": [
+        {
+          "order": 1,
+          "player": "존박"
+        },
+        {
+          "order": 2,
+          "player": "재재"
+        }
+      ],
+      "placements": [
+        {
+          "order": 1,
+          "player": "하석진",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 2,
+          "player": "스텔라장",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 3,
+          "player": "정현규",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 4,
+          "player": "서출구",
+          "stand": "green",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 5,
+          "player": "홍진호",
+          "stand": "red",
+          "penaltyDelta": 6
+        },
+        {
+          "order": 6,
+          "player": "재재",
+          "stand": "red",
+          "penaltyDelta": 0
+        },
+        {
+          "order": 7,
+          "player": "존박",
+          "stand": "red",
+          "penaltyDelta": 0
+        }
+      ]
+    }
+  ],
+  "pieces": {
+    "홍진호": {
+      "before": 1,
+      "after": 1
+    },
+    "재재": {
+      "before": 1,
+      "after": 1
+    },
+    "스텔라장": {
+      "before": 3,
+      "after": 3
+    },
+    "존박": {
+      "before": 1,
+      "after": 1
+    },
+    "정현규": {
+      "before": 3,
+      "after": 3
+    },
+    "하석진": {
+      "before": 1,
+      "after": 5
+    },
+    "서출구": {
+      "before": 3,
+      "after": 3
+    }
+  },
+  "results": {
+    "standings": [
+      {
+        "player": "하석진",
+        "rank": 1,
+        "penaltyPoints": 6,
+        "lastPenalty": {
+          "round": 8,
+          "placement": 5
+        },
+        "piecesAwarded": 4,
+        "status": "safe"
+      },
+      {
+        "player": "재재",
+        "rank": 2,
+        "penaltyPoints": 8,
+        "lastPenalty": {
+          "round": 11,
+          "placement": 5
+        },
+        "piecesAwarded": 0,
+        "status": "safe"
+      },
+      {
+        "player": "서출구",
+        "rank": 3,
+        "penaltyPoints": 11,
+        "lastPenalty": {
+          "round": 11,
+          "placement": 4
+        },
+        "piecesAwarded": 0,
+        "status": "safe"
+      },
+      {
+        "player": "정현규",
+        "rank": 4,
+        "penaltyPoints": 11,
+        "lastPenalty": {
+          "round": 12,
+          "placement": 4
+        },
+        "piecesAwarded": 0,
+        "status": "safe"
+      },
+      {
+        "player": "존박",
+        "rank": 5,
+        "penaltyPoints": 14,
+        "lastPenalty": {
+          "round": 8,
+          "placement": 4
+        },
+        "piecesAwarded": 0,
+        "status": "safe"
+      },
+      {
+        "player": "스텔라장",
+        "rank": 6,
+        "penaltyPoints": 17,
+        "lastPenalty": {
+          "round": 13,
+          "placement": 3
+        },
+        "piecesAwarded": 0,
+        "status": "eliminated"
+      },
+      {
+        "player": "홍진호",
+        "rank": 7,
+        "penaltyPoints": 21,
+        "lastPenalty": {
+          "round": 14,
+          "placement": 5
+        },
+        "piecesAwarded": 0,
+        "status": "eliminated"
+      }
+    ],
+    "players": [
+      {
+        "player": "하석진",
+        "status": "safe"
+      },
+      {
+        "player": "재재",
+        "status": "safe"
+      },
+      {
+        "player": "서출구",
+        "status": "safe"
+      },
+      {
+        "player": "정현규",
+        "status": "safe"
+      },
+      {
+        "player": "존박",
+        "status": "safe"
+      },
+      {
+        "player": "스텔라장",
+        "status": "eliminated"
+      },
+      {
+        "player": "홍진호",
+        "status": "eliminated"
+      }
+    ]
+  }
+}

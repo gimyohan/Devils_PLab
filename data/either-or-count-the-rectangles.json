@@ -1,0 +1,1513 @@
+{
+  "players": [
+    "김동재",
+    "넉살",
+    "서출구",
+    "스텔라장",
+    "신동",
+    "오현민",
+    "유리사",
+    "이도",
+    "장동민",
+    "재재",
+    "정원영",
+    "정현규",
+    "존박",
+    "하석진",
+    "현경렬",
+    "홍진호"
+  ],
+  "setup": {
+    "choiceNumber": 2,
+    "problemTimeSec": 300,
+    "answerTimeSec": 10,
+    "correctAnswersToWin": 2,
+    "winningUnitsToEnd": 5,
+    "units": [
+      {
+        "id": "team-nemo",
+        "name": "네모 팀",
+        "members": [
+          "김동재",
+          "정원영",
+          "오현민"
+        ]
+      },
+      {
+        "id": "team-omok",
+        "name": "오목 팀",
+        "members": [
+          "하석진",
+          "존박",
+          "신동"
+        ]
+      },
+      {
+        "id": "team-jaengnuck",
+        "name": "쟁넉 팀",
+        "members": [
+          "스텔라장",
+          "넉살",
+          "재재"
+        ]
+      },
+      {
+        "id": "solo-hyun-kyung-lyul",
+        "name": "현경렬",
+        "members": [
+          "현경렬"
+        ]
+      },
+      {
+        "id": "solo-jeong-hyun-gyu",
+        "name": "정현규",
+        "members": [
+          "정현규"
+        ]
+      },
+      {
+        "id": "solo-xitsuh",
+        "name": "서출구",
+        "members": [
+          "서출구"
+        ]
+      },
+      {
+        "id": "solo-jang-dong-min",
+        "name": "장동민",
+        "members": [
+          "장동민"
+        ]
+      },
+      {
+        "id": "solo-yi-do",
+        "name": "이도",
+        "members": [
+          "이도"
+        ]
+      },
+      {
+        "id": "solo-yurisa",
+        "name": "유리사",
+        "members": [
+          "유리사"
+        ]
+      },
+      {
+        "id": "solo-hong-jin-ho",
+        "name": "홍진호",
+        "members": [
+          "홍진호"
+        ]
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "phase": "regular",
+      "number": 1,
+      "numberGrid": [
+        [
+          1,
+          8,
+          6,
+          null,
+          7,
+          3,
+          1
+        ],
+        [
+          3,
+          5,
+          2,
+          null,
+          4,
+          5,
+          8
+        ],
+        [
+          7,
+          4,
+          9,
+          21,
+          9,
+          2,
+          6
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          21
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          9,
+          4,
+          7
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          2,
+          5,
+          3
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          6,
+          8,
+          1
+        ]
+      ],
+      "targetSum": 20,
+      "targetMode": "eq",
+      "correctCount": 6,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "장동민",
+          "unitId": "solo-jang-dong-min",
+          "submittedCount": 6,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-jang-dong-min",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 2,
+      "numberGrid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "",
+          null,
+          "",
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          null,
+          null,
+          "",
+          "",
+          null,
+          "",
+          "",
+          null,
+          null
+        ],
+        [
+          "",
+          "",
+          "",
+          null,
+          "",
+          "",
+          null,
+          "",
+          "",
+          "",
+          null
+        ],
+        [
+          "",
+          "",
+          "",
+          1,
+          "",
+          "",
+          1,
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          null,
+          null,
+          "",
+          "",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          "",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "targetSum": 0,
+      "targetMode": "eq",
+      "correctCount": 114,
+      "submissions": [
+        {
+          "order": 1,
+          "player": null,
+          "unitId": "team-nemo",
+          "submittedCount": 86,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 2,
+          "player": null,
+          "unitId": "team-omok",
+          "submittedCount": 89,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 3,
+          "player": "서출구",
+          "unitId": "solo-xitsuh",
+          "submittedCount": 100,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 4,
+          "player": "장동민",
+          "unitId": "solo-jang-dong-min",
+          "submittedCount": 114,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-jang-dong-min",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 3,
+      "numberGrid": [
+        [
+          1,
+          null,
+          1,
+          1,
+          1,
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          null,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          null,
+          1,
+          1,
+          1,
+          1,
+          null
+        ],
+        [
+          null,
+          1,
+          1,
+          1,
+          1,
+          null,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          null,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          null,
+          1,
+          1,
+          1,
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          null,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          null,
+          1,
+          1,
+          1,
+          1,
+          null
+        ]
+      ],
+      "targetSum": 5,
+      "targetMode": "gte",
+      "correctCount": 0,
+      "submissions": [
+        {
+          "order": 1,
+          "player": null,
+          "unitId": "team-nemo",
+          "submittedCount": 0,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "team-nemo",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 4,
+      "numberGrid": [
+        [
+          1,
+          7,
+          "",
+          "",
+          1,
+          "",
+          "",
+          "",
+          4
+        ],
+        [
+          3,
+          "",
+          7,
+          2,
+          "",
+          "",
+          1,
+          1,
+          7
+        ],
+        [
+          "",
+          1,
+          1,
+          "",
+          "",
+          1,
+          7,
+          "",
+          ""
+        ],
+        [
+          1,
+          "",
+          "",
+          "",
+          "",
+          1,
+          "",
+          "",
+          ""
+        ],
+        [
+          7,
+          2,
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          2
+        ],
+        [
+          1,
+          "",
+          "",
+          7,
+          1,
+          "",
+          "",
+          "",
+          2
+        ],
+        [
+          1,
+          "",
+          1,
+          3,
+          "",
+          "",
+          "",
+          "",
+          7
+        ],
+        [
+          "",
+          3,
+          7,
+          2,
+          "",
+          7,
+          "",
+          4,
+          1
+        ]
+      ],
+      "targetSum": 6,
+      "targetMode": "eq",
+      "correctCount": 4,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "유리사",
+          "unitId": "solo-yurisa",
+          "submittedCount": 1,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 2,
+          "player": "홍진호",
+          "unitId": "solo-hong-jin-ho",
+          "submittedCount": 2,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 3,
+          "player": null,
+          "unitId": "team-omok",
+          "submittedCount": 3,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 4,
+          "player": null,
+          "unitId": "team-jaengnuck",
+          "submittedCount": 4,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "team-jaengnuck",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 5,
+      "numberGrid": [
+        [
+          "",
+          "",
+          "",
+          64,
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          64,
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          64,
+          "",
+          "",
+          ""
+        ],
+        [
+          4,
+          4,
+          4,
+          "",
+          1,
+          1,
+          1
+        ],
+        [
+          "",
+          "",
+          "",
+          16,
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          16,
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          16,
+          "",
+          "",
+          ""
+        ]
+      ],
+      "targetSum": 147,
+      "targetMode": "eq",
+      "correctCount": 1,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "현경렬",
+          "unitId": "solo-hyun-kyung-lyul",
+          "submittedCount": 1,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-hyun-kyung-lyul",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 6,
+      "numberGrid": [
+        [
+          1,
+          -6,
+          6,
+          -1
+        ],
+        [
+          3,
+          5,
+          -2,
+          2
+        ],
+        [
+          3,
+          -7,
+          4,
+          -8
+        ]
+      ],
+      "targetSum": 0,
+      "targetMode": "eq",
+      "correctCount": 7,
+      "computedCount": 8,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "정현규",
+          "unitId": "solo-jeong-hyun-gyu",
+          "submittedCount": 7,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-jeong-hyun-gyu",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 7,
+      "numberGrid": [
+        [
+          157,
+          580,
+          253
+        ],
+        [
+          511,
+          479,
+          757
+        ],
+        [
+          332,
+          405,
+          263
+        ]
+      ],
+      "targetSum": 1000,
+      "targetMode": "eq",
+      "correctCount": 2,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "현경렬",
+          "unitId": "solo-hyun-kyung-lyul",
+          "submittedCount": 0,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 2,
+          "player": null,
+          "unitId": "team-nemo",
+          "submittedCount": 2,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "team-nemo",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 8,
+      "numberGrid": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "targetSum": 6,
+      "targetMode": "eq",
+      "correctCount": 52,
+      "submissions": [
+        {
+          "order": 1,
+          "player": null,
+          "unitId": "team-omok",
+          "submittedCount": 52,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "team-omok",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 9,
+      "numberGrid": [
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          5,
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "targetSum": 5,
+      "targetMode": "eq",
+      "correctCount": 16,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "서출구",
+          "unitId": "solo-xitsuh",
+          "submittedCount": 16,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-xitsuh",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 10,
+      "numberGrid": [
+        [
+          "1/1",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "1/3"
+        ],
+        [
+          "1/5",
+          "1/6"
+        ],
+        [
+          "1/8",
+          "1/7"
+        ]
+      ],
+      "targetSum": 1,
+      "targetMode": "eq",
+      "correctCount": 2,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "현경렬",
+          "unitId": "solo-hyun-kyung-lyul",
+          "submittedCount": 2,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-hyun-kyung-lyul",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 11,
+      "numberGrid": [
+        [
+          7,
+          9,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          4,
+          5,
+          7,
+          "",
+          "",
+          10,
+          9,
+          6
+        ],
+        [
+          3,
+          3,
+          2,
+          "",
+          "",
+          5,
+          3,
+          2
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          3,
+          8,
+          6
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          1,
+          4,
+          2,
+          "",
+          "",
+          null,
+          null
+        ],
+        [
+          null,
+          5,
+          9,
+          10,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          8,
+          7,
+          3,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "targetSum": 16,
+      "targetMode": "eq",
+      "correctCount": 10,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "유리사",
+          "unitId": "solo-yurisa",
+          "submittedCount": 10,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-yurisa",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 12,
+      "numberGrid": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          "",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          "",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "targetSum": 28,
+      "targetMode": "eq",
+      "correctCount": 8,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "서출구",
+          "unitId": "solo-xitsuh",
+          "submittedCount": 8,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-xitsuh",
+      "endReason": "solved"
+    },
+    {
+      "phase": "regular",
+      "number": 13,
+      "numberGrid": [
+        [
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          null,
+          "",
+          2,
+          2
+        ],
+        [
+          null,
+          "",
+          2,
+          2
+        ],
+        [
+          null,
+          "",
+          2,
+          2
+        ]
+      ],
+      "targetSum": 12,
+      "targetMode": "eq",
+      "correctCount": 10,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "유리사",
+          "unitId": "solo-yurisa",
+          "submittedCount": 6,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 2,
+          "player": "홍진호",
+          "unitId": "solo-hong-jin-ho",
+          "submittedCount": 7,
+          "outcome": "incorrect"
+        },
+        {
+          "order": 3,
+          "player": "정현규",
+          "unitId": "solo-jeong-hyun-gyu",
+          "submittedCount": 10,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-jeong-hyun-gyu",
+      "endReason": "solved"
+    },
+    {
+      "phase": "challenge",
+      "number": 1,
+      "numberGrid": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          "",
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          "",
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          "",
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          ""
+        ]
+      ],
+      "targetSum": 13,
+      "targetMode": "eq",
+      "correctCount": 27,
+      "submissions": [
+        {
+          "order": 1,
+          "player": "장동민",
+          "unitId": "solo-jang-dong-min",
+          "submittedCount": 27,
+          "outcome": "correct"
+        }
+      ],
+      "creditedUnitId": "solo-jang-dong-min",
+      "endReason": "solved"
+    }
+  ],
+  "pieces": {
+    "김동재": {
+      "before": 1,
+      "after": 1
+    },
+    "넉살": {
+      "before": 1,
+      "after": 1
+    },
+    "서출구": {
+      "before": 1,
+      "after": 1
+    },
+    "스텔라장": {
+      "before": 1,
+      "after": 1
+    },
+    "신동": {
+      "before": 1,
+      "after": 1
+    },
+    "오현민": {
+      "before": 1,
+      "after": 1
+    },
+    "유리사": {
+      "before": 1,
+      "after": 1
+    },
+    "이도": {
+      "before": 1,
+      "after": 1
+    },
+    "장동민": {
+      "before": 1,
+      "after": 4
+    },
+    "재재": {
+      "before": 1,
+      "after": 1
+    },
+    "정원영": {
+      "before": 1,
+      "after": 1
+    },
+    "정현규": {
+      "before": 1,
+      "after": 1
+    },
+    "존박": {
+      "before": 1,
+      "after": 1
+    },
+    "하석진": {
+      "before": 1,
+      "after": 1
+    },
+    "현경렬": {
+      "before": 1,
+      "after": 1
+    },
+    "홍진호": {
+      "before": 1,
+      "after": 1
+    }
+  },
+  "results": {
+    "units": [
+      {
+        "unitId": "solo-jang-dong-min",
+        "correctCount": 2,
+        "won": true,
+        "representative": null
+      },
+      {
+        "unitId": "team-nemo",
+        "correctCount": 2,
+        "won": true,
+        "representative": "오현민"
+      },
+      {
+        "unitId": "solo-hyun-kyung-lyul",
+        "correctCount": 2,
+        "won": true,
+        "representative": null
+      },
+      {
+        "unitId": "solo-xitsuh",
+        "correctCount": 2,
+        "won": true,
+        "representative": null
+      },
+      {
+        "unitId": "solo-jeong-hyun-gyu",
+        "correctCount": 2,
+        "won": true,
+        "representative": null
+      },
+      {
+        "unitId": "team-omok",
+        "correctCount": 1,
+        "won": false,
+        "representative": "하석진"
+      },
+      {
+        "unitId": "team-jaengnuck",
+        "correctCount": 1,
+        "won": false,
+        "representative": "넉살"
+      },
+      {
+        "unitId": "solo-yurisa",
+        "correctCount": 1,
+        "won": false,
+        "representative": null
+      },
+      {
+        "unitId": "solo-yi-do",
+        "correctCount": 0,
+        "won": false,
+        "representative": null
+      },
+      {
+        "unitId": "solo-hong-jin-ho",
+        "correctCount": 0,
+        "won": false,
+        "representative": null
+      }
+    ],
+    "playerAwards": [
+      {
+        "player": "장동민",
+        "pointsDelta": 7,
+        "piecesDelta": 3,
+        "basis": [
+          "regular",
+          "challenge"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "현경렬",
+        "pointsDelta": 6,
+        "piecesDelta": 0,
+        "basis": [
+          "regular",
+          "safeChoice"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "서출구",
+        "pointsDelta": 6,
+        "piecesDelta": 0,
+        "basis": [
+          "regular",
+          "safeChoice"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "정현규",
+        "pointsDelta": 4,
+        "piecesDelta": 0,
+        "basis": [
+          "regular",
+          "challenge"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "김동재",
+        "pointsDelta": 3,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "정원영",
+        "pointsDelta": 3,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "오현민",
+        "pointsDelta": 1,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "스텔라장",
+        "pointsDelta": 0,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "존박",
+        "pointsDelta": 0,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "신동",
+        "pointsDelta": 0,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "재재",
+        "pointsDelta": 0,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "하석진",
+        "pointsDelta": -3,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "넉살",
+        "pointsDelta": -3,
+        "piecesDelta": 0,
+        "basis": [
+          "teamAllocation"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "이도",
+        "pointsDelta": -4,
+        "piecesDelta": 0,
+        "basis": [
+          "regular",
+          "safeChoice"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "유리사",
+        "pointsDelta": -4,
+        "piecesDelta": 0,
+        "basis": [
+          "regular",
+          "safeChoice"
+        ],
+        "choiceNumber": 3
+      },
+      {
+        "player": "홍진호",
+        "pointsDelta": -4,
+        "piecesDelta": 0,
+        "basis": [
+          "regular",
+          "safeChoice"
+        ],
+        "choiceNumber": 3
+      }
+    ],
+    "players": [
+      {
+        "player": "장동민",
+        "status": "win"
+      },
+      {
+        "player": "현경렬",
+        "status": "win"
+      },
+      {
+        "player": "서출구",
+        "status": "win"
+      },
+      {
+        "player": "정현규",
+        "status": "win"
+      },
+      {
+        "player": "김동재",
+        "status": "win"
+      },
+      {
+        "player": "정원영",
+        "status": "win"
+      },
+      {
+        "player": "오현민",
+        "status": "win"
+      },
+      {
+        "player": "스텔라장",
+        "status": "lose"
+      },
+      {
+        "player": "존박",
+        "status": "lose"
+      },
+      {
+        "player": "신동",
+        "status": "lose"
+      },
+      {
+        "player": "재재",
+        "status": "lose"
+      },
+      {
+        "player": "하석진",
+        "status": "lose"
+      },
+      {
+        "player": "넉살",
+        "status": "lose"
+      },
+      {
+        "player": "이도",
+        "status": "lose"
+      },
+      {
+        "player": "유리사",
+        "status": "lose"
+      },
+      {
+        "player": "홍진호",
+        "status": "lose"
+      }
+    ]
+  }
+}
